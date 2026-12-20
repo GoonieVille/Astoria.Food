@@ -113,11 +113,7 @@
     <p>That's simple: I love this town and I want visitors to have the best possible experience while they're here. Everything here is just my opinion. You may have a different experience from the one I describe, or you may have something to add. If a place you love is missing, I either haven't been there enough times to write up anything useful or haven't really enjoyed it yet. Places marked <em>not yet reviewed</em> are on my list.</p>
     <p>It's worth noting that almost everything is in the downtown core, which runs from 9th Street to 16th Street and from Duane Street to the river. And it rains here. A lot. If you grab something from a food truck or a deli, you can take it with you to most of the bars and brew pubs and sit down out of the rain to eat.</p>
     <h3>Things to skip</h3>
-    <ul class="skip">
-      <li><b>Every Chinese restaurant in town.</b> If they didn't all have bars with cheap drinks, I don't know how they'd survive.</li>
-      <li><b>Toro Sushi.</b> Why can't we have good sushi on the coast? I console myself by driving to Portland.</li>
-      <li><b>Mo's Chowder.</b> This is "industrial-grade" stuff. If you want good chowder, skip Mo's and try one of the brew pubs.</li>
-    </ul>
+    <ul class="skip" id="skip"></ul>
   </div></section>
 
 <footer><div class="wrap">
@@ -127,8 +123,16 @@
 
 <script>
 (async function(){
-  const res = await fetch('data/listings.json', {cache:'no-cache'});
-  const data = await res.json();
+  let data;
+  try{
+    const res = await fetch('data/listings.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error(res.status);
+    data = await res.json();
+  }catch(e){
+    document.getElementById('main').innerHTML = '<p class="empty" style="margin-top:40px">The reviews didn\'t load. <a href="" onclick="location.reload();return false">Try again</a>.</p>';
+    return;
+  }
+  document.getElementById('skip').innerHTML = (data.skip||[]).map(k=>`<li><b>${esc(k.name)}.</b>${k.note?' '+esc(k.note):''}</li>`).join('');
   document.getElementById('tagline').textContent = data.site.tagline;
   document.getElementById('updated').textContent = fmtDate(data.site.updated);
 
