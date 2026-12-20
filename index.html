@@ -195,7 +195,7 @@
       ? `<p class="review${l.review.length>420?' more':''}">${esc(l.review).replace(/\*([^*]+)\*/g,'<em>$1</em>')}</p>${l.review.length>420?'<button class="toggle">Read more</button>':''}`
       : `<p class="note">I haven't reviewed this one yet. It's on my list — check back soon.${l.address?` (${esc(l.address)})`:''}</p>`;
     const visited = l.lastVisited
-      ? `Last visited: <b>${/^\d{4}-\d\d-\d\d$/.test(l.lastVisited) ? fmtMonth(l.lastVisited) : /^regularly$/i.test(l.lastVisited) ? `Regularly</b> (as of last site update on ${(([y,m,dd])=>`${+m}/${+dd}/${y}`)(data.site.updated.split('-'))})<b>` : esc(l.lastVisited)}</b>`
+      ? `Last visited: <b>${/^\d{4}-\d\d-\d\d$/.test(l.lastVisited) ? fmtMonth(l.lastVisited) : /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(l.lastVisited) ? (([m,dd,y])=>fmtMonth(`${y}-${m}-1`))(l.lastVisited.split('/')) : /^regularly$/i.test(l.lastVisited) ? `Regularly</b> (as of last site update on ${fmtMonth(data.site.updated)})<b>` : esc(l.lastVisited)}</b>`
       : (reviewed ? 'Last visited: <b>date not logged yet</b>' : 'Last visited: <b>not yet</b>');
     let ratings = ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
     if(l.section==='stay') ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
