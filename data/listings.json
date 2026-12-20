@@ -80,7 +80,7 @@
       "status": "reviewed",
       "review": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
       "lastVisited": "2026-06-04",
-      "website": "http://www.southbaywild.com/"
+      "website": "https://www.southbaywild.net/"
     },
     {
       "id": "bridgewater",
@@ -160,7 +160,7 @@
       "status": "reviewed",
       "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well.",
       "lastVisited": "2024-11-29",
-      "website": "http://www.himaniic.com/home.html"
+      "website": "https://www.facebook.com/himaniindian/"
     },
     {
       "id": "maskerade",
@@ -180,7 +180,7 @@
       "status": "reviewed",
       "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
       "lastVisited": "Regularly",
-      "website": "https://www.mekharestaurants.com/pho-mekha-astoria"
+      "website": "https://www.mekharestaurants.com/"
     },
     {
       "id": "soon-yi",
@@ -239,16 +239,6 @@
       "review": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast.",
       "lastVisited": "Regularly",
       "website": "http://www.thecoffeegirl.com/"
-    },
-    {
-      "id": "cambium",
-      "name": "Cambium Gallery",
-      "section": "coffee",
-      "kind": "Coffee · Art gallery",
-      "status": "reviewed",
-      "review": "Cambium Gallery is an art and ceramics gallery, but they also have coffee. They also regularly carry donuts from Jambot Donuts, which is just about ready to open their own location in town! We're excited!",
-      "lastVisited": "2026-07-16",
-      "website": "https://www.cambiumgallery.com/coffee"
     },
     {
       "id": "rusty-cup",
@@ -338,7 +328,7 @@
       "status": "reviewed",
       "review": "This place has wine, but their real claim to fame is events. They typically host those \"paint while you drink\" evenings, which are apparently a lot of fun.",
       "lastVisited": "2/29/2025",
-      "website": "https://www.winekraftpnw.com/"
+      "website": "https://www.facebook.com/groups/202731363502392/"
     },
     {
       "id": "vineside",
@@ -388,7 +378,7 @@
       "status": "reviewed",
       "review": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
       "lastVisited": "2026-11-29",
-      "website": "https://labortempleastoria.com/"
+      "website": "https://labortemplebar.com/"
     },
     {
       "id": "merry-time",
@@ -418,7 +408,7 @@
       "status": "reviewed",
       "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
       "lastVisited": "2026-08-20",
-      "website": "https://fishhawkfisheries.com/about-us/pacifick-distillers/"
+      "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/"
     },
     {
       "id": "bowline",
@@ -656,10 +646,10 @@
       "heading": "Cultural",
       "sub": true,
       "paragraphs": [
-        "If you like museums, we have some world-class options: the [Columbia River Maritime Museum](http://www.crmm.org/) is truly exceptional. There's also the [Oregon Film Museum](http://www.oregonfilmmuseum.org/), [Flavel House](http://www.cumtux.org/default.asp?pageid=35&deptid=1), [Clatsop Heritage Museum](http://www.cumtux.org/default.asp?pageid=8&deptid=1), [Hanthorn Cannery Museum](http://www.canneryworker.org/), and [Uppertown Firefighter's Museum](http://www.cumtux.org/default.asp?pageid=9&deptid=1).",
-        "The [Garden of Surging Waves](http://www.astoriachineseheritage.org/) isn't a museum, it's a memorial to the Chinese people who made up such an amazing part of Astoria's history. Astoria's international cultural ties run deep. If you take the time, you can learn the history of Astorian [Sikhs](https://oregonencyclopedia.org/articles/east_indians_of_oregon_and_the_ghadar_party/), [Finns](https://oregonhistoryproject.org/articles/historical-records/finnish-socialist-club-picnic-astoria-1922/), [Swedes](https://astoriascanfest.com/history/), [Norwegians](http://www.astoriascanpark.org/heritage.html), and of course, the [native American people](http://nativeamericannetroots.net/diary/1540) who were here long before Astoria was conceived. There's also a cute little [Nordic Heritage Park](https://astorianordicpark.org/index.html) on the waterfront.",
-        "The links above are only starting points. If you're interested in the various people who came together in this place that we call Astoria, be sure to visit the [Clatsop Heritage Museum](http://www.cumtux.org/default.asp?pageid=8&deptid=1) or do a little Googling of your own. There are tons of surprises scattered all over town - memorials to cultures, individuals, and events.",
-        "Art galleries… Just typing that out makes me sweat a little, because there are so many great art galleries in Astoria that I just don't have time to write them all up. Sorry. One day I will get around to adding a comprehensive list of galleries here, but for now I'll just add this link to a [solid set](https://www.google.com/search?q=astoria+oregon+art+galleries) of Google search results. If you happen to be in town on the second Saturday of any given month, we have [Art Walk](http://www.astoriadowntown.com/2nd_Saturday_Art_Walk.aspx), where all of the galleries in town host special shows and are open to everyone. It includes a map!",
+        "If you like museums, we have some world-class options: the [Columbia River Maritime Museum](http://www.crmm.org/) is truly exceptional. There's also the [Oregon Film Museum](https://astoriamuseums.org/explore/oregon-film-museum/), [Flavel House](https://astoriamuseums.org/explore/flavel-house-museum/), [Clatsop Heritage Museum](https://astoriamuseums.org/explore/heritage-museum/), [Hanthorn Cannery Museum](http://www.canneryworker.org/), and [Uppertown Firefighter's Museum](https://astoriamuseums.org/explore/uppertown-firefighters-museum/).",
+        "The [Garden of Surging Waves](http://www.astoriachineseheritage.org/) isn't a museum, it's a memorial to the Chinese people who made up such an amazing part of Astoria's history. Astoria's international cultural ties run deep. If you take the time, you can learn the history of Astorian [Sikhs](https://oregonencyclopedia.org/articles/east_indians_of_oregon_and_the_ghadar_party/), [Finns](https://oregonhistoryproject.org/articles/historical-records/finnish-socialist-club-picnic-astoria-1922/), [Swedes](https://astoriascanfest.com/history/), [Norwegians](https://astorianordicpark.org/heritage.html), and of course, the [native American people](https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast) who were here long before Astoria was conceived. There's also a cute little [Nordic Heritage Park](https://astorianordicpark.org/index.html) on the waterfront.",
+        "The links above are only starting points. If you're interested in the various people who came together in this place that we call Astoria, be sure to visit the [Clatsop Heritage Museum](https://astoriamuseums.org/explore/heritage-museum/) or do a little Googling of your own. There are tons of surprises scattered all over town - memorials to cultures, individuals, and events.",
+        "Art galleries… Just typing that out makes me sweat a little, because there are so many great art galleries in Astoria that I just don't have time to write them all up. Sorry. One day I will get around to adding a comprehensive list of galleries here, but for now I'll just add this link to a [solid set](https://www.google.com/search?q=astoria+oregon+art+galleries) of Google search results. If you happen to be in town on the second Saturday of any given month, we have [Art Walk](https://www.astoriadowntown.com/art-walk), where all of the galleries in town host special shows and are open to everyone. It includes a map!",
         "Finally, no discussion of culture in Astoria would be complete without a mention of the [Liberty Theater](https://libertyastoria.org/), a Renaissance-style theater built in the 1920's, following the [Great Fire of 1922](https://www.opb.org/article/2022/12/08/astoria-oregon-fire-1922-history-anniversary/). The Liberty was the symbol of Astoria's rebirth after the fire, but it fell into disrepair in later years, to be reborn yet again as the result of a major restoration effort in the mid-2000's. These days, the Liberty hosts everything from music to dance to comedy to dramatic events. There's always something going on there."
       ]
     },
@@ -680,7 +670,7 @@
       "items": [
         "[Shift+Wheeler](https://shiftwheeler.com/) makes body-positive clothes and gear. If you find something that's *almost* what you want, Becky and Nick will customize it for you. Go visit them!",
         "[Munktiki](https://www.munktiki.com/). It was inevitable that a couple of guys making hand-crafted Tiki mugs would end up in Astoria. And now they've opened a Tiki bar next door (see Dead Man's Isle below)!",
-        "[Audrey Long Ceramics](https://www.audreylongceramics.com/) and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
+        "[Audrey Long Ceramics](https://www.facebook.com/audreylongceramics/) and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
         "[Gaetano's Market & Deli](https://www.gaetanosmarketanddeli.com/) opened during quarantine, a gutsy move, but it turns out to have been such a blessing. They have great sandwiches, plenty of options for deli takeout and a serious charcuterie and pasta selection.",
         "[Lonely Crab Records](https://www.lonelycrabrecords.com/). Vinyl is back, baby! Astoria has a great little shop where you can buy/sell/trade vinyl because every collector knows they could always use just one or two (…or three or four) more records.",
         "[Gezellig Seafood and Euro-Asian Grocery](https://www.instagram.com/gezelligseafoods/) is your best bet for fresh, local seafood and for hard-to-find European (primarily Scandinavian) foods and gifts. Or you could just pick up a fresh, packaged lunch. They just expanded to include Asian options as well, which is an exceptional addition for the locals who usually have to make the trek to Portland.",
@@ -724,7 +714,7 @@
         "Astoria, the book. The [new one](https://www.harpercollins.com/9780062218315/astoria/) (by Peter Stark) and the [old one](https://oregonencyclopedia.org/articles/astoria_washington_irvings_book/) (by Washington Irving).",
         "Astoria voted one of the [Best Small Towns in America](https://familydestinationsguide.com/best-small-towns-in-america/)",
         "TV shows from Oregon Public Broadcasting: [Astoria](https://watch.opb.org/video/oregon-experience-astoria/) and [Columbia River Bar Pilots](https://watch.opb.org/video/oregon-field-guide-columbia-river-bar-pilots/)",
-        "A unique local [radio show](https://www.opb.org/television/programs/ofg/segment/the-ship-report/)."
+        "A unique local [radio show](https://shipreport.net/)."
       ]
     }
   ],
