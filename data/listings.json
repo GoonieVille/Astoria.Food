@@ -590,14 +590,6 @@
       "address": "1184 Commercial St"
     },
     {
-      "id": "fortune-glory",
-      "name": "Fortune & Glory Cider",
-      "section": "beer",
-      "kind": "Cidery",
-      "status": "unreviewed",
-      "address": "1450 Exchange St"
-    },
-    {
       "id": "hanthorns",
       "name": "Hanthorn's",
       "section": "beer",
@@ -620,13 +612,6 @@
       "kind": "Bar · Pinball",
       "status": "unreviewed",
       "address": "1104 Marine Dr"
-    },
-    {
-      "id": "workers-bar",
-      "name": "Workers Bar",
-      "section": "cocktails",
-      "kind": "Bar",
-      "status": "unreviewed"
     }
   ],
   "skip": [
