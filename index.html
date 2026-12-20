@@ -72,6 +72,9 @@
   .more h4{font:800 1.4rem/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;margin:20px 0 6px}
   .more p,.more li{max-width:70ch}
   .more a{color:light-dark(var(--river),#8fd3dc)}
+  .morenav{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+  .morenav a{flex:none;text-decoration:none;font-size:.92rem;font-weight:500;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--card)}
+  .morenav a:hover,.morenav a:focus-visible{background:var(--buoy);border-color:var(--buoy);color:#13262b;outline:none}
   .more ul{padding-left:1.2em}.more li{margin:6px 0}
   .about{background:var(--river);color:#eef6f5;margin-top:56px;padding:48px 20px}
   .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
@@ -142,8 +145,12 @@
     return;
   }
   const md = t => esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).replace(/\*([^*]+)\*/g,'<em>$1</em>');
-  document.getElementById('moreBody').innerHTML = (data.more||[]).length ? '<h2>More</h2>' + data.more.map(b=>
-    (b.sub?`<h4>${esc(b.heading)}</h4>`:`<h3>${esc(b.heading)}</h3>`) + (b.paragraphs||[]).map(p=>`<p>${md(p)}</p>`).join('') +
+  const slug = s => 'more-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const withBody = (data.more||[]).filter(b=>b.paragraphs||b.items);
+  document.getElementById('moreBody').innerHTML = (data.more||[]).length ? '<h2>More</h2>' +
+    `<nav class="morenav" aria-label="More sections">${withBody.map(b=>`<a href="#${slug(b.heading)}">${esc(b.heading)}</a>`).join('')}</nav>` +
+    data.more.map(b=>
+    (b.sub?`<h4 id="${slug(b.heading)}">${esc(b.heading)}</h4>`:`<h3 id="${slug(b.heading)}">${esc(b.heading)}</h3>`) + (b.paragraphs||[]).map(p=>`<p>${md(p)}</p>`).join('') +
     (b.items?`<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'')).join('') : '';
   document.getElementById('aboutBody').innerHTML=(data.about||[]).map(p=>`<p>${md(p)}</p>`).join('');
   document.getElementById('notes').innerHTML=(data.notes||[]).map(p=>`<p>${md(p)}</p>`).join('');
