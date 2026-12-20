@@ -553,13 +553,6 @@
       "address": "1 9th St"
     },
     {
-      "id": "munktiki",
-      "name": "Munktiki Tiki Bar",
-      "section": "cocktails",
-      "kind": "Tiki bar",
-      "status": "unreviewed"
-    },
-    {
       "id": "chart-room",
       "name": "The Chart Room",
       "section": "cocktails",
