@@ -65,6 +65,13 @@
   .rating .src{font-weight:600;font-size:.8rem}
   .stars{color:#d49a00;letter-spacing:1px}
   .rating .na{color:var(--muted)}
+  .more{padding:8px 20px 8px}
+  .more h2{font-size:2.6rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin:48px 0 14px}
+  .more h3{font-size:1.9rem;margin:28px 0 8px}
+  .more h4{font:800 1.4rem/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;margin:20px 0 6px}
+  .more p,.more li{max-width:70ch}
+  .more a{color:light-dark(var(--river),#8fd3dc)}
+  .more ul{padding-left:1.2em}.more li{margin:6px 0}
   .about{background:var(--river);color:#eef6f5;margin-top:56px;padding:48px 20px}
   .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
   .about p{max-width:70ch}
@@ -108,6 +115,7 @@
 
 <main class="wrap" id="main"><p class="empty">Loading…</p></main>
 
+<section class="more" id="more"><div class="wrap" id="moreBody"></div></section>
 <section class="about" id="about"><div class="wrap">
     <h2>Why this site exists</h2>
     <p>That's simple: I love this town and I want visitors to have the best possible experience while they're here. Everything here is just my opinion. You may have a different experience from the one I describe, or you may have something to add. If a place you love is missing, I either haven't been there enough times to write up anything useful or haven't really enjoyed it yet. Places marked <em>not yet reviewed</em> are on my list.</p>
@@ -132,12 +140,16 @@
     document.getElementById('main').innerHTML = '<p class="empty" style="margin-top:40px">The reviews didn\'t load. <a href="" onclick="location.reload();return false">Try again</a>.</p>';
     return;
   }
+  const md = t => esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).replace(/\*([^*]+)\*/g,'<em>$1</em>');
+  document.getElementById('moreBody').innerHTML = (data.more||[]).length ? '<h2>More</h2>' + data.more.map(b=>
+    (b.sub?`<h4>${esc(b.heading)}</h4>`:`<h3>${esc(b.heading)}</h3>`) + (b.paragraphs||[]).map(p=>`<p>${md(p)}</p>`).join('') +
+    (b.items?`<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'')).join('') : '';
   document.getElementById('skip').innerHTML = (data.skip||[]).map(k=>`<li><b>${esc(k.name)}.</b>${k.note?' '+esc(k.note):''}</li>`).join('');
   document.getElementById('tagline').textContent = data.site.tagline;
   document.getElementById('updated').textContent = fmtDate(data.site.updated);
 
   const nav = document.getElementById('nav');
-  nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#about">About</a>';
+  nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#more">More</a><a href="#about">About</a>';
 
   let filter='all', q='';
   const main = document.getElementById('main');
