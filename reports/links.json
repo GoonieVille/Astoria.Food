@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-20T21:25:36+00:00",
+ "checked": "2026-12-20T21:28:29+00:00",
  "summary": {
-  "check": 12,
-  "ok": 75,
-  "unverifiable (site blocks bots)": 24
+  "check": 13,
+  "ok": 74,
+  "unverifiable (site blocks bots)": 20
  },
  "links": [
   {
@@ -285,44 +285,15 @@
    "verdict": "unverifiable (site blocks bots)"
   },
   {
-   "url": "https://www.instagram.com/busu_astoria/?hl=en",
+   "url": "https://www.gaetanosmarketanddeli.com/",
    "used_in": [
-    "Busu (website)"
+    "Gaetano's (website)",
+    "Shopping: Gaetano's Market & Deli"
    ],
    "status": 429,
-   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbusu_astoria%2F%3Fhl%3Den&is_from_rle",
+   "final": "https://www.gaetanosmarketanddeli.com/",
    "title": null,
-   "verdict": "unverifiable (site blocks bots)"
-  },
-  {
-   "url": "https://www.instagram.com/gezelligseafoods/",
-   "used_in": [
-    "Shopping: Gezellig Seafood and Euro-Asian Grocery"
-   ],
-   "status": 429,
-   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgezelligseafoods%2F&is_from_rle",
-   "title": null,
-   "verdict": "unverifiable (site blocks bots)"
-  },
-  {
-   "url": "https://www.instagram.com/restaurant.daphne",
-   "used_in": [
-    "Restaurant Daphne (website)"
-   ],
-   "status": 429,
-   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frestaurant.daphne&is_from_rle",
-   "title": null,
-   "verdict": "unverifiable (site blocks bots)"
-  },
-  {
-   "url": "https://www.instagram.com/surf2souloregon/",
-   "used_in": [
-    "Surf2Soul (website)"
-   ],
-   "status": 429,
-   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsurf2souloregon%2F&is_from_rle",
-   "title": null,
-   "verdict": "unverifiable (site blocks bots)"
+   "verdict": "check"
   },
   {
    "url": "https://www.nps.gov/lewi/planyourvisit/forttosea.htm",
@@ -340,10 +311,9 @@
    "used_in": [
     "Scenic: Tongue Point"
    ],
-   "status": null,
-   "final": null,
+   "status": 500,
+   "final": "https://www.nps.gov/places/tongue-point.htm",
    "title": null,
-   "error": "TimeoutError: The read operation timed out",
    "verdict": "check"
   },
   {
@@ -377,16 +347,6 @@
    "verdict": "unverifiable (site blocks bots)"
   },
   {
-   "url": "http://asocplay.com/",
-   "used_in": [
-    "Uniquely Astorian Events: *Shanghaied in Astoria*"
-   ],
-   "status": 200,
-   "final": "http://asocplay.com/",
-   "title": "米兰app站官方官网-米兰（中国）",
-   "verdict": "ok"
-  },
-  {
    "url": "http://astoriasundaymarket.com/",
    "used_in": [
     "Uniquely Astorian Events: Astoria Sunday Market"
@@ -404,16 +364,6 @@
    "status": 200,
    "final": "https://gizmosretrocade.com/",
    "title": "Gizmos Retrocade – Gizmos Retrocade",
-   "verdict": "ok"
-  },
-  {
-   "url": "http://pacificnorthwestbrewcup.com/",
-   "used_in": [
-    "Uniquely Astorian Events: Pacific Northwest Brew Cup"
-   ],
-   "status": 200,
-   "final": "https://20burninghot.net/",
-   "title": "20 Burning Hot besplatno: demo, RTP i 20 linija",
    "verdict": "ok"
   },
   {
@@ -454,16 +404,6 @@
    "status": 200,
    "final": "https://canneryworker.org/",
    "title": "Hanthorn Cannery Museum & Foundation | Preserving Cannery History | Hanthorn Cannery Foundation",
-   "verdict": "ok"
-  },
-  {
-   "url": "http://www.commodoreastoria.com/",
-   "used_in": [
-    "Commodore Hotel (website)"
-   ],
-   "status": 200,
-   "final": "https://bakeramitchell.com/2020/10/22/why-johnny-still-cant-read/",
-   "title": "Agen96 Login Slot GG Soft Mudah Gacor Gamenya Melimpah",
    "verdict": "ok"
   },
   {
@@ -564,16 +504,6 @@
    "status": 200,
    "final": "https://www.traillink.com:443/trail/astoria-riverwalk/",
    "title": "Astoria Riverwalk | Oregon Trails | TrailLink",
-   "verdict": "ok"
-  },
-  {
-   "url": "https://asocplay.org/",
-   "used_in": [
-    "Uniquely Astorian Events: Astor Street Opry Company"
-   ],
-   "status": 200,
-   "final": "https://pulsaslot.mom/slot/cq9",
-   "title": "SLOT PULSA: Link Slot Online Via Pulsa Indosat Deposit 5000 Terbaru",
    "verdict": "ok"
   },
   {
@@ -957,17 +887,6 @@
    "verdict": "ok"
   },
   {
-   "url": "https://www.gaetanosmarketanddeli.com/",
-   "used_in": [
-    "Gaetano's (website)",
-    "Shopping: Gaetano's Market & Deli"
-   ],
-   "status": 200,
-   "final": "https://www.gaetanosmarketanddeli.com/",
-   "title": "Home | Gaetano’s Market and Deli",
-   "verdict": "ok"
-  },
-  {
    "url": "https://www.google.com/search?q=astoria+oregon+art+galleries",
    "used_in": [
     "Cultural: solid set"
@@ -995,6 +914,46 @@
    "status": 200,
    "final": "https://www.herondalehotel.com/",
    "title": "The Herondale | Boutique Hotel in Astoria, Oregon",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.instagram.com/busu_astoria/?hl=en",
+   "used_in": [
+    "Busu (website)"
+   ],
+   "status": 200,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbusu_astoria%2F%3Fhl%3Den&is_from_rle",
+   "title": "Instagram",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.instagram.com/gezelligseafoods/",
+   "used_in": [
+    "Shopping: Gezellig Seafood and Euro-Asian Grocery"
+   ],
+   "status": 200,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgezelligseafoods%2F&is_from_rle",
+   "title": "Instagram",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.instagram.com/restaurant.daphne",
+   "used_in": [
+    "Restaurant Daphne (website)"
+   ],
+   "status": 200,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frestaurant.daphne&is_from_rle",
+   "title": "Instagram",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.instagram.com/surf2souloregon/",
+   "used_in": [
+    "Surf2Soul (website)"
+   ],
+   "status": 200,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsurf2souloregon%2F&is_from_rle",
+   "title": "Instagram",
    "verdict": "ok"
   },
   {
