@@ -1,0 +1,1131 @@
+{
+ "checked": "2026-12-20T21:25:36+00:00",
+ "summary": {
+  "check": 12,
+  "ok": 75,
+  "unverifiable (site blocks bots)": 24
+ },
+ "links": [
+  {
+   "url": "http://www.fortgeorgebrewery.com/",
+   "used_in": [
+    "Fort George (website)"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "verdict": "check"
+  },
+  {
+   "url": "https://astoriamuseums.org/explore/flavel-house-museum/",
+   "used_in": [
+    "Cultural: Flavel House"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "verdict": "check"
+  },
+  {
+   "url": "https://astoriamuseums.org/explore/heritage-museum/",
+   "used_in": [
+    "Cultural: Clatsop Heritage Museum",
+    "Cultural: Clatsop Heritage Museum"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "verdict": "check"
+  },
+  {
+   "url": "https://astoriamuseums.org/explore/oregon-film-museum/",
+   "used_in": [
+    "Cultural: Oregon Film Museum"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "verdict": "check"
+  },
+  {
+   "url": "https://astoriamuseums.org/explore/uppertown-firefighters-museum/",
+   "used_in": [
+    "Cultural: Uppertown Firefighter's Museum"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "verdict": "check"
+  },
+  {
+   "url": "https://astoriascanfest.com/",
+   "used_in": [
+    "Uniquely Astorian Events: Astoria Scandinavian Midsummer Festival"
+   ],
+   "status": 403,
+   "final": "https://astoriascanfest.com/",
+   "title": null,
+   "verdict": "check"
+  },
+  {
+   "url": "https://astoriascanfest.com/history/",
+   "used_in": [
+    "Cultural: Swedes"
+   ],
+   "status": 403,
+   "final": "https://astoriascanfest.com/history/",
+   "title": null,
+   "verdict": "check"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast",
+   "used_in": [
+    "Cultural: native American people"
+   ],
+   "status": 429,
+   "final": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Naval_Air_Station_Tongue_Point",
+   "used_in": [
+    "Scenic: Naval Air Station"
+   ],
+   "status": 429,
+   "final": "https://en.wikipedia.org/wiki/Naval_Air_Station_Tongue_Point",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Shanghaiing",
+   "used_in": [
+    "Uniquely Astorian Events: crimping",
+    "Uniquely Astorian Events: Shanghaiing"
+   ],
+   "status": 429,
+   "final": "https://en.wikipedia.org/wiki/Shanghaiing",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://fortgeorgebrewery.com/festival-of-dark-arts/",
+   "used_in": [
+    "Uniquely Astorian Events: Festival of Dark Arts"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "verdict": "check"
+  },
+  {
+   "url": "https://m.facebook.com/eljarocho175/",
+   "used_in": [
+    "El Jarocho (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Feljarocho175%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
+   "used_in": [
+    "Vineside (website)"
+   ],
+   "status": 403,
+   "final": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.buoybeer.com/",
+   "used_in": [
+    "Buoy Beer (website)"
+   ],
+   "status": 520,
+   "final": "https://www.buoybeer.com/",
+   "title": null,
+   "verdict": "check"
+  },
+  {
+   "url": "https://www.facebook.com/Astorias-Portway-48385185777/",
+   "used_in": [
+    "The Portway (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FAstorias-Portway-48385185777%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/Blaylockswhiskeybar/",
+   "used_in": [
+    "Blaylock's Whiskey Bar (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FBlaylockswhiskeybar%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/Inferno-Lounge-1565865660367480/",
+   "used_in": [
+    "Inferno Lounge (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FInferno-Lounge-1565865660367480%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/astoriabrewingco/",
+   "used_in": [
+    "Astoria Brewing Company (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fastoriabrewingco%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/audreylongceramics/",
+   "used_in": [
+    "Shopping: Audrey Long Ceramics"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Faudreylongceramics%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/beers4all/",
+   "used_in": [
+    "Bridge & Tunnel Bottleshop (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fbeers4all%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/groups/202731363502392/",
+   "used_in": [
+    "WineKraft (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F202731363502392%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/himaniindian/",
+   "used_in": [
+    "Himani Indian Cuisine (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fhimaniindian%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/nisasthaifood/",
+   "used_in": [
+    "Nisa's (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fnisasthaifood%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
+   "used_in": [
+    "Alma's Mexican Cuisine (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fp%2FAlmas-Mexican-Cuisine-100085887267112%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/p/Athena-Mediterranean-Kitchen-61556890634429/",
+   "used_in": [
+    "Athena Mediterranean Kitchen (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fp%2FAthena-Mediterranean-Kitchen-61556890634429%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/",
+   "used_in": [
+    "Pacifick Distillers (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fp%2FPacifick-Distillers-61551411659648%2F",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
+   "used_in": [
+    "Masquerade (website)"
+   ],
+   "status": 400,
+   "final": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.instagram.com/busu_astoria/?hl=en",
+   "used_in": [
+    "Busu (website)"
+   ],
+   "status": 429,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbusu_astoria%2F%3Fhl%3Den&is_from_rle",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.instagram.com/gezelligseafoods/",
+   "used_in": [
+    "Shopping: Gezellig Seafood and Euro-Asian Grocery"
+   ],
+   "status": 429,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgezelligseafoods%2F&is_from_rle",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.instagram.com/restaurant.daphne",
+   "used_in": [
+    "Restaurant Daphne (website)"
+   ],
+   "status": 429,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frestaurant.daphne&is_from_rle",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.instagram.com/surf2souloregon/",
+   "used_in": [
+    "Surf2Soul (website)"
+   ],
+   "status": 429,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsurf2souloregon%2F&is_from_rle",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.nps.gov/lewi/planyourvisit/forttosea.htm",
+   "used_in": [
+    "More in the area: Fort to Sea Trail"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "TimeoutError: The read operation timed out",
+   "verdict": "check"
+  },
+  {
+   "url": "https://www.nps.gov/places/tongue-point.htm",
+   "used_in": [
+    "Scenic: Tongue Point"
+   ],
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "TimeoutError: The read operation timed out",
+   "verdict": "check"
+  },
+  {
+   "url": "https://www.oregonhikers.org/field_guide/Neahkahnie_Mountain_Loop_Hike",
+   "used_in": [
+    "More in the area: Neahkahnie Mountain"
+   ],
+   "status": 403,
+   "final": "https://www.oregonhikers.org/field_guide/Neahkahnie_Mountain_Loop_Hike",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "https://www.pacificarea.uscg.mil/Portals/8/District_13/lib/doc/factsheet/sector_columbia_river.pdf",
+   "used_in": [
+    "Scenic: Coast Guard Station"
+   ],
+   "status": 403,
+   "final": "https://www.pacificarea.uscg.mil/Portals/8/District_13/lib/doc/factsheet/sector_columbia_river.pdf",
+   "title": null,
+   "verdict": "check"
+  },
+  {
+   "url": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
+   "used_in": [
+    "Yakimon Izakaya (website)"
+   ],
+   "status": 403,
+   "final": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
+   "title": null,
+   "verdict": "unverifiable (site blocks bots)"
+  },
+  {
+   "url": "http://asocplay.com/",
+   "used_in": [
+    "Uniquely Astorian Events: *Shanghaied in Astoria*"
+   ],
+   "status": 200,
+   "final": "http://asocplay.com/",
+   "title": "米兰app站官方官网-米兰（中国）",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://astoriasundaymarket.com/",
+   "used_in": [
+    "Uniquely Astorian Events: Astoria Sunday Market"
+   ],
+   "status": 200,
+   "final": "https://www.astoriasundaymarket.com/",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "http://gizmosarcade.com/",
+   "used_in": [
+    "For the Kids: Gizmo's"
+   ],
+   "status": 200,
+   "final": "https://gizmosretrocade.com/",
+   "title": "Gizmos Retrocade – Gizmos Retrocade",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://pacificnorthwestbrewcup.com/",
+   "used_in": [
+    "Uniquely Astorian Events: Pacific Northwest Brew Cup"
+   ],
+   "status": 200,
+   "final": "https://20burninghot.net/",
+   "title": "20 Burning Hot besplatno: demo, RTP i 20 linija",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.astoriachineseheritage.org/",
+   "used_in": [
+    "Cultural: Garden of Surging Waves"
+   ],
+   "status": 200,
+   "final": "http://www.astoriachineseheritage.org/",
+   "title": "Astoria Chinese Heritage | Garden of Surging Waves | Astoria, Oregon",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.bikesandbeyond.com/",
+   "used_in": [
+    "Scenic: Bikes and Beyond"
+   ],
+   "status": 200,
+   "final": "https://www.bikesandbeyond.net/",
+   "title": "Home | Bikesandbeyond",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.bluescorcher.coop/",
+   "used_in": [
+    "Blue Scorcher Bakery (website)"
+   ],
+   "status": 200,
+   "final": "http://www.bluescorcher.coop/",
+   "title": "Blue Scorcher Bakery & Cafe",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.canneryworker.org/",
+   "used_in": [
+    "Cultural: Hanthorn Cannery Museum"
+   ],
+   "status": 200,
+   "final": "https://canneryworker.org/",
+   "title": "Hanthorn Cannery Museum & Foundation | Preserving Cannery History | Hanthorn Cannery Foundation",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.commodoreastoria.com/",
+   "used_in": [
+    "Commodore Hotel (website)"
+   ],
+   "status": 200,
+   "final": "https://bakeramitchell.com/2020/10/22/why-johnny-still-cant-read/",
+   "title": "Agen96 Login Slot GG Soft Mudah Gacor Gamenya Melimpah",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.crmm.org/",
+   "used_in": [
+    "Cultural: Columbia River Maritime Museum"
+   ],
+   "status": 200,
+   "final": "https://www.crmm.org/",
+   "title": "Home",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.fisherpoets.org/",
+   "used_in": [
+    "Uniquely Astorian Events: Fisher Poets Gathering"
+   ],
+   "status": 200,
+   "final": "https://www.fisherpoets.org/",
+   "title": "Home",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.gimresshoesastoria.com/",
+   "used_in": [
+    "Shopping: Gimre's Shoes"
+   ],
+   "status": 200,
+   "final": "https://www.gimresshoes.com/",
+   "title": "Gimre's Shoes Hillsboro & Astoria comfort shoe stores – Gimres Shoes",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.goaiff.com/",
+   "used_in": [
+    "Uniquely Astorian Events: Astoria International Film Festival"
+   ],
+   "status": 200,
+   "final": "https://astoriainternationalfilmfestival.com/",
+   "title": "Astoria International Film Festival | October 25, 26, and 27, 2019",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.lucys-books.com/",
+   "used_in": [
+    "Shopping: Lucy's Books"
+   ],
+   "status": 200,
+   "final": "http://www.lucys-books.com/",
+   "title": "Home",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.merrytimebar.com/",
+   "used_in": [
+    "Merry Time Bar and Grill (website)"
+   ],
+   "status": 200,
+   "final": "http://www.merrytimebar.com/",
+   "title": "Home",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.nwhiker.com/SaddleMtHikes.html",
+   "used_in": [
+    "More in the area: Saddle Mountain"
+   ],
+   "status": 200,
+   "final": "http://www.nwhiker.com/SaddleMtHikes.html",
+   "title": "Saddle Mountain State Park Hikes",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.old300.org/",
+   "used_in": [
+    "Scenic: Old 300"
+   ],
+   "status": 200,
+   "final": "https://old300.org/",
+   "title": "index",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.thecoffeegirl.com/",
+   "used_in": [
+    "Coffee Girl (website)"
+   ],
+   "status": 200,
+   "final": "http://www.thecoffeegirl.com/",
+   "title": "Coffee Girl",
+   "verdict": "ok"
+  },
+  {
+   "url": "http://www.traillink.com/trail/astoria-riverwalk.aspx",
+   "used_in": [
+    "Scenic: Astoria Riverwalk"
+   ],
+   "status": 200,
+   "final": "https://www.traillink.com:443/trail/astoria-riverwalk/",
+   "title": "Astoria Riverwalk | Oregon Trails | TrailLink",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://asocplay.org/",
+   "used_in": [
+    "Uniquely Astorian Events: Astor Street Opry Company"
+   ],
+   "status": 200,
+   "final": "https://pulsaslot.mom/slot/cq9",
+   "title": "SLOT PULSA: Link Slot Online Via Pulsa Indosat Deposit 5000 Terbaru",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://astoriacolumn.org/",
+   "used_in": [
+    "Scenic: Astoria Column"
+   ],
+   "status": 200,
+   "final": "https://astoriacolumn.org/",
+   "title": "The Astoria Column: Your visit to Astoria, Oregon starts here.",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://astoriacrabfest.com/",
+   "used_in": [
+    "Uniquely Astorian Events: Astoria Crab, Seafood and Wine Festival"
+   ],
+   "status": 200,
+   "final": "https://astoriacrabfest.com/",
+   "title": "Astoria Warrenton Crab & Wine Fest – Celebrate the delicious bounty of the Oregon Coast!",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://astorianordicpark.org/heritage.html",
+   "used_in": [
+    "Cultural: Norwegians"
+   ],
+   "status": 200,
+   "final": "https://astorianordicpark.org/heritage.html",
+   "title": "Heritage - ASTORIA NORDIC HERITAGE PARK",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://astorianordicpark.org/index.html",
+   "used_in": [
+    "Cultural: Nordic Heritage Park"
+   ],
+   "status": 200,
+   "final": "https://astorianordicpark.org/index.html",
+   "title": "ASTORIA NORDIC HERITAGE PARK - Home",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://booksgodfathers.wixsite.com/godfathers-books",
+   "used_in": [
+    "Shopping: Godfather's Books"
+   ],
+   "status": 200,
+   "final": "https://booksgodfathers.wixsite.com/godfathers-books",
+   "title": "Godfather's Books & Espresso Bar | bookstore | 1108 Commercial Street, Astoria, OR, USA",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://bowlinehotel.com/",
+   "used_in": [
+    "Bowline Hotel (website)"
+   ],
+   "status": 200,
+   "final": "https://adrifthospitality.com/bowline-hotel/",
+   "title": "Bowline Hotel | Boutique Hotel Astoria | Astoria Hotels",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://bowpicker.com/",
+   "used_in": [
+    "The Bowpicker (website)"
+   ],
+   "status": 200,
+   "final": "https://bowpicker.com/",
+   "title": "Bowpicker Fish & Chips - Astoria, Oregon",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://bridgewaterbistro.com/",
+   "used_in": [
+    "Bridgewater Bistro (website)"
+   ],
+   "status": 200,
+   "final": "https://bridgewaterbistro.com/",
+   "title": "Best American Restaurant in Astoria | Bridgewater Bistro",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://familydestinationsguide.com/best-small-towns-in-america/",
+   "used_in": [
+    "Astoria in the media: Best Small Towns in America"
+   ],
+   "status": 200,
+   "final": "https://familydestinationsguide.com/best-small-towns-in-america/",
+   "title": "150 Best Small Towns in America in (2026)",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://highlife-adventures.com/",
+   "used_in": [
+    "More in the area: High Life Adventures"
+   ],
+   "status": 200,
+   "final": "https://highlife-adventures.com/",
+   "title": "High Life Adventures | Oregon Coast Ziplining & Axe Throwing",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://hotelelliott.com/",
+   "used_in": [
+    "Hotel Elliott (website)"
+   ],
+   "status": 200,
+   "final": "https://www.hotelelliott.com/",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://labortemplebar.com/",
+   "used_in": [
+    "Labor Temple Diner & Bar (website)"
+   ],
+   "status": 200,
+   "final": "https://labortemplebar.com/",
+   "title": "Labor Temple Bar - Your Destination for Brunch and Lottery Fun",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://libertyastoria.org/",
+   "used_in": [
+    "Cultural: Liberty Theater"
+   ],
+   "status": 200,
+   "final": "https://libertyastoria.org/",
+   "title": "Best Venue To Host Events in Astoria, OR | Liberty Theatre",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://obeliskbeer.com/landing/",
+   "used_in": [
+    "Obelisk (website)"
+   ],
+   "status": 200,
+   "final": "https://www.obeliskbeer.com/",
+   "title": "Obelisk Beer Co",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://oregonencyclopedia.org/articles/astoria_washington_irvings_book/",
+   "used_in": [
+    "Astoria in the media: old one"
+   ],
+   "status": 200,
+   "final": "https://www.oregonencyclopedia.org/articles/astoria_washington_irvings_book/",
+   "title": "Astoria (book, 1836)",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://oregonencyclopedia.org/articles/east_indians_of_oregon_and_the_ghadar_party/",
+   "used_in": [
+    "Cultural: Sikhs"
+   ],
+   "status": 200,
+   "final": "https://www.oregonencyclopedia.org/articles/east_indians_of_oregon_and_the_ghadar_party/",
+   "title": "East Indians of Oregon and the Ghadar Party",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://oregonhistoryproject.org/articles/historical-records/finnish-socialist-club-picnic-astoria-1922/",
+   "used_in": [
+    "Cultural: Finns"
+   ],
+   "status": 200,
+   "final": "https://www.oregonhistoryproject.org/articles/historical-records/finnish-socialist-club-picnic-astoria-1922/",
+   "title": "Finnish Socialist Club Picnic, Astoria, 1922",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://oregonstateparks.org/index.cfm?do=parkPage.dsp_parkPage&parkId=129",
+   "used_in": [
+    "More in the area: Fort Stevens State Park"
+   ],
+   "status": 200,
+   "final": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129",
+   "title": "Fort Stevens State Park - Oregon State Parks",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://parks.state.wa.us/486/Cape-Disappointment",
+   "used_in": [
+    "More in the area: Cape Disappointment State Park"
+   ],
+   "status": 200,
+   "final": "https://parks.wa.gov/find-parks/state-parks/cape-disappointment-state-park",
+   "title": "Cape Disappointment State Park | Washington State Parks",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://parks.state.wa.us/506/Fort-Columbia",
+   "used_in": [
+    "More in the area: Fort Columbia"
+   ],
+   "status": 200,
+   "final": "https://parks.wa.gov/find-parks/state-parks/fort-columbia-state-park",
+   "title": "Fort Columbia State Park | Washington State Parks",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://patspantryastoria.com/",
+   "used_in": [
+    "Shopping: Pat's Pantry"
+   ],
+   "status": 200,
+   "final": "https://www.patspantryastoria.com/",
+   "title": "Pat's Pantry, Spices & Teas",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://shiftwheeler.com/",
+   "used_in": [
+    "Shopping: Shift+Wheeler"
+   ],
+   "status": 200,
+   "final": "https://shiftwheeler.com/",
+   "title": "Shift + Wheeler, Slow Fashion & Waxed Canvas Bags, S–5XL, Astoria, OR",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://shipreport.net/",
+   "used_in": [
+    "Astoria in the media: radio show"
+   ],
+   "status": 200,
+   "final": "https://shipreport.net/",
+   "title": "Welcome to the Ship Report : The Ship Report",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://soundcloud.com/smalltownamerica/astoria-new-york-invests-in-the-west",
+   "used_in": [
+    "Astoria in the media: podcast"
+   ],
+   "status": 200,
+   "final": "https://soundcloud.com/smalltownamerica/astoria-new-york-invests-in-the-west",
+   "title": "SoundCloud - Hear the world’s sounds",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thegalactix.com/",
+   "used_in": [
+    "For the Kids: Galactix"
+   ],
+   "status": 200,
+   "final": "https://thegalactix.com/",
+   "title": "Galactix – Astoria's First Interstellar Cruiser – Offering an Immersive Taphouse + Arcade Experience",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://tonguepoint.jobcorps.gov/",
+   "used_in": [
+    "Scenic: Job Corps Center"
+   ],
+   "status": 200,
+   "final": "https://tonguepoint.jobcorps.gov/",
+   "title": "Job Corps | Tongue Point",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://watch.opb.org/video/oregon-experience-astoria/",
+   "used_in": [
+    "Astoria in the media: Astoria"
+   ],
+   "status": 200,
+   "final": "https://watch.opb.org/video/oregon-experience-astoria/",
+   "title": "Oregon Experience | Astoria | Season 9 | Episode 902 | OPB",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://watch.opb.org/video/oregon-field-guide-columbia-river-bar-pilots/",
+   "used_in": [
+    "Astoria in the media: Columbia River Bar Pilots"
+   ],
+   "status": 200,
+   "final": "https://watch.opb.org/video/oregon-field-guide-columbia-river-bar-pilots/",
+   "title": "Oregon Field Guide | Columbia River Bar Pilots | Season 28 | Episode 2803 | OPB",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.astoriadowntown.com/art-walk",
+   "used_in": [
+    "Cultural: Art Walk"
+   ],
+   "status": 200,
+   "final": "https://www.astoriadowntown.com/art-walk",
+   "title": "Second Saturday Art Walk | ADHDA",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.astoriavisualarts.org/",
+   "used_in": [
+    "Shopping: Astoria Visual Arts"
+   ],
+   "status": 200,
+   "final": "https://astoriavisualarts.org/",
+   "title": "AVA",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.beachconnection.net/news/astoria_history_timeline.php",
+   "used_in": [
+    "Astoria in the media: short history of Astoria."
+   ],
+   "status": 200,
+   "final": "https://www.beachconnection.net/news/astoria_history_timeline.php",
+   "title": "Astoria History Timeline: 200 of Years At the Top of Oregon Coast",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.breakside.com/",
+   "used_in": [
+    "Breakside (website)"
+   ],
+   "status": 200,
+   "final": "https://breakside.com/",
+   "title": "BreaksideBrewery - Breakside | Seek and Enjoy",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.brutwineastoria.com/",
+   "used_in": [
+    "Brut Wine Bar (website)"
+   ],
+   "status": 200,
+   "final": "https://www.brutwineastoria.com/",
+   "title": "Brut Wine Bar | Astoria Oregon | United States",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.cannerypierhotel.com/",
+   "used_in": [
+    "Cannery Pier Hotel and Spa (website)"
+   ],
+   "status": 200,
+   "final": "https://www.cannerypierhotel.com/",
+   "title": "Astoria Hotels | Cannery Pier Hotel & Spa | Boutique Hotel & Spa",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.dailyastorian.com/",
+   "used_in": [
+    "Astoria in the media: local paper"
+   ],
+   "status": 200,
+   "final": "https://dailyastorian.com/",
+   "title": "The Astorian | Coastal News, Sports & Community in Clatsop County, OR | The Astorian",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.deadmansisle.com/",
+   "used_in": [
+    "Dead Man's Isle (website)"
+   ],
+   "status": 200,
+   "final": "https://www.deadmansisle.com/",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.fedeastoria.com/",
+   "used_in": [
+    "Fede Trattoria (website)"
+   ],
+   "status": 200,
+   "final": "https://www.fedeastoria.com/",
+   "title": "Fedé Trattoria Astoria",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.friteandscoop.com/",
+   "used_in": [
+    "Frite & Scoop (website)"
+   ],
+   "status": 200,
+   "final": "https://friteandscoop.com/",
+   "title": "Frite and Scoop - Handcrafted ice cream and tasty made-to-order fries",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaetanosmarketanddeli.com/",
+   "used_in": [
+    "Gaetano's (website)",
+    "Shopping: Gaetano's Market & Deli"
+   ],
+   "status": 200,
+   "final": "https://www.gaetanosmarketanddeli.com/",
+   "title": "Home | Gaetano’s Market and Deli",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.google.com/search?q=astoria+oregon+art+galleries",
+   "used_in": [
+    "Cultural: solid set"
+   ],
+   "status": 200,
+   "final": "https://www.google.com/search?q=astoria+oregon+art+galleries",
+   "title": "Google Search",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.harpercollins.com/9780062218315/astoria/",
+   "used_in": [
+    "Astoria in the media: new one"
+   ],
+   "status": 200,
+   "final": "https://www.harpercollins.com/products/astoria-peter-stark?variant=32894859116578",
+   "title": "Astoria – HarperCollins",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.herondalehotel.com/",
+   "used_in": [
+    "The Herondale Hotel (website)"
+   ],
+   "status": 200,
+   "final": "https://www.herondalehotel.com/",
+   "title": "The Herondale | Boutique Hotel in Astoria, Oregon",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.lonelycrabrecords.com/",
+   "used_in": [
+    "Shopping: Lonely Crab Records"
+   ],
+   "status": 200,
+   "final": "https://www.lonelycrabrecords.com/",
+   "title": "The Lonely Crab Records",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.mekharestaurants.com/",
+   "used_in": [
+    "Pho Mekha (website)"
+   ],
+   "status": 200,
+   "final": "https://www.mekharestaurants.com/",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.munktiki.com/",
+   "used_in": [
+    "Shopping: Munktiki"
+   ],
+   "status": 200,
+   "final": "https://www.munktiki.com/",
+   "title": "MUNKTIKI",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.norbladhotel.com/",
+   "used_in": [
+    "Norblad Hotel (website)"
+   ],
+   "status": 200,
+   "final": "https://www.norbladhotel.com/",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.nps.gov/lewi/planyourvisit/fortclatsop.htm",
+   "used_in": [
+    "More in the area: Fort Clatsop"
+   ],
+   "status": 200,
+   "final": "https://www.nps.gov/lewi/planyourvisit/fortclatsop.htm",
+   "title": "NPS - Page In-Progress",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.oldastoria.com/underground.php",
+   "used_in": [
+    "Uniquely Astorian Events: Astoria Underground"
+   ],
+   "status": 200,
+   "final": "https://oldastoria.com/underground.php",
+   "title": "Old Astoria ~ Underground",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.opb.org/article/2022/12/08/astoria-oregon-fire-1922-history-anniversary/",
+   "used_in": [
+    "Cultural: Great Fire of 1922"
+   ],
+   "status": 200,
+   "final": "https://www.opb.org/article/2022/12/08/astoria-oregon-fire-1922-history-anniversary/",
+   "title": "Astoria’s Great Fire of 1922 - OPB",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.rustycupastoria.com/",
+   "used_in": [
+    "Rusty Cup (website)"
+   ],
+   "status": 200,
+   "final": "https://www.rustycupastoria.com/",
+   "title": "Rusty Cup | Discover Your Coffee Experience Today",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.soonyi.com/",
+   "used_in": [
+    "Soon Yi Sushi (website)"
+   ],
+   "status": 200,
+   "final": "https://www.soonyi.com/",
+   "title": "The Tuna Store — Astoria | Soon Yi Sushi",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.southbaywild.net/",
+   "used_in": [
+    "South Bay Wild Fish House (website)"
+   ],
+   "status": 200,
+   "final": "https://www.southbaywild.net/",
+   "title": "South Bay Wild",
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.tresbrosnica.com/",
+   "used_in": [
+    "Tres Bros (website)"
+   ],
+   "status": 200,
+   "final": "https://www.tresbrosnica.com/",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jGdjPvFwY64",
+   "used_in": [
+    "More in the area: wreck of the Peter Iredale"
+   ],
+   "status": 200,
+   "final": "https://www.youtube.com/watch?v=jGdjPvFwY64",
+   "title": null,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vBrsqawGojI",
+   "used_in": [
+    "Astoria in the media: video"
+   ],
+   "status": 200,
+   "final": "https://www.youtube.com/watch?v=vBrsqawGojI",
+   "title": null,
+   "verdict": "ok"
+  }
+ ]
+}
