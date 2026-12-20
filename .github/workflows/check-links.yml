@@ -1,0 +1,28 @@
+name: Monthly link check
+
+on:
+  schedule:
+    - cron: "41 15 28 * *"   # the 28th of each month, a few days before the content update
+  workflow_dispatch: {}      # run it any time from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every link on the site
+        run: python scripts/check_links.py
+      - name: Save the report (reports/links.json)
+        run: |
+          git config user.name "link-checker"
+          git config user.email "link-checker@users.noreply.github.com"
+          git add reports/links.json
+          git diff --cached --quiet || git commit -m "Monthly link check report"
+          git pull --rebase -q origin main
+          git push
