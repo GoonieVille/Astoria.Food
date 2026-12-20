@@ -415,8 +415,9 @@
       "name": "The Chart Room",
       "section": "cocktails",
       "kind": "Dive bar",
-      "status": "initial",
+      "status": "reviewed",
       "review": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars.",
+      "lastVisited": "2026-07",
       "website": "https://www.facebook.com/profile.php/?id=100063738214692",
       "address": "1196 Marine Dr"
     },
@@ -424,9 +425,18 @@
       "id": "the-triangle-tavern",
       "name": "The Triangle Tavern",
       "section": "cocktails",
-      "status": "initial",
+      "status": "reviewed",
       "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
+      "lastVisited": "2026-09",
       "website": "https://www.facebook.com/triangletavernastoria/"
+    },
+    {
+      "id": "the-desdemona-club",
+      "name": "The Desdemona Club",
+      "section": "cocktails",
+      "status": "initial",
+      "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!",
+      "website": "https://www.yelp.com/biz/desdemona-club-astoria"
     },
     {
       "id": "bowline",
@@ -705,13 +715,12 @@
         "Astoria hosts a few unique and interesting events throughout the year."
       ],
       "items": [
-        "[Astoria International Film Festival](https://astoriainternationalfilmfestival.com/) (October)",
+        "[Astoria International Film Festival](https://astoriainternationalfilmfestival.com/) (Fall)",
         "[Astoria Scandinavian Midsummer Festival](https://astoriascanfest.com/) (typically the middle of June)",
         "[Astoria Crab, Seafood and Wine Festival](https://astoriacrabfest.com/) (April/May)",
         "[Astoria Sunday Market](http://astoriasundaymarket.com/) (Sundays from Mother's Day to mid-October)",
         "[Festival of Dark Arts](https://fortgeorgebrewery.com/festival-of-dark-arts/) (February)",
-        "[Fisher Poets Gathering](http://www.fisherpoets.org/) (February)",
-        "Pacific Northwest Brew Cup (September)"
+        "[Fisher Poets Gathering](http://www.fisherpoets.org/) (February)"
       ]
     },
     {
