@@ -14,6 +14,7 @@ DATA = json.loads((ROOT / "data" / "listings.json").read_text())
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 # Sites that refuse automated visits; a failure there is not treated as broken.
+SPAM_WORDS = re.compile(r"slot|casino|judi|gacor|togel|betting|poker|besplatno|\bRTP\b|app站|官网", re.I)
 BOT_BLOCKERS = ("facebook.com", "instagram.com", "yelp.com", "wikipedia.org",
                 "oregonencyclopedia.org", "harpercollins.com", "oregonhikers.org")
 
@@ -57,8 +58,10 @@ def main():
         r = results[url]
         blocked = any(d in url for d in BOT_BLOCKERS)
         ok = r["status"] == 200
-        rows.append({"url": url, "used_in": where, **r,
-                     "verdict": "ok" if ok else ("unverifiable (site blocks bots)" if blocked else "check")})
+        spam = bool(r.get("title") and SPAM_WORDS.search(r["title"]))
+        verdict = ("SUSPICIOUS (page looks hijacked or spam)" if spam else
+                   "ok" if ok else "unverifiable (site blocks bots)" if blocked else "check")
+        rows.append({"url": url, "used_in": where, **r, "verdict": verdict})
     out = {"checked": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
            "summary": {v: sum(1 for x in rows if x["verdict"] == v) for v in {x["verdict"] for x in rows}},
            "links": sorted(rows, key=lambda x: (x["verdict"] == "ok", x["url"]))}
@@ -66,8 +69,8 @@ def main():
     (ROOT / "reports" / "links.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
     print(out["summary"])
     for x in rows:
-        if x["verdict"] == "check":
-            print(f"CHECK {x['status'] or x.get('error')}: {x['url']}  ({'; '.join(x['used_in'])})")
+        if x["verdict"] != "ok" and not x["verdict"].startswith("unverifiable"):
+            print(f"{x['verdict'].upper()} {x['status'] or x.get('error')}: {x['url']}  ({'; '.join(x['used_in'])})")
 
 
 if __name__ == "__main__":

@@ -443,8 +443,7 @@
       "section": "stay",
       "kind": "Downtown hotel",
       "status": "initial",
-      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
-      "website": "http://www.commodoreastoria.com/"
+      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above)."
     },
     {
       "id": "crest-motel",
@@ -691,7 +690,7 @@
     {
       "heading": "Uniquely Astorian Events",
       "paragraphs": [
-        "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own [Astor Street Opry Company](https://asocplay.org/)'s [*Shanghaied in Astoria*](http://asocplay.com/). Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
+        "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own Astor Street Opry Company's *Shanghaied in Astoria*. Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
         "Astoria hosts a few unique and interesting events throughout the year."
       ],
       "items": [
@@ -701,7 +700,7 @@
         "[Astoria Sunday Market](http://astoriasundaymarket.com/) (Sundays from Mother's Day to mid-October)",
         "[Festival of Dark Arts](https://fortgeorgebrewery.com/festival-of-dark-arts/) (February)",
         "[Fisher Poets Gathering](http://www.fisherpoets.org/) (February)",
-        "[Pacific Northwest Brew Cup](http://pacificnorthwestbrewcup.com/) (September)"
+        "Pacific Northwest Brew Cup (September)"
       ]
     },
     {
