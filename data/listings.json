@@ -434,8 +434,9 @@
       "id": "the-desdemona-club",
       "name": "The Desdemona Club",
       "section": "cocktails",
-      "status": "initial",
+      "status": "reviewed",
       "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!",
+      "lastVisited": "2026-12-15",
       "website": "https://www.yelp.com/biz/desdemona-club-astoria"
     },
     {
