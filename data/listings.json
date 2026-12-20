@@ -411,6 +411,24 @@
       "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/"
     },
     {
+      "id": "chart-room",
+      "name": "The Chart Room",
+      "section": "cocktails",
+      "kind": "Dive bar",
+      "status": "initial",
+      "review": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars.",
+      "website": "https://www.facebook.com/profile.php/?id=100063738214692",
+      "address": "1196 Marine Dr"
+    },
+    {
+      "id": "the-triangle-tavern",
+      "name": "The Triangle Tavern",
+      "section": "cocktails",
+      "status": "initial",
+      "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
+      "website": "https://www.facebook.com/triangletavernastoria/"
+    },
+    {
       "id": "bowline",
       "name": "Bowline Hotel",
       "section": "stay",
@@ -443,7 +461,8 @@
       "section": "stay",
       "kind": "Downtown hotel",
       "status": "initial",
-      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above)."
+      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
+      "website": "https://commodorehotelastoria.com/"
     },
     {
       "id": "crest-motel",
@@ -584,14 +603,6 @@
       "address": "1 9th St"
     },
     {
-      "id": "chart-room",
-      "name": "The Chart Room",
-      "section": "cocktails",
-      "kind": "Dive bar",
-      "status": "unreviewed",
-      "address": "1196 Marine Dr"
-    },
-    {
       "id": "xanadu",
       "name": "Xanadu",
       "section": "cocktails",
@@ -690,11 +701,11 @@
     {
       "heading": "Uniquely Astorian Events",
       "paragraphs": [
-        "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own Astor Street Opry Company's *Shanghaied in Astoria*. Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
+        "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own [Astor Street Opry Company](https://astorstreetopry.org/)'s [*Shanghaied in Astoria*](https://en.wikipedia.org/wiki/Shanghaied_in_Astoria). Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
         "Astoria hosts a few unique and interesting events throughout the year."
       ],
       "items": [
-        "[Astoria International Film Festival](http://www.goaiff.com/) (October)",
+        "[Astoria International Film Festival](https://astoriainternationalfilmfestival.com/) (October)",
         "[Astoria Scandinavian Midsummer Festival](https://astoriascanfest.com/) (typically the middle of June)",
         "[Astoria Crab, Seafood and Wine Festival](https://astoriacrabfest.com/) (April/May)",
         "[Astoria Sunday Market](http://astoriasundaymarket.com/) (Sundays from Mother's Day to mid-October)",
