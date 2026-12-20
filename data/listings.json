@@ -168,7 +168,7 @@
       "section": "food",
       "kind": "Dinner & entertainment",
       "status": "reviewed",
-      "review": "Maskerade is a dark, cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
+      "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
       "lastVisited": "2025-04-11",
       "website": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/"
     },
@@ -307,8 +307,7 @@
       "status": "reviewed",
       "review": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar.",
       "lastVisited": "2026-08-20",
-      "website": "https://www.breakside.com/",
-      "published": false
+      "website": "https://www.breakside.com/"
     },
     {
       "id": "astoria-brewing",
@@ -454,7 +453,7 @@
       "section": "stay",
       "kind": "Downtown hotel",
       "status": "initial",
-      "review": "A cute spot in the heart of downtown. It's actually the same building as Broder Strand (see above).",
+      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
       "website": "http://www.commodoreastoria.com/"
     },
     {
@@ -463,7 +462,7 @@
       "section": "stay",
       "kind": "Hotel (formerly the Crest Motel)",
       "status": "initial",
-      "review": "A classic American roadside motel with epic views. Don't expect much from the rooms, but the view more than makes up for it. On the outskirts of town, so it's the only hotel in the list that's not within easy walking distance of downtown.",
+      "review": "This *was* a classic American roadside motel with epic views. The views haven't changed, but the hotel sure has! The new owners spent a lot of time (and assuredly money too) into modernizing it. I haven't stayed there, but I've been through the property and it looks great!",
       "website": "https://www.herondalehotel.com/"
     },
     {
@@ -680,7 +679,7 @@
       ],
       "items": [
         "[Shift+Wheeler](https://shiftwheeler.com/) makes body-positive clothes and gear. If you find something that's *almost* what you want, Becky and Nick will customize it for you. Go visit them!",
-        "[Munktiki](https://www.munktiki.com/). It was inevitable that a couple of guys making hand-crafted Tiki mugs would end up in Astoria. And now they've opened a Tiki bar next door!",
+        "[Munktiki](https://www.munktiki.com/). It was inevitable that a couple of guys making hand-crafted Tiki mugs would end up in Astoria. And now they've opened a Tiki bar next door (see Dead Man's Isle below)!",
         "[Audrey Long Ceramics](https://www.audreylongceramics.com/) and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
         "[Gaetano's Market & Deli](https://www.gaetanosmarketanddeli.com/) opened during quarantine, a gutsy move, but it turns out to have been such a blessing. They have great sandwiches, plenty of options for deli takeout and a serious charcuterie and pasta selection.",
         "[Lonely Crab Records](https://www.lonelycrabrecords.com/). Vinyl is back, baby! Astoria has a great little shop where you can buy/sell/trade vinyl because every collector knows they could always use just one or two (…or three or four) more records.",
@@ -693,10 +692,26 @@
     {
       "heading": "More in the area",
       "paragraphs": [
-        "Outside of town, there's more. For this doc, I'm going to limit things to within 30 minutes' drive. We have spectacular beaches, [Fort Clatsop](https://www.nps.gov/lewi/planyourvisit/fortclatsop.htm) (an old Lewis and Clark-era fort), [Fort Stevens State Park](https://oregonstateparks.org/index.cfm?do=parkPage.dsp_parkPage&parkId=129) (a decommissioned WWII artillery base) and [Fort Columbia](https://parks.state.wa.us/506/Fort-Columbia) at [Cape Disappointment State Park](https://parks.state.wa.us/486/Cape-Disappointment). While you're visiting Fort Stevens, you can also see the [wreck of the Peter Iredale](https://www.youtube.com/watch?v=jGdjPvFwY64).",
-        "If you like to hike, we have plenty of options in the area. There's the [Fort to Sea Trail](https://www.nps.gov/lewi/planyourvisit/forttosea.htm) that starts at Fort Clatsop and leads you - as you'd expect - to the sea (the ocean, actually). Then there's the iconic [Saddle Mountain](http://www.nwhiker.com/SaddleMtHikes.html) trail, one of the highest in the area; a 1603' gain in 5.5 miles. A little further south, there's a spectacular view from the trail up [Neakahnie Mountain](https://www.oregonhikers.org/field_guide/Neahkahnie_Mountain_Loop_Hike). If you check the two hikes, you'll see that the gain is a little higher for Neakahnie, but that's because the hike starts at the beach. Saddle Mountain's peak is higher, but your trek begins in the foothills.",
+        "Outside of town, there's more. I'm going to limit the options to within 30 minutes' drive. We have spectacular beaches, [Fort Clatsop](https://www.nps.gov/lewi/planyourvisit/fortclatsop.htm) (an old Lewis and Clark-era fort), [Fort Stevens State Park](https://oregonstateparks.org/index.cfm?do=parkPage.dsp_parkPage&parkId=129) (a decommissioned WWII artillery base) and [Fort Columbia](https://parks.state.wa.us/506/Fort-Columbia) at [Cape Disappointment State Park](https://parks.state.wa.us/486/Cape-Disappointment). While you're visiting Fort Stevens, you can also see the [wreck of the Peter Iredale](https://www.youtube.com/watch?v=jGdjPvFwY64).",
+        "If you like to hike, we have plenty of options in the area. There's the [Fort to Sea Trail](https://www.nps.gov/lewi/planyourvisit/forttosea.htm) that starts at Fort Clatsop and leads you - as you'd expect - to the sea (the ocean, actually). Then there's the iconic [Saddle Mountain](http://www.nwhiker.com/SaddleMtHikes.html) trail, one of the highest in the area; a 1603' gain in 5.5 miles. A little further south, there's a spectacular view from the trail up [Neahkahnie Mountain](https://www.oregonhikers.org/field_guide/Neahkahnie_Mountain_Loop_Hike). If you check the two hikes, you'll see that the gain is a little higher for Neakahnie, but that's because the hike starts at the beach. Saddle Mountain's peak is higher, but your trek begins in the foothills.",
         "Finally, there's a local outfit called [High Life Adventures](https://highlife-adventures.com/) that has a dozen ziplines through the trees just outside of town. They're building another location a few miles south that will feature space for larger events along with a complex zipline course.",
         "Plenty to do and see!"
+      ]
+    },
+    {
+      "heading": "Uniquely Astorian Events",
+      "paragraphs": [
+        "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own [Astor Street Opry Company](https://asocplay.org/)'s [*Shanghaied in Astoria*](http://asocplay.com/). Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
+        "Astoria hosts a few unique and interesting events throughout the year."
+      ],
+      "items": [
+        "[Astoria International Film Festival](http://www.goaiff.com/) (October)",
+        "[Astoria Scandinavian Midsummer Festival](https://astoriascanfest.com/) (typically the middle of June)",
+        "[Astoria Crab, Seafood and Wine Festival](https://astoriacrabfest.com/) (April/May)",
+        "[Astoria Sunday Market](http://astoriasundaymarket.com/) (Sundays from Mother's Day to mid-October)",
+        "[Festival of Dark Arts](https://fortgeorgebrewery.com/festival-of-dark-arts/) (February)",
+        "[Fisher Poets Gathering](http://www.fisherpoets.org/) (February)",
+        "[Pacific Northwest Brew Cup](http://pacificnorthwestbrewcup.com/) (September)"
       ]
     },
     {
@@ -719,7 +734,7 @@
   ],
   "notes": [
     "It's worth noting that almost everything here is in the downtown core, which runs from 9th Street to 16th Street and from Duane Street to the river; that's 7 blocks long by three blocks wide. You really can't go wrong.",
-    "The next few sections are broken out by food, coffee, beer, and cocktails. Most places cater to more than one of those items, but it shouldn't be too hard to figure out.",
+    "The next few sections are broken out by food, coffee, beer, wine and cocktails. Most places cater to more than one of those items, but it shouldn't be too hard to figure out.",
     "Before you pick a spot, a reminder that it rains here. A lot. And because this is such an accommodating little town, you should know that if you decide to pick up a meal from one of the many fine food trucks or from a deli like Gaetano's or a walk-up like Busu, you can take your meal with you to any of the bars or brew pubs and sit down out of the rain to eat.",
     "In other words, just because it's raining doesn't mean you shouldn't pick up something delicious from one of our many food trucks."
   ]
