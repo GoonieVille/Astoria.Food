@@ -1,0 +1,29 @@
+name: Refresh Google ratings
+
+on:
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays, ~6–7am Pacific
+  workflow_dispatch: {}      # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch ratings
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: python scripts/refresh_google_ratings.py
+      - name: Commit if changed
+        run: |
+          git config user.name "ratings-bot"
+          git config user.email "ratings-bot@users.noreply.github.com"
+          git add data/listings.json
+          git diff --cached --quiet || git commit -m "Weekly Google ratings refresh"
+          git push
