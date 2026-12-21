@@ -16,7 +16,7 @@ have one yet and saves that back into the place's file, so each review knows
 when it went up.
 
 The newest visit is the one posted most recently (so a new visit always wins,
-even over an older "Regularly"); ties fall back to the visit date, then list order.
+even over an older "Regularly"); on the same day, the one added later wins.
 A new visit saved without a date gets today's date as its visit date.
 Overall rating: food 40%, service 40%, other 20%, re-weighted over the
 categories that were actually rated.
@@ -171,8 +171,8 @@ def main():
                     v["visited"] = f"{int(m)}/{int(d)}/{y}"
                 dirty = True
         visits = [v for v in (place.get("visits") or []) if has_content(v)]
-        # Newest = most recently posted; then latest visit date; then list order.
-        order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", date_key(visits[i].get("visited")) or (0, 0, 0), i), reverse=True)
+        # Newest = most recently posted; same day -> the one added later in the list.
+        order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
         visits = [visits[i] for i in order]
         # Read-only columns for the Places list in Pages CMS (sortable text, newest = largest).
         cols = {
