@@ -47,25 +47,30 @@
   .review h2{font-size:2rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin-bottom:10px}
   .muted{color:var(--muted)}
   footer{background:var(--deep);color:#b8cfcc;padding:20px 0;font-size:.88rem}
+  .posted{display:inline-block;margin-top:14px;background:var(--buoy);color:#13262b;font-weight:600;font-size:.85rem;padding:4px 10px;border-radius:999px}
+  .hero-photo{margin:0 0 24px;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--line)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
 </style>
 </head>
 <body>
-<div class="trialbar">Trial page: content here comes from Pages CMS.</div>
-<header><div class="wrap" id="head"><a class="back" href="trial.html">← All places</a></div></header>
+<div class="trialbar" id="pbar" hidden>Preview: your ratings show here before they go on the site.</div>
+<header><div class="wrap" id="head"><a class="back" id="back" href="/">← All places</a></div></header>
 <main class="wrap" id="main"><p class="muted">Loading…</p></main>
-<footer><div class="wrap">Ratings are mine, from my most recent visit. Overall = food 40%, service 40%, other 20% (re-weighted when a category isn't rated).</div></footer>
+<footer><div class="wrap">Ratings and review are mine, from my most recent visit. Overall = food 40%, service 40%, other 20% (re-weighted when a category isn't rated).</div></footer>
 <script>
 (async function(){
   const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const it = s => esc(s).replace(/\*([^*]+)\*/g,'<em>$1</em>').replace(/\n+/g,'<br>');
   const pstars = r => `<span class="pstars" aria-hidden="true"><span style="width:${Math.round(r*2)/2/5*100}%">★★★★★</span></span>`;
   const main = document.getElementById('main'), head = document.getElementById('head');
-  const id = new URLSearchParams(location.search).get('id');
+  const params = new URLSearchParams(location.search);
+  const id = params.get('id'), preview = params.get('preview')==='1';
+  if(preview){ document.getElementById('pbar').hidden=false; document.getElementById('back').href='trial.html'; }
   let data;
-  try{ const r = await fetch('data/trial.json',{cache:'no-cache'}); if(!r.ok) throw 0; data = await r.json(); }
+  try{ const r = await fetch(preview?'data/preview.json':'data/site.json',{cache:'no-cache'}); if(!r.ok) throw 0; data = await r.json(); }
   catch(e){ main.innerHTML = '<p class="muted">This page didn\'t load. <a href="" onclick="location.reload();return false">Try again</a>.</p>'; return; }
   const l = data.listings.find(x=>x.id===id);
-  if(!l){ main.innerHTML = '<p class="muted">I couldn\'t find that place. <a href="trial.html">See all places</a>.</p>'; return; }
+  if(!l){ main.innerHTML = '<p class="muted">I couldn\'t find that place. <a href="/">See all places</a>.</p>'; return; }
   document.title = `${l.name} — Astoria.food`;
   const section = (data.sections.find(s=>s.id===l.section)||{}).name || '';
   const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -73,6 +78,8 @@
     if((m=/^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(v))) return `${M[+m[2]-1]}, ${m[1]}`;
     if(/^regularly$/i.test(v)) return 'Regularly'; return v; };
   const m = l.mine;
+  const mq = encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR');
+  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${mq}${l.google&&l.google.placeId?`&query_place_id=${l.google.placeId}`:''}`;
   head.innerHTML += `
     <div class="kind">${esc([l.kind, section].filter(Boolean).join(' · '))}</div>
     <h1>${esc(l.name)}</h1>
@@ -80,11 +87,13 @@
       ${l.lastVisited?`<span>Last visited: ${esc(visited(l.lastVisited))}</span>`:''}
       ${l.address?`<span>${esc(l.address)}</span>`:''}
       ${l.website?`<a href="${esc(l.website)}" target="_blank" rel="noopener">Website</a>`:''}
+      <a href="${esc(mapUrl)}" target="_blank" rel="noopener">Map</a>
       ${l.google&&l.google.url?`<a href="${esc(l.google.url)}" target="_blank" rel="noopener">Google${l.google.rating?` ${l.google.rating.toFixed(1)}★`:''}</a>`:''}
     </div>
+    ${l.posted?`<div class="posted">Review posted ${esc(visited(l.posted.slice(0,7)))}</div>`:''}
     ${m?`<div class="overall"><span class="big">${m.overall.toFixed(1)}</span><div>${pstars(m.overall)}<small>My overall rating</small></div></div>`:''}`;
   const cat = (key,label,weight) => m && m[key]!=null ? `<div class="cat"><h2><span>${esc(label)} <span class="weight">${weight}</span></span>${pstars(m[key])}</h2>${m[key+'Note']?`<p>${it(m[key+'Note'])}</p>`:''}</div>` : '';
-  main.innerHTML = (m ? `<div class="cats">${cat('food','Food','40%')}${cat('service','Service','40%')}${cat('other',m.otherLabel||'Other','20%')}</div>` : '<p class="muted">No ratings for this place yet.</p>')
+  main.innerHTML = (l.photo?`<div class="hero-photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}"></div>`:'') + (m ? `<div class="cats">${cat('food','Food','40%')}${cat('service','Service','40%')}${cat('other',m.otherLabel||'Other','20%')}</div>` : '')
     + (l.review?`<section class="review"><h2>My review</h2><p>${it(l.review)}</p></section>`:'');
 })();
 </script>

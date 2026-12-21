@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "Regularly",
-      "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise."
+      "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
+      "posted": "2026-12-21"
     }
-  ]
+  ],
+  "last_visited": "Regularly",
+  "last_updated": "2026-12-21"
 }

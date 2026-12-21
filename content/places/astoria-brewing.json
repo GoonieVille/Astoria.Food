@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "2/17/2024",
-      "review": "The OG Astoria brewery. These guys have been around for ages. They have a great riverfront location and good food. The beer menu changes regularly, but some of the classics stick around."
+      "review": "The OG Astoria brewery. These guys have been around for ages. They have a great riverfront location and good food. The beer menu changes regularly, but some of the classics stick around.",
+      "posted": "2024-02-17"
     }
-  ]
+  ],
+  "last_visited": "2024-02-17",
+  "last_updated": "2024-02-17"
 }

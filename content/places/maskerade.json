@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "4/11/2025",
-      "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit."
+      "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
+      "posted": "2025-04-11"
     }
-  ]
+  ],
+  "last_visited": "2025-04-11",
+  "last_updated": "2025-04-11"
 }

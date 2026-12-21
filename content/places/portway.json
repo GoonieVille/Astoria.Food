@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "",
-      "review": "Best burgers in town. Just celebrated its 100th birthday!"
+      "review": "Best burgers in town. Just celebrated its 100th birthday!",
+      "posted": "2026-12-21"
     }
-  ]
+  ],
+  "last_visited": "",
+  "last_updated": "2026-12-21"
 }

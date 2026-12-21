@@ -83,6 +83,19 @@
   .skip li{background:var(--deep);border-radius:10px;padding:14px 16px}
   footer{background:var(--deep);color:#b8cfcc;padding:24px 20px;font-size:.88rem}
   .empty{color:var(--muted);font-style:italic}
+  .updatedline{font-size:.9rem;color:#d6e7e5;margin:-28px 0 40px}
+  @media(max-width:760px){.updatedline{margin:4px 0 8px}}
+  .photo{margin:-18px -18px 2px;border-radius:12px 12px 0 0;overflow:hidden;aspect-ratio:16/9;background:var(--line)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .maplink{display:inline-flex;align-items:center;gap:5px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:36px;font-weight:600;font-size:.8rem}
+  .maplink:hover{border-color:var(--ink)}
+  .maplink svg{width:14px;height:14px;fill:var(--salmon)}
+  .mine{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:var(--river);color:#fff;border-radius:8px;padding:6px 10px;min-height:36px;font-size:.88rem}
+  .mine:hover{background:var(--deep)}
+  .mine .src{font-weight:600;font-size:.8rem}
+  .pstars{position:relative;display:inline-block;letter-spacing:1px;line-height:1}
+  .pstars::before{content:'☆☆☆☆☆';opacity:.6}
+  .pstars span{position:absolute;inset:0 auto 0 0;overflow:hidden;white-space:nowrap;color:var(--buoy)}
 </style>
 </head>
 <body>
@@ -91,6 +104,7 @@
     <div>
       <h1>Astoria<span>.food</span></h1>
       <p id="tagline">One local's honest guide to eating and drinking in Astoria, Oregon.</p>
+      <p class="updatedline" id="updatedTop"></p>
     </div>
     <svg viewBox="0 0 600 260" role="img" aria-label="Astoria skyline: the Column on the hill, the Astoria-Megler bridge and a fishing boat on the Columbia River">
       <path d="M0 150 C80 120 140 95 210 92 C260 90 300 110 360 128 C420 146 500 140 600 132 L600 260 L0 260Z" fill="#0b4650"/>
@@ -134,10 +148,11 @@
 </div></footer>
 
 <script>
+const PREVIEW = false;
 (async function(){
   let data;
   try{
-    const res = await fetch('data/listings.json', {cache:'no-cache'});
+    const res = await fetch('data/site.json', {cache:'no-cache'});
     if(!res.ok) throw new Error(res.status);
     data = await res.json();
   }catch(e){
@@ -157,6 +172,7 @@
   document.getElementById('skip').innerHTML = (data.skip||[]).map(k=>`<li><b>${esc(k.name)}.</b>${k.note?' '+esc(k.note):''}</li>`).join('');
   document.getElementById('tagline').textContent = data.site.tagline;
   document.getElementById('updated').textContent = fmtDate(data.site.updated);
+  document.getElementById('updatedTop').textContent = 'Last updated ' + fmtDate(data.site.updated);
 
   const nav = document.getElementById('nav');
   nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#more">More</a><a href="#about">About</a>';
@@ -204,10 +220,19 @@
     const visited = l.lastVisited
       ? `Last visited: <b>${/^\d{4}-\d\d(-\d\d)?$/.test(l.lastVisited) ? fmtMonth(l.lastVisited) : /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(l.lastVisited) ? (([m,dd,y])=>fmtMonth(`${y}-${m}-1`))(l.lastVisited.split('/')) : /^regularly$/i.test(l.lastVisited) ? `Regularly</b> (as of last site update in ${fmtMonth(data.site.updated)})<b>` : esc(l.lastVisited)}</b>`
       : (reviewed ? 'Last visited: <b>date not logged yet</b>' : 'Last visited: <b>not yet</b>');
-    let ratings = ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
+    const half = r => Math.round(r*2)/2;
+    const pstars = r => `<span class="pstars" aria-hidden="true"><span style="width:${half(r)/5*100}%">★★★★★</span></span>`;
+    const mineChip = l.mine ? `<a class="mine" href="place.html?id=${encodeURIComponent(l.id)}${PREVIEW?'&amp;preview=1':''}" title="My rating: ${l.mine.overall} out of 5. Read my latest review"><span class="src">My rating</span>${pstars(l.mine.overall)}<span>${l.mine.overall.toFixed(1)}</span></a>` : '';
+    const g = l.google||{};
+    const mapUrl = g.placeId
+      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}&query_place_id=${g.placeId}`
+      : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}`;
+    const mapChip = `<a class="maplink" href="${esc(mapUrl)}" target="_blank" rel="noopener" title="${esc(l.name)} on a map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Map</a>`;
+    let ratings = mineChip + mapChip + ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
     if(l.section==='stay') ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
+    const photo = l.photo ? `<div class="photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}" loading="lazy" decoding="async"></div>` : '';
     return `<article class="card ${reviewed?'':'unreviewed'}">
-      <div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>
+      ${photo}<div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>
       ${body}
       <div class="meta"><span class="visited">${visited}</span>${ratings}</div>
     </article>`;

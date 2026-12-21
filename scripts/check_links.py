@@ -10,7 +10,7 @@ Run by .github/workflows/check-links.yml. Standard library only.
 import concurrent.futures as cf, datetime, html, json, pathlib, re, ssl, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DATA = json.loads((ROOT / "data" / "listings.json").read_text())
+DATA = json.loads((ROOT / "data" / "site.json").read_text())
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 # Sites that refuse automated visits; a failure there is not treated as broken.

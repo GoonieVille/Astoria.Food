@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "Regularly",
-      "review": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast."
+      "review": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast.",
+      "posted": "2026-12-21"
     }
-  ]
+  ],
+  "last_visited": "Regularly",
+  "last_updated": "2026-12-21"
 }

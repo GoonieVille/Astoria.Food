@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "8/20/2026",
-      "review": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar."
+      "review": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar.",
+      "posted": "2026-08-20"
     }
-  ]
+  ],
+  "last_visited": "2026-08-20",
+  "last_updated": "2026-08-20"
 }

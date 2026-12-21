@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
-"""Refresh Google star ratings in data/listings.json using the Google Places API (New).
+"""Refresh Google star ratings in data/google.json using the Google Places API (New).
+
+Places come from content/places/*.json (edited in Pages CMS); results are stored
+by place id in data/google.json, which scripts/build_site.py merges into the site.
 
 Run by the weekly GitHub Action (.github/workflows/refresh-ratings.yml).
 Needs a GOOGLE_PLACES_API_KEY secret. Only the standard library is used.
 
 - Listings without a google.placeId are looked up once by name ("<name>, Astoria, OR")
   and the place ID is saved, so later runs fetch that exact listing.
-- To pin a listing manually, set "google": {"placeId": "..."} in listings.json,
-  or "google": {"query": "Exact Google name"} to steer the name search.
-- Set "google": {"skip": true} to leave a listing alone.
+- To pin a listing manually, set its entry in data/google.json to {"placeId": "..."},
+  or {"query": "Exact Google name"} to steer the name search.
+- Set {"skip": true} to leave a listing alone.
 """
 import datetime, json, os, pathlib, sys, urllib.request
 
 KEY = os.environ.get("GOOGLE_PLACES_API_KEY")
-DATA = pathlib.Path(__file__).resolve().parent.parent / "data" / "listings.json"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "google.json"
 TODAY = datetime.date.today().isoformat()
 FIELDS = "id,displayName,rating,userRatingCount,googleMapsUri"
 ASTORIA = {"circle": {"center": {"latitude": 46.1879, "longitude": -123.8313}, "radius": 15000.0}}
@@ -29,8 +33,7 @@ def call(url, body=None, mask=FIELDS):
         return json.load(r)
 
 
-def lookup(listing):
-    g = listing.get("google") or {}
+def lookup(listing, g):
     if g.get("placeId"):
         return call(f"https://places.googleapis.com/v1/places/{g['placeId']}")
     q = g.get("query") or f"{listing['name']}, {listing.get('address') or ''} Astoria, OR".replace(" ,", ",")
@@ -44,19 +47,23 @@ def lookup(listing):
 def main():
     if not KEY:
         sys.exit("GOOGLE_PLACES_API_KEY is not set")
-    data = json.loads(DATA.read_text())
+    data = json.loads(DATA.read_text()) if DATA.exists() else {}
+    store = data.setdefault("places", {})
     changed = 0
-    for l in data["listings"]:
-        g = l.get("google") or {}
+    for path in sorted((ROOT / "content" / "places").glob("*.json")):
+        pid = path.stem
+        l = json.loads(path.read_text())
+        l.setdefault("name", pid)
+        g = store.get(pid) or {}
         if g.get("skip"):
             continue
         try:
-            p = lookup(l)
+            p = lookup(l, g)
         except Exception as e:  # keep going; one bad listing shouldn't stop the run
             print(f"! {l['name']}: {e}")
             continue
         if not p:
-            print(f"? {l['name']}: no match — add google.placeId by hand")
+            print(f"? {l['name']}: no match — add a placeId for {pid} in data/google.json")
             continue
         new = {"placeId": p["id"], "rating": p.get("rating"), "count": p.get("userRatingCount"),
                "url": p.get("googleMapsUri"), "asOf": TODAY, "matchedName": p.get("displayName", {}).get("text")}
@@ -64,9 +71,9 @@ def main():
             new["query"] = g["query"]
         if new != {**g, "asOf": TODAY}:
             changed += 1
-        l["google"] = new
+        store[pid] = new
         print(f"✓ {l['name']} → {new['matchedName']} {new['rating']}")
-    data["site"]["ratingsUpdated"] = TODAY
+    data["ratingsUpdated"] = TODAY
     DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     print(f"{changed} listing(s) changed")
 

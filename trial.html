@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astoria.food (CMS trial)</title>
+<title>Astoria.food (preview with my ratings)</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="A local restaurant guide website with cards for restaurants, food trucks, coffee shops, breweries, wine and cocktail bars, and hotels. Each card shows a short review, last-visited date, and star-rating links to Google, Yelp and Travelocity. Visitors can search and filter reviewed and not-yet-reviewed places.">
 <meta name="description" content="One local's honest guide to the restaurants, food trucks, coffee, beer, wine and cocktails of Astoria, Oregon.">
@@ -86,6 +86,13 @@
   .empty{color:var(--muted);font-style:italic}
   .trialbar{background:var(--buoy);color:#13262b;padding:8px 20px;font-size:.9rem;text-align:center}
   .trialbar a{font-weight:600}
+  .updatedline{font-size:.9rem;color:#d6e7e5;margin:-28px 0 40px}
+  @media(max-width:760px){.updatedline{margin:4px 0 8px}}
+  .photo{margin:-18px -18px 2px;border-radius:12px 12px 0 0;overflow:hidden;aspect-ratio:16/9;background:var(--line)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .maplink{display:inline-flex;align-items:center;gap:5px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:36px;font-weight:600;font-size:.8rem}
+  .maplink:hover{border-color:var(--ink)}
+  .maplink svg{width:14px;height:14px;fill:var(--salmon)}
   .mine{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:var(--river);color:#fff;border-radius:8px;padding:6px 10px;min-height:36px;font-size:.88rem}
   .mine:hover{background:var(--deep)}
   .mine .src{font-weight:600;font-size:.8rem}
@@ -95,12 +102,13 @@
 </style>
 </head>
 <body>
-<div class="trialbar">Trial page: content here comes from Pages CMS. The live site at <a href="/">astoria.food</a> still comes from the Google Doc.</div>
+<div class="trialbar">Preview: this page shows your ratings before they go on the site. The live site is <a href="/">astoria.food</a>.</div>
 <header class="hero">
   <div class="wrap">
     <div>
       <h1>Astoria<span>.food</span></h1>
       <p id="tagline">One local's honest guide to eating and drinking in Astoria, Oregon.</p>
+      <p class="updatedline" id="updatedTop"></p>
     </div>
     <svg viewBox="0 0 600 260" role="img" aria-label="Astoria skyline: the Column on the hill, the Astoria-Megler bridge and a fishing boat on the Columbia River">
       <path d="M0 150 C80 120 140 95 210 92 C260 90 300 110 360 128 C420 146 500 140 600 132 L600 260 L0 260Z" fill="#0b4650"/>
@@ -144,10 +152,11 @@
 </div></footer>
 
 <script>
+const PREVIEW = true;
 (async function(){
   let data;
   try{
-    const res = await fetch('data/trial.json', {cache:'no-cache'});
+    const res = await fetch('data/preview.json', {cache:'no-cache'});
     if(!res.ok) throw new Error(res.status);
     data = await res.json();
   }catch(e){
@@ -167,6 +176,7 @@
   document.getElementById('skip').innerHTML = (data.skip||[]).map(k=>`<li><b>${esc(k.name)}.</b>${k.note?' '+esc(k.note):''}</li>`).join('');
   document.getElementById('tagline').textContent = data.site.tagline;
   document.getElementById('updated').textContent = fmtDate(data.site.updated);
+  document.getElementById('updatedTop').textContent = 'Last updated ' + fmtDate(data.site.updated);
 
   const nav = document.getElementById('nav');
   nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#more">More</a><a href="#about">About</a>';
@@ -216,11 +226,17 @@
       : (reviewed ? 'Last visited: <b>date not logged yet</b>' : 'Last visited: <b>not yet</b>');
     const half = r => Math.round(r*2)/2;
     const pstars = r => `<span class="pstars" aria-hidden="true"><span style="width:${half(r)/5*100}%">★★★★★</span></span>`;
-    const mineChip = l.mine ? `<a class="mine" href="place.html?id=${encodeURIComponent(l.id)}" title="My rating: ${l.mine.overall} out of 5. See the details"><span class="src">My rating</span>${pstars(l.mine.overall)}<span>${l.mine.overall.toFixed(1)}</span></a>` : '';
-    let ratings = mineChip + ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
+    const mineChip = l.mine ? `<a class="mine" href="place.html?id=${encodeURIComponent(l.id)}${PREVIEW?'&amp;preview=1':''}" title="My rating: ${l.mine.overall} out of 5. Read my latest review"><span class="src">My rating</span>${pstars(l.mine.overall)}<span>${l.mine.overall.toFixed(1)}</span></a>` : '';
+    const g = l.google||{};
+    const mapUrl = g.placeId
+      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}&query_place_id=${g.placeId}`
+      : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}`;
+    const mapChip = `<a class="maplink" href="${esc(mapUrl)}" target="_blank" rel="noopener" title="${esc(l.name)} on a map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Map</a>`;
+    let ratings = mineChip + mapChip + ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
     if(l.section==='stay') ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
+    const photo = l.photo ? `<div class="photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}" loading="lazy" decoding="async"></div>` : '';
     return `<article class="card ${reviewed?'':'unreviewed'}">
-      <div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>
+      ${photo}<div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>
       ${body}
       <div class="meta"><span class="visited">${visited}</span>${ratings}</div>
     </article>`;

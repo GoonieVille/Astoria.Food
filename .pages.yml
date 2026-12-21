@@ -1,6 +1,13 @@
-# Pages CMS configuration for Astoria.food (trial).
-# Edits here are saved to content/ and shown on astoria.food/trial.html.
-# The live home page still comes from the Google Doc until we switch.
+# Pages CMS configuration for Astoria.food.
+# Edits are saved to content/ (and photos to images/places/); a GitHub Action
+# then rebuilds data/site.json, which astoria.food shows.
+
+media:
+  input: images/places
+  output: /images/places
+  categories: [image]
+  rename: safe
+  maxsize: 8MB
 
 content:
   - name: places
@@ -10,9 +17,9 @@ content:
     format: json
     filename: "{primary}.json"
     view:
-      fields: [name, section, kind]
+      fields: [name, section, last_visited, last_updated]
       primary: name
-      sort: [name, section]
+      sort: [name, section, last_visited, last_updated]
       search: [name, kind]
       default:
         sort: name
@@ -44,6 +51,24 @@ content:
       - name: address
         label: Address
         type: string
+      - name: photo
+        label: Photo
+        type: image
+        description: Shown on the listing card and the review page. Landscape photos work best.
+      - name: photo_alt
+        label: Photo description
+        type: string
+        description: A few words describing the photo, for people using screen readers.
+      - name: last_visited
+        label: Last visited
+        type: string
+        readonly: true
+        description: Filled in automatically from the newest visit.
+      - name: last_updated
+        label: Last updated
+        type: string
+        readonly: true
+        description: Filled in automatically. The date the newest review was posted.
       - name: featured
         label: Featured
         type: boolean
@@ -108,6 +133,11 @@ content:
           - name: other_note
             label: About the other
             type: text
+          - name: posted
+            label: Posted
+            type: string
+            readonly: true
+            description: Filled in automatically the day you save a new visit.
 
   - name: site
     label: Site pages
@@ -118,6 +148,10 @@ content:
       - name: tagline
         label: Tagline
         type: string
+      - name: show_ratings
+        label: Show my ratings on the site
+        type: boolean
+        description: Off = your food/service/other ratings stay hidden on astoria.food (you can still see them on astoria.food/trial.html).
       - name: about
         label: Why this site exists
         description: "One box per paragraph. Links: [link text](https://example.com). Italics: *word*."

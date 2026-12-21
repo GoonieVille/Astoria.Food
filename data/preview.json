@@ -39,6 +39,7 @@
       "status": "reviewed",
       "review": "A tiny truck with a lot of heart, Alma's is a family operation that manages to bring us better Mexican food than any of the dozen other trucks or sit-down restaurants in town. In typical truck fashion, it's walk-up with no seating. Just wander over and pick something from the pictorial menu on the side of the truck. You won't be disappointed.",
       "lastVisited": "Regularly",
+      "posted": "2026-12-21",
       "mine": {
         "overall": 5.0,
         "food": 5.0,
@@ -46,16 +47,6 @@
         "service": 5.0,
         "serviceNote": "It's usually just Alma. This time was no exception. She always suggests I take the hot sauce and she's always right, but I'm unpredictable enough to skip it sometimes. I'm always wrong when I do it..."
       },
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "A tiny truck with a lot of heart, Alma's is a family operation that manages to bring us better Mexican food than any of the dozen other trucks or sit-down restaurants in town. In typical truck fashion, it's walk-up with no seating. Just wander over and pick something from the pictorial menu on the side of the truck. You won't be disappointed.",
-          "food": "5",
-          "food_note": "Tacos. Is there a more perfect food? I had the carne asada. Couldn't be better.",
-          "service": "5",
-          "service_note": "It's usually just Alma. This time was no exception. She always suggests I take the hot sauce and she's always right, but I'm unpredictable enough to skip it sometimes. I'm always wrong when I do it... "
-        }
-      ],
       "website": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
       "google": {
         "placeId": "ChIJrRzwKzR7k1QRbsc-1zTXa4g",
@@ -74,12 +65,7 @@
       "status": "reviewed",
       "review": "The OG Astoria brewery. These guys have been around for ages. They have a great riverfront location and good food. The beer menu changes regularly, but some of the classics stick around.",
       "lastVisited": "2024-02-17",
-      "visits": [
-        {
-          "visited": "2/17/2024",
-          "review": "The OG Astoria brewery. These guys have been around for ages. They have a great riverfront location and good food. The beer menu changes regularly, but some of the classics stick around."
-        }
-      ],
+      "posted": "2024-02-17",
       "website": "https://www.facebook.com/astoriabrewingco/",
       "address": "144 11th St",
       "google": {
@@ -99,12 +85,7 @@
       "status": "reviewed",
       "review": "These folks roast their beans in-house. Until recently, that was all done on a massive steampunk roaster in the middle of the building. I don't know if it's going to come back to life, but right now they're roasting a few blocks away in an ever bigger roaster! Even if you're not into coffee, this is the best place in town for tea and for a lot of Astoria memorabilia. If you're into the Goonies, this place was featured in the movie and it's only a few blocks from the Goonies house.",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "These folks roast their beans in-house. Until recently, that was all done on a massive steampunk roaster in the middle of the building. I don't know if it's going to come back to life, but right now they're roasting a few blocks away in an ever bigger roaster! Even if you're not into coffee, this is the best place in town for tea and for a lot of Astoria memorabilia. If you're into the Goonies, this place was featured in the movie and it's only a few blocks from the Goonies house."
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.astoriacoffee.co/",
       "address": "304 37th St",
       "google": {
@@ -140,12 +121,7 @@
       "status": "reviewed",
       "review": "Originally a food truck, these folks did such a great job it was inevitable they'd find a location where folks could sit down and enjoy a bigger meal. They're now inside of Pier 39. The menu includes Middle Eastern classics like shawarma, falafel, hummus, dolmas and of course baklava.",
       "lastVisited": "2026-08-14",
-      "visits": [
-        {
-          "visited": "8/14/2026",
-          "review": "Originally a food truck, these folks did such a great job it was inevitable they'd find a location where folks could sit down and enjoy a bigger meal. They're now inside of Pier 39. The menu includes Middle Eastern classics like shawarma, falafel, hummus, dolmas and of course baklava."
-        }
-      ],
+      "posted": "2026-08-14",
       "website": "https://www.facebook.com/p/Athena-Mediterranean-Kitchen-61556890634429/",
       "google": {
         "placeId": "ChIJNcb9LqF7k1QRJ6zR6U31JN4",
@@ -164,12 +140,7 @@
       "status": "reviewed",
       "review": "While they have a proper whiskey selection, they also do great craft cocktails and have a very nice menu of small plates; cheese and charcuterie of course, but also smoked salmon, roasted veggies, and other tasty bites. Hours are unpredictable, so check before you head over… Fortunately, there are plenty of other options within stumbling distance.",
       "lastVisited": "2022-12-03",
-      "visits": [
-        {
-          "visited": "12/3/2022",
-          "review": "While they have a proper whiskey selection, they also do great craft cocktails and have a very nice menu of small plates; cheese and charcuterie of course, but also smoked salmon, roasted veggies, and other tasty bites. Hours are unpredictable, so check before you head over… Fortunately, there are plenty of other options within stumbling distance."
-        }
-      ],
+      "posted": "2022-12-03",
       "website": "https://www.facebook.com/Blaylockswhiskeybar/",
       "google": {
         "placeId": "ChIJFZ5Kxcx7k1QRK2MPpE9B_tE",
@@ -188,12 +159,7 @@
       "status": "reviewed",
       "review": "More than just a business, the Scorcher is a co-op. In other words, the workers are owners and everyone plays a part in running the show. The bread is baked fresh daily with love, so be sure to come by early or risk missing something delicious that might have sold out. Worth noting; they only do bagels on Mondays.",
       "lastVisited": "2026-11-14",
-      "visits": [
-        {
-          "visited": "11/14/2026",
-          "review": "More than just a business, the Scorcher is a co-op. In other words, the workers are owners and everyone plays a part in running the show. The bread is baked fresh daily with love, so be sure to come by early or risk missing something delicious that might have sold out. Worth noting; they only do bagels on Mondays."
-        }
-      ],
+      "posted": "2026-11-14",
       "website": "http://www.bluescorcher.coop/",
       "google": {
         "placeId": "ChIJuxw-S0l7k1QRrqZFSOXxvkw",
@@ -227,12 +193,7 @@
       "kind": "Boutique hotel",
       "status": "initial",
       "review": "It's pronounced \"bo lin\" like proper mariners would pronounce the name of the knot. A contender for the new high end boutique hotel in town. They also have a very nice bar called - of course - The Knot.",
-      "visits": [
-        {
-          "review": "It's pronounced \"bo lin\" like proper mariners would pronounce the name of the knot. A contender for the new high end boutique hotel in town. They also have a very nice bar called - of course - The Knot.",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://bowlinehotel.com/",
       "google": {
         "placeId": "ChIJTYZSC_N7k1QR7AFQTPfqruU",
@@ -251,12 +212,7 @@
       "status": "reviewed",
       "review": "An iconic local fish and chips spot. They make only two things; fish… and chips - from an old boat. In summertime, the line for fish and chips will extend a city block or more. The fish is albacore tuna, and it's cooked perfectly. It's very different from classic English fish and chips (cod or haddock), but it's sooo good.",
       "lastVisited": "2026-03-11",
-      "visits": [
-        {
-          "visited": "3/11/2026",
-          "review": "An iconic local fish and chips spot. They make only two things; fish… and chips - from an old boat. In summertime, the line for fish and chips will extend a city block or more. The fish is albacore tuna, and it's cooked perfectly. It's very different from classic English fish and chips (cod or haddock), but it's sooo good."
-        }
-      ],
+      "posted": "2026-03-11",
       "website": "https://bowpicker.com/",
       "google": {
         "placeId": "ChIJecscLUl7k1QRENbj1gR19pM",
@@ -274,12 +230,7 @@
       "status": "reviewed",
       "review": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar.",
       "lastVisited": "2026-08-20",
-      "visits": [
-        {
-          "visited": "8/20/2026",
-          "review": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar."
-        }
-      ],
+      "posted": "2026-08-20",
       "website": "https://www.breakside.com/",
       "google": {
         "placeId": "ChIJv1ZZ6CR7k1QR8-daR-OIHls",
@@ -298,12 +249,7 @@
       "status": "reviewed",
       "review": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!"
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.facebook.com/beers4all/",
       "google": {
         "placeId": "ChIJwYwCW0l7k1QRsLM_cvC5kno",
@@ -322,12 +268,7 @@
       "status": "reviewed",
       "review": "Not only do they have great food, but the view is spectacular. It's one of the few options not right in the center of town, but everything in Astoria is in walking distance, so don't sweat it!",
       "lastVisited": "2025-11-01",
-      "visits": [
-        {
-          "visited": "11/1/2025",
-          "review": "Not only do they have great food, but the view is spectacular. It's one of the few options not right in the center of town, but everything in Astoria is in walking distance, so don't sweat it!"
-        }
-      ],
+      "posted": "2025-11-01",
       "website": "https://bridgewaterbistro.com/",
       "google": {
         "placeId": "ChIJv-UkEclkk1QRwQxEvJ3kGug",
@@ -346,12 +287,7 @@
       "status": "reviewed",
       "review": "For such a tiny spot, this place manages to cram in a great selection of really good wine. Obviously tradeoffs must be made in order to fit such a small space, but the owner does a wonderful job of not only keeping the selections fresh, but offering something for all tastes. Brut also offers a rotating selection of interesting food accompaniments for your tasting. You'll often find that local restaurants partner with Brut to create unique pairings to go with their menu.",
       "lastVisited": "2026-12-01",
-      "visits": [
-        {
-          "visited": "12/1/2026",
-          "review": "For such a tiny spot, this place manages to cram in a great selection of really good wine. Obviously tradeoffs must be made in order to fit such a small space, but the owner does a wonderful job of not only keeping the selections fresh, but offering something for all tastes. Brut also offers a rotating selection of interesting food accompaniments for your tasting. You'll often find that local restaurants partner with Brut to create unique pairings to go with their menu."
-        }
-      ],
+      "posted": "2026-12-01",
       "website": "https://www.brutwineastoria.com/",
       "google": {
         "placeId": "ChIJLQNFpjJ7k1QRlX3QlAw355o",
@@ -386,12 +322,7 @@
       "status": "reviewed",
       "review": "These folks make beer in classic German/Czech style. Normally I would recommend you visit them in the brewery where 8th street hits the river, but their riverfront building collapsed into the river, so they have a new presence at 13th and Duane.",
       "lastVisited": "2026-11-24",
-      "visits": [
-        {
-          "visited": "11/24/2026",
-          "review": "These folks make beer in classic German/Czech style. Normally I would recommend you visit them in the brewery where 8th street hits the river, but their riverfront building collapsed into the river, so they have a new presence at 13th and Duane."
-        }
-      ],
+      "posted": "2026-11-24",
       "website": "https://www.buoybeer.com/",
       "google": {
         "placeId": "ChIJrVtq9jV7k1QRwvUmoGhZi50",
@@ -410,12 +341,7 @@
       "status": "reviewed",
       "review": "A literal hole in the wall, Busu started out as walk-up Japanese food. These days, chef Kenzo has started alternating between sit-down dinners (reservations recommended) and the occasional pop-up that harkens back to Busu's walk-up origins. Kenzo focuses on locally-sourced food, often foraging his own mushrooms or seafood. Highly recommended.",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "A literal hole in the wall, Busu started out as walk-up Japanese food. These days, chef Kenzo has started alternating between sit-down dinners (reservations recommended) and the occasional pop-up that harkens back to Busu's walk-up origins. Kenzo focuses on locally-sourced food, often foraging his own mushrooms or seafood. Highly recommended."
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.instagram.com/busu_astoria/?hl=en",
       "google": {
         "placeId": "ChIJK9eeFzJ7k1QR2nRUFPxDpqE",
@@ -433,12 +359,7 @@
       "kind": "Hotel · Over the water",
       "status": "initial",
       "review": "At the top of the list, the Cannery Pier is an experience. It sits out over the water and all of the rooms have epic views with spa tubs. It's also the most expensive spot in town, but that's because there's nothing else like it.",
-      "visits": [
-        {
-          "review": "At the top of the list, the Cannery Pier is an experience. It sits out over the water and all of the rooms have epic views with spa tubs. It's also the most expensive spot in town, but that's because there's nothing else like it.",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.cannerypierhotel.com/",
       "google": {
         "placeId": "ChIJXQjsTclkk1QRZ2f6c-yEv44",
@@ -457,12 +378,7 @@
       "status": "reviewed",
       "review": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars.",
       "lastVisited": "2026-07",
-      "visits": [
-        {
-          "visited": "Jul, 2026",
-          "review": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars."
-        }
-      ],
+      "posted": "2026-07",
       "website": "https://www.facebook.com/profile.php/?id=100063738214692",
       "address": "1196 Marine Dr",
       "google": {
@@ -482,12 +398,7 @@
       "status": "reviewed",
       "review": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast.",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast."
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "http://www.thecoffeegirl.com/",
       "google": {
         "placeId": "ChIJMe37I297k1QROYuxCI4-Aew",
@@ -505,12 +416,7 @@
       "kind": "Downtown hotel",
       "status": "initial",
       "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
-      "visits": [
-        {
-          "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://commodorehotelastoria.com/",
       "google": {
         "placeId": "ChIJU3EsD1Z7k1QRcUXoRWmEc1A",
@@ -528,12 +434,7 @@
       "kind": "Hotel (formerly the Crest Motel)",
       "status": "initial",
       "review": "This *was* a classic American roadside motel with epic views. The views haven't changed, but the hotel sure has! The new owners spent a lot of time (and assuredly money too) into modernizing it. I haven't stayed there, but I've been through the property and it looks great!",
-      "visits": [
-        {
-          "review": "This *was* a classic American roadside motel with epic views. The views haven't changed, but the hotel sure has! The new owners spent a lot of time (and assuredly money too) into modernizing it. I haven't stayed there, but I've been through the property and it looks great!",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.herondalehotel.com/",
       "google": {
         "placeId": "ChIJE3aT1nh7k1QREHAa8GLFyYY",
@@ -552,12 +453,7 @@
       "status": "reviewed",
       "review": "This place is - hands down - the best restaurant in town. The farm to table trend finally caught up with Astoria in the most spectacular way. Everything is fresh, local, and delicious. The menu changes regularly to incorporate the latest fresh local ingredients. It's always a treat! Check out their Instagram for drool-worth content. Reservations recommended.",
       "lastVisited": "2026-10-04",
-      "visits": [
-        {
-          "visited": "10/4/2026",
-          "review": "This place is - hands down - the best restaurant in town. The farm to table trend finally caught up with Astoria in the most spectacular way. Everything is fresh, local, and delicious. The menu changes regularly to incorporate the latest fresh local ingredients. It's always a treat! Check out their Instagram for drool-worth content. Reservations recommended."
-        }
-      ],
+      "posted": "2026-10-04",
       "website": "https://www.instagram.com/restaurant.daphne",
       "featured": true,
       "google": {
@@ -577,12 +473,7 @@
       "status": "reviewed",
       "review": "You'll swear you stepped through a portal from the Pacific Northwest to the South Pacific. They have a great selection of signature Tiki cocktails, each served in its own special Tiki mug. And the food is definitely better than your average bar fare.",
       "lastVisited": "2026-09-27",
-      "visits": [
-        {
-          "visited": "9/27/2026",
-          "review": "You'll swear you stepped through a portal from the Pacific Northwest to the South Pacific. They have a great selection of signature Tiki cocktails, each served in its own special Tiki mug. And the food is definitely better than your average bar fare."
-        }
-      ],
+      "posted": "2026-09-27",
       "website": "https://www.deadmansisle.com/",
       "google": {
         "placeId": "ChIJDY5-2Vt7k1QRyp6xU7GgoyA",
@@ -601,12 +492,7 @@
       "status": "reviewed",
       "review": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi.",
       "lastVisited": "2026-09-19",
-      "visits": [
-        {
-          "visited": "9/19/2026",
-          "review": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi."
-        }
-      ],
+      "posted": "2026-09-19",
       "website": "https://m.facebook.com/eljarocho175/",
       "google": {
         "placeId": "ChIJOdtD_k97k1QRlvFggJeM08M",
@@ -625,12 +511,7 @@
       "status": "reviewed",
       "review": "Traditional Italian cuisine. They focus on the essentials of classic Italian recipes and they do it very well. Prices are a little higher than average in town, but I can't complain at all about the value.",
       "lastVisited": "2026-08-03",
-      "visits": [
-        {
-          "visited": "8/3/2026",
-          "review": "Traditional Italian cuisine. They focus on the essentials of classic Italian recipes and they do it very well. Prices are a little higher than average in town, but I can't complain at all about the value."
-        }
-      ],
+      "posted": "2026-08-03",
       "website": "https://www.fedeastoria.com/",
       "google": {
         "placeId": "ChIJPRG1gLp7k1QRyuh3BPCybRk",
@@ -649,12 +530,7 @@
       "status": "reviewed",
       "review": "Three different bars with multiple taps in each. The upstairs has a wood-fired pizza oven and the best view. The main pub is cozy, but always crowded: it'll definitely be packed on the weekend. The food and beer choices are different at each bar, so if you don't find what you like when you walk in, try wandering around! They're also family-friendly and they have music on Sunday nights.",
       "lastVisited": "2026-10-30",
-      "visits": [
-        {
-          "visited": "10/30/2026",
-          "review": "Three different bars with multiple taps in each. The upstairs has a wood-fired pizza oven and the best view. The main pub is cozy, but always crowded: it'll definitely be packed on the weekend. The food and beer choices are different at each bar, so if you don't find what you like when you walk in, try wandering around! They're also family-friendly and they have music on Sunday nights."
-        }
-      ],
+      "posted": "2026-10-30",
       "website": "http://www.fortgeorgebrewery.com/",
       "google": {
         "placeId": "ChIJdcLOS0l7k1QRqSywtIrereQ",
@@ -673,12 +549,7 @@
       "status": "reviewed",
       "review": "French fries (Belgian, actually) and ice cream are a surprisingly good combo. They're both good, but if I had to pick just one, it'd be the ice cream. Bonus points for the fact that it's all made on site! You'll find new flavors all the time.",
       "lastVisited": "2025-08-25",
-      "visits": [
-        {
-          "visited": "8/25/2025",
-          "review": "French fries (Belgian, actually) and ice cream are a surprisingly good combo. They're both good, but if I had to pick just one, it'd be the ice cream. Bonus points for the fact that it's all made on site! You'll find new flavors all the time."
-        }
-      ],
+      "posted": "2025-08-25",
       "website": "https://www.friteandscoop.com/",
       "google": {
         "placeId": "ChIJ0ylTc0l7k1QRl4RQWtPFm-4",
@@ -697,12 +568,7 @@
       "status": "reviewed",
       "review": "This deli belongs in the list with my favorite restaurants in town. In fact, this is a good time to point out that the entire neighborhood around Gaetano's is packed with great choices for food and drink. The sandwiches here are excellent and they have a nice deli case with salads, cold cuts, cheeses and multiple options for noshing.",
       "lastVisited": "2026-11-20",
-      "visits": [
-        {
-          "visited": "11/20/2026",
-          "review": "This deli belongs in the list with my favorite restaurants in town. In fact, this is a good time to point out that the entire neighborhood around Gaetano's is packed with great choices for food and drink. The sandwiches here are excellent and they have a nice deli case with salads, cold cuts, cheeses and multiple options for noshing."
-        }
-      ],
+      "posted": "2026-11-20",
       "website": "https://www.gaetanosmarketanddeli.com/",
       "google": {
         "placeId": "ChIJyZtfvlR7k1QRl86r6TOOZko",
@@ -737,12 +603,7 @@
       "status": "reviewed",
       "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well.",
       "lastVisited": "2024-11-29",
-      "visits": [
-        {
-          "visited": "11/29/2024",
-          "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well."
-        }
-      ],
+      "posted": "2024-11-29",
       "website": "https://www.facebook.com/himaniindian/",
       "google": {
         "placeId": "ChIJrSN3L0p7k1QR4grIyl0N3No",
@@ -760,12 +621,7 @@
       "kind": "Historic hotel",
       "status": "initial",
       "review": "The Elliott was renovated not long ago and they did a lovely job. The rooms are nicely appointed and packed with modern features like heated floors, in-room fireplaces, and great beds.",
-      "visits": [
-        {
-          "review": "The Elliott was renovated not long ago and they did a lovely job. The rooms are nicely appointed and packed with modern features like heated floors, in-room fireplaces, and great beds.",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://hotelelliott.com/",
       "google": {
         "placeId": "ChIJIdkX50t7k1QRza39ixJfwY0",
@@ -800,12 +656,7 @@
       "status": "reviewed",
       "review": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!",
       "lastVisited": "2026-10-03",
-      "visits": [
-        {
-          "visited": "10/3/2026",
-          "review": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!"
-        }
-      ],
+      "posted": "2026-10-03",
       "website": "https://www.facebook.com/Inferno-Lounge-1565865660367480/",
       "google": {
         "placeId": "ChIJaU3jikl7k1QRo-Mm7prshwY",
@@ -823,12 +674,7 @@
       "status": "reviewed",
       "review": "It shouldn't be a surprise to find good Filipino food in Astoria. OK, maybe it should, but I'm not complaining. Check her socials because she'll announce specials, then within a few hours she's sold out. The locals really have responded well and for good reason. Josie makes delicious food.",
       "lastVisited": "2026-07-19",
-      "visits": [
-        {
-          "visited": "7/19/2026",
-          "review": "It shouldn't be a surprise to find good Filipino food in Astoria. OK, maybe it should, but I'm not complaining. Check her socials because she'll announce specials, then within a few hours she's sold out. The locals really have responded well and for good reason. Josie makes delicious food."
-        }
-      ],
+      "posted": "2026-07-19",
       "website": "https://www.facebook.com/p/Josies-Flipn-the-Kitchn-61584454755642/",
       "google": {
         "placeId": "ChIJdfMhSwBlk1QRrYUwxS02UDc",
@@ -847,12 +693,7 @@
       "status": "reviewed",
       "review": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
       "lastVisited": "2026-11-29",
-      "visits": [
-        {
-          "visited": "11/29/2026",
-          "review": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night."
-        }
-      ],
+      "posted": "2026-11-29",
       "website": "https://labortemplebar.com/",
       "google": {
         "placeId": "ChIJg0KCr0t7k1QRN6cboxsqd_U",
@@ -871,12 +712,7 @@
       "status": "reviewed",
       "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give here a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?",
       "lastVisited": "2026-12-12",
-      "visits": [
-        {
-          "visited": "12/12/2026",
-          "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give here a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?"
-        }
-      ],
+      "posted": "2026-12-12",
       "website": "https://www.facebook.com/taquerialoscompas22/",
       "address": "432 W Marine Dr (Portway pod)",
       "google": {
@@ -896,12 +732,7 @@
       "status": "reviewed",
       "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
       "lastVisited": "2025-04-11",
-      "visits": [
-        {
-          "visited": "4/11/2025",
-          "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit."
-        }
-      ],
+      "posted": "2025-04-11",
       "website": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
       "google": {
         "placeId": "ChIJiWqgRo57k1QRYAdOsazWuE8",
@@ -920,12 +751,7 @@
       "status": "reviewed",
       "review": "The largest cocktail bar in town with the broadest selection of food and drinks. Pool tables, multiple bars and an upstairs arcade all mean you have multiple options to hang out, enjoy a meal or a snack and get a drink. Their tater tots are exceptional.",
       "lastVisited": "2025-02-17",
-      "visits": [
-        {
-          "visited": "2/17/2025",
-          "review": "The largest cocktail bar in town with the broadest selection of food and drinks. Pool tables, multiple bars and an upstairs arcade all mean you have multiple options to hang out, enjoy a meal or a snack and get a drink. Their tater tots are exceptional."
-        }
-      ],
+      "posted": "2025-02-17",
       "website": "http://www.merrytimebar.com/",
       "google": {
         "placeId": "ChIJSZRBLEp7k1QRgZPnUi4d9W0",
@@ -943,12 +769,7 @@
       "status": "reviewed",
       "review": "This one is a unique offering in Astoria. They're specifically Oaxacan - not just generic \"Mexican.\" So you'll find their Oaxacan touch added to the home-made tortillas and mole, among other things. Delicious food and they're open all day, so you can get breakfast, lunch or dinner here!",
       "lastVisited": "2026-05-10",
-      "visits": [
-        {
-          "visited": "5/10/2026",
-          "review": "This one is a unique offering in Astoria. They're specifically Oaxacan - not just generic \"Mexican.\" So you'll find their Oaxacan touch added to the home-made tortillas and mole, among other things. Delicious food and they're open all day, so you can get breakfast, lunch or dinner here!"
-        }
-      ],
+      "posted": "2026-05-10",
       "website": "https://montealbanmexicanrestaurantor.com/",
       "google": {
         "placeId": "ChIJr6fVO-57k1QRmUhV_u5WmBs",
@@ -966,12 +787,7 @@
       "kind": "Thai · Warrenton",
       "status": "initial",
       "review": "Best Thai. In Warrenton, just across the bridge.",
-      "visits": [
-        {
-          "review": "Best Thai. In Warrenton, just across the bridge.",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.facebook.com/nisasthaifood/",
       "google": {
         "placeId": "ChIJ0ce5aj9kk1QR8C0-letNv90",
@@ -989,12 +805,7 @@
       "kind": "Budget hotel · Hostel-style",
       "status": "initial",
       "review": "If you'd like to save a few pennies, but still stay in the heart of town, the Norblad is your spot. It's closer to a hostel than a hotel, so expect to see cyclists, backpackers, and other folks on a budget. It's a fun spot, but be sure to check your expectations first because you might have to share a bathroom.",
-      "visits": [
-        {
-          "review": "If you'd like to save a few pennies, but still stay in the heart of town, the Norblad is your spot. It's closer to a hostel than a hotel, so expect to see cyclists, backpackers, and other folks on a budget. It's a fun spot, but be sure to check your expectations first because you might have to share a bathroom.",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.norbladhotel.com/",
       "google": {
         "placeId": "ChIJEdXkU0l7k1QRBrQASsK7sng",
@@ -1013,12 +824,7 @@
       "status": "reviewed",
       "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise."
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://obeliskbeer.com/landing/",
       "google": {
         "placeId": "ChIJgXkQ7VF7k1QRJfkLPr-EP4E",
@@ -1037,12 +843,7 @@
       "status": "reviewed",
       "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
       "lastVisited": "2026-08-20",
-      "visits": [
-        {
-          "visited": "8/20/2026",
-          "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!"
-        }
-      ],
+      "posted": "2026-08-20",
       "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/",
       "google": {
         "placeId": "ChIJDeH9EF97k1QR3JmRhKG_w0s",
@@ -1061,12 +862,7 @@
       "status": "reviewed",
       "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!"
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.mekharestaurants.com/",
       "google": {
         "placeId": "ChIJQY5Cs_17k1QRO3DLB1-saM8",
@@ -1084,12 +880,7 @@
       "kind": "Tavern · Burgers",
       "status": "initial",
       "review": "Best burgers in town. Just celebrated its 100th birthday!",
-      "visits": [
-        {
-          "review": "Best burgers in town. Just celebrated its 100th birthday!",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.facebook.com/Astorias-Portway-48385185777/",
       "google": {
         "placeId": "ChIJdW4M1sdkk1QR3_GUxyyqA1w",
@@ -1108,12 +899,7 @@
       "status": "reviewed",
       "review": "Classic American breakfast. Eggs, toast, and breakfast fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while I come across something that makes me expand my mental list of \"classics.\" This is one of them. If you haven't tried breakfast fried rice, you don't know what you're missing.",
       "lastVisited": "2026-10-04",
-      "visits": [
-        {
-          "visited": "10/4/2026",
-          "review": "Classic American breakfast. Eggs, toast, and breakfast fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while I come across something that makes me expand my mental list of \"classics.\" This is one of them. If you haven't tried breakfast fried rice, you don't know what you're missing."
-        }
-      ],
+      "posted": "2026-10-04",
       "website": "https://www.yelp.com/biz/riverwalk-breakfast-astoria",
       "google": {
         "placeId": "ChIJDyxhigF7k1QR9sXgjDRas7g",
@@ -1132,12 +918,7 @@
       "status": "reviewed",
       "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
       "lastVisited": "Regularly",
-      "visits": [
-        {
-          "visited": "Regularly",
-          "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well."
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.rustycupastoria.com/",
       "google": {
         "placeId": "ChIJqz5wQ317k1QRDVCgYZGkuks",
@@ -1171,12 +952,7 @@
       "kind": "Coffee",
       "status": "initial",
       "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
-      "visits": [
-        {
-          "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
-          "visited": ""
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "http://www.sleeper.coffee/",
       "address": "1 12th St",
       "google": {
@@ -1196,12 +972,7 @@
       "status": "reviewed",
       "review": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!",
       "lastVisited": "2026-12-19",
-      "visits": [
-        {
-          "visited": "12/19/2026",
-          "review": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!"
-        }
-      ],
+      "posted": "2026-12-19",
       "website": "https://www.soonyi.com/",
       "google": {
         "placeId": "ChIJa-vz15Zlk1QRl-cFEHiXWs0",
@@ -1220,12 +991,7 @@
       "status": "reviewed",
       "review": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
       "lastVisited": "2026-06-04",
-      "visits": [
-        {
-          "visited": "6/4/2026",
-          "review": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me."
-        }
-      ],
+      "posted": "2026-06-04",
       "website": "https://www.southbaywild.net/",
       "google": {
         "placeId": "ChIJk-u-ZIx7k1QRy_Ov9AMl6z4",
@@ -1244,12 +1010,7 @@
       "status": "reviewed",
       "review": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
       "lastVisited": "2026-08-11",
-      "visits": [
-        {
-          "visited": "8/11/2026",
-          "review": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement."
-        }
-      ],
+      "posted": "2026-08-11",
       "website": "http://strandedinastoria.com/",
       "address": "1410 Commercial St",
       "google": {
@@ -1269,12 +1030,7 @@
       "status": "reviewed",
       "review": "Another local food truck without a web presence, but you can find 'em on the socials. Great southern influenced belly-warmers like shrimp and grits or chicken and waffles (sooo good!). Truly the nicest truck in the area.",
       "lastVisited": "2026-02-11",
-      "visits": [
-        {
-          "visited": "2/11/2026",
-          "review": "Another local food truck without a web presence, but you can find 'em on the socials. Great southern influenced belly-warmers like shrimp and grits or chicken and waffles (sooo good!). Truly the nicest truck in the area."
-        }
-      ],
+      "posted": "2026-02-11",
       "website": "https://www.instagram.com/surf2souloregon/",
       "google": {
         "placeId": "ChIJ8VbEEyB7k1QRe0Y4SqOKDZQ",
@@ -1309,12 +1065,7 @@
       "status": "reviewed",
       "review": "What's better than a burrito for breakfast? If it's Mitty's burrito from Tackle Box, then the answer is, \"Not much!\" This is the tiniest little truck. Blink and you'll miss it. Don't miss it though because he cooks his burritos fresh and he sells out early almost every day. Burritos are served from 7am to whenever he sells out (or 1pm) from Wednesday through Saturday. Get there early!",
       "lastVisited": "2026-12-04",
-      "visits": [
-        {
-          "visited": "12/4/2026",
-          "review": "What's better than a burrito for breakfast? If it's Mitty's burrito from Tackle Box, then the answer is, \"Not much!\" This is the tiniest little truck. Blink and you'll miss it. Don't miss it though because he cooks his burritos fresh and he sells out early almost every day. Burritos are served from 7am to whenever he sells out (or 1pm) from Wednesday through Saturday. Get there early!"
-        }
-      ],
+      "posted": "2026-12-04",
       "website": "http://tackleboxburrito.com/",
       "address": "The Lot, 11th & Duane",
       "google": {
@@ -1333,12 +1084,7 @@
       "status": "reviewed",
       "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!",
       "lastVisited": "2026-12-15",
-      "visits": [
-        {
-          "visited": "12/15/2026",
-          "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!"
-        }
-      ],
+      "posted": "2026-12-15",
       "website": "https://www.yelp.com/biz/desdemona-club-astoria",
       "google": {
         "placeId": "ChIJpQ2ubEN7k1QRmuBYG1YgmLo",
@@ -1372,12 +1118,7 @@
       "status": "reviewed",
       "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
       "lastVisited": "2026-09",
-      "visits": [
-        {
-          "visited": "Sep, 2026",
-          "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit."
-        }
-      ],
+      "posted": "2026-09",
       "website": "https://www.facebook.com/triangletavernastoria/",
       "google": {
         "placeId": "ChIJ4S3bzstkk1QRvfLGmaKBUi8",
@@ -1396,12 +1137,7 @@
       "status": "reviewed",
       "review": "A long-time local food truck just opened a brick-and-mortar location with the same fresh, delicious Nicaraguan cuisine that you can now sit down and eat in a classic old building on Commercial Street in downtown.",
       "lastVisited": "2026-10-07",
-      "visits": [
-        {
-          "visited": "10/7/2026",
-          "review": "A long-time local food truck just opened a brick-and-mortar location with the same fresh, delicious Nicaraguan cuisine that you can now sit down and eat in a classic old building on Commercial Street in downtown."
-        }
-      ],
+      "posted": "2026-10-07",
       "website": "https://www.tresbrosnica.com/",
       "google": {
         "placeId": "ChIJIa3Oup9lk1QRX6rB7Ht5YRU",
@@ -1420,12 +1156,7 @@
       "status": "reviewed",
       "review": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection.",
       "lastVisited": "2025-11-11",
-      "visits": [
-        {
-          "visited": "11/11/2025",
-          "review": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection."
-        }
-      ],
+      "posted": "2025-11-11",
       "website": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
       "google": {
         "placeId": "ChIJmYNDNyuhlFQRIfWNfT08wlM",
@@ -1444,12 +1175,7 @@
       "status": "reviewed",
       "review": "This place has wine, but their real claim to fame is events. They typically host those \"paint while you drink\" evenings, which are apparently a lot of fun.",
       "lastVisited": "2/29/2025",
-      "visits": [
-        {
-          "visited": "2/29/2025",
-          "review": "This place has wine, but their real claim to fame is events. They typically host those \"paint while you drink\" evenings, which are apparently a lot of fun."
-        }
-      ],
+      "posted": "2026-12-21",
       "website": "https://www.facebook.com/groups/202731363502392/",
       "google": {
         "placeId": "ChIJpX-VIUp7k1QRgV1zTBaYsyo",
@@ -1484,12 +1210,7 @@
       "status": "reviewed",
       "review": "If you've read this far, I'll let you in on a secret. There's a bar within a bar here. It's Inception-style weirdness, but it's also a treat. Yakimon Izakayaspecializes in Japanese whiskey. The bar is tucked away along the back wall, upstairs within Dead Man's Isle… and it's exceptional!",
       "lastVisited": "2026-09-27",
-      "visits": [
-        {
-          "visited": "9/27/2026",
-          "review": "If you've read this far, I'll let you in on a secret. There's a bar within a bar here. It's Inception-style weirdness, but it's also a treat. Yakimon Izakayaspecializes in Japanese whiskey. The bar is tucked away along the back wall, upstairs within Dead Man's Isle… and it's exceptional!"
-        }
-      ],
+      "posted": "2026-09-27",
       "website": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
       "google": {
         "placeId": "ChIJa83kGgB7k1QRGrw1vaEMZxs",

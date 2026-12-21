@@ -8,7 +8,10 @@
   "visits": [
     {
       "visited": "9/19/2026",
-      "review": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi."
+      "review": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi.",
+      "posted": "2026-09-19"
     }
-  ]
+  ],
+  "last_visited": "2026-09-19",
+  "last_updated": "2026-09-19"
 }
