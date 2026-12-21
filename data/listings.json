@@ -1081,22 +1081,6 @@
       }
     },
     {
-      "id": "josies",
-      "name": "Josie's Flip'n the Kitch'n",
-      "section": "food",
-      "kind": "Food truck · Filipino",
-      "status": "unreviewed",
-      "address": "432 W Marine Dr (Portway pod)",
-      "google": {
-        "placeId": "ChIJdfMhSwBlk1QRrYUwxS02UDc",
-        "rating": 4.8,
-        "count": 17,
-        "url": "https://maps.google.com/?cid=3985745240432608685&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Josie's Flip'n the Kitch'n"
-      }
-    },
-    {
       "id": "bucket-bites",
       "name": "Bucket Bites Pasties",
       "section": "food",
