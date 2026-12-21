@@ -366,12 +366,7 @@
       "review": "Best burgers in town. Just celebrated its 100th birthday!",
       "website": "https://www.facebook.com/Astorias-Portway-48385185777/",
       "google": {
-        "placeId": "ChIJI06ioMhkk1QRT9-MqqPHXqI",
-        "rating": null,
-        "count": null,
-        "url": "https://maps.google.com/?cid=11700008387710082895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Portway Street"
+        "query": "Portway Tavern, Astoria, OR"
       }
     },
     {

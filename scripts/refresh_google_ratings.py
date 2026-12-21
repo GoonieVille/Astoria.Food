@@ -6,7 +6,8 @@ Needs a GOOGLE_PLACES_API_KEY secret. Only the standard library is used.
 
 - Listings without a google.placeId are looked up once by name ("<name>, Astoria, OR")
   and the place ID is saved, so later runs fetch that exact listing.
-- To pin a listing manually, set "google": {"placeId": "..."} in listings.json.
+- To pin a listing manually, set "google": {"placeId": "..."} in listings.json,
+  or "google": {"query": "Exact Google name"} to steer the name search.
 - Set "google": {"skip": true} to leave a listing alone.
 """
 import datetime, json, os, pathlib, sys, urllib.request
@@ -32,7 +33,7 @@ def lookup(listing):
     g = listing.get("google") or {}
     if g.get("placeId"):
         return call(f"https://places.googleapis.com/v1/places/{g['placeId']}")
-    q = f"{listing['name']}, {listing.get('address', '')} Astoria, OR".replace(" ,", ",")
+    q = g.get("query") or f"{listing['name']}, {listing.get('address') or ''} Astoria, OR".replace(" ,", ",")
     res = call("https://places.googleapis.com/v1/places:searchText",
                {"textQuery": q, "locationBias": ASTORIA, "maxResultCount": 1},
                mask=",".join("places." + f for f in FIELDS.split(",")))
@@ -59,6 +60,8 @@ def main():
             continue
         new = {"placeId": p["id"], "rating": p.get("rating"), "count": p.get("userRatingCount"),
                "url": p.get("googleMapsUri"), "asOf": TODAY, "matchedName": p.get("displayName", {}).get("text")}
+        if g.get("query"):
+            new["query"] = g["query"]
         if new != {**g, "asOf": TODAY}:
             changed += 1
         l["google"] = new
