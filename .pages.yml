@@ -1,0 +1,167 @@
+# Pages CMS configuration for Astoria.food (trial).
+# Edits here are saved to content/ and shown on astoria.food/trial.html.
+# The live home page still comes from the Google Doc until we switch.
+
+content:
+  - name: places
+    label: Places
+    type: collection
+    path: content/places
+    format: json
+    filename: "{primary}.json"
+    view:
+      fields: [name, section, kind]
+      primary: name
+      sort: [name, section]
+      search: [name, kind]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: section
+        label: Section
+        type: select
+        required: true
+        options:
+          values:
+            - { label: Food, value: food }
+            - { label: Coffee & Bakeries, value: coffee }
+            - { label: Beer & Cider, value: beer }
+            - { label: Wine, value: wine }
+            - { label: Cocktails & Bars, value: cocktails }
+            - { label: Places to Stay, value: stay }
+      - name: kind
+        label: Kind
+        type: string
+        description: Short label shown above the name, e.g. "Food truck" or "Brewpub". Optional.
+      - name: website
+        label: Website
+        type: string
+      - name: address
+        label: Address
+        type: string
+      - name: featured
+        label: Featured
+        type: boolean
+        description: Featured places sort to the top of their section.
+      - name: visits
+        label: Visits
+        description: One entry per visit. The site shows the most recent one. A place with no visits shows as "Not yet reviewed"; a visit with no date shows as "First impressions".
+        type: object
+        list:
+          collapsible: true
+          collapsed: true
+          summary: "{visited}"
+        fields:
+          - name: visited
+            label: Visited
+            type: string
+            description: For example Dec, 2026 or 12/15/2026 or Regularly.
+          - name: review
+            label: Review
+            type: text
+            description: "Use *word* for italics."
+          - name: food
+            label: Food
+            type: select
+            options:
+              values:
+                - { label: "★ 1", value: 1 }
+                - { label: "★★ 2", value: 2 }
+                - { label: "★★★ 3", value: 3 }
+                - { label: "★★★★ 4", value: 4 }
+                - { label: "★★★★★ 5", value: 5 }
+          - name: food_note
+            label: About the food
+            type: text
+          - name: service
+            label: Service
+            type: select
+            options:
+              values:
+                - { label: "★ 1", value: 1 }
+                - { label: "★★ 2", value: 2 }
+                - { label: "★★★ 3", value: 3 }
+                - { label: "★★★★ 4", value: 4 }
+                - { label: "★★★★★ 5", value: 5 }
+          - name: service_note
+            label: About the service
+            type: text
+          - name: other_label
+            label: Other (what is it?)
+            type: string
+            description: Optional, e.g. View, Decor, Beer list. Counts for 20% of the overall rating.
+          - name: other
+            label: Other rating
+            type: select
+            options:
+              values:
+                - { label: "★ 1", value: 1 }
+                - { label: "★★ 2", value: 2 }
+                - { label: "★★★ 3", value: 3 }
+                - { label: "★★★★ 4", value: 4 }
+                - { label: "★★★★★ 5", value: 5 }
+          - name: other_note
+            label: About the other
+            type: text
+
+  - name: site
+    label: Site pages
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: about
+        label: Why this site exists
+        description: "One box per paragraph. Links: [link text](https://example.com). Italics: *word*."
+        type: text
+        list: true
+      - name: notes
+        label: Intro above the listings
+        description: One box per paragraph.
+        type: text
+        list: true
+      - name: skip
+        label: Things to skip
+        type: object
+        list:
+          collapsible: true
+          collapsed: true
+          summary: "{name}"
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: note
+            label: Why
+            type: text
+      - name: more
+        label: More (Things to do, Events, Media…)
+        type: object
+        list:
+          collapsible: true
+          collapsed: true
+          summary: "{heading}"
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: sub
+            label: Sub-heading (under Things to do)
+            type: boolean
+          - name: paragraphs
+            label: Paragraphs
+            description: "One box per paragraph. Links: [link text](https://example.com)."
+            type: text
+            list: true
+          - name: items
+            label: Bullet items
+            type: text
+            list: true

@@ -1,0 +1,14 @@
+{
+  "name": "Hotel Elliott",
+  "section": "stay",
+  "kind": "Historic hotel",
+  "website": "https://hotelelliott.com/",
+  "address": "",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "",
+      "review": "The Elliott was renovated not long ago and they did a lovely job. The rooms are nicely appointed and packed with modern features like heated floors, in-room fireplaces, and great beds."
+    }
+  ]
+}

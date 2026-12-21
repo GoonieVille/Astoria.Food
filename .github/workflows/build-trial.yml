@@ -1,0 +1,41 @@
+name: Build CMS trial data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/build_trial.py"
+  workflow_run:
+    workflows: ["Refresh Google ratings"]   # pick up new Google ratings too
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-trial
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build data/trial.json from content/
+        run: python scripts/build_trial.py
+      - name: Commit if changed
+        run: |
+          git config user.name "cms-bot"
+          git config user.email "cms-bot@users.noreply.github.com"
+          git add data/trial.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Rebuild trial data from Pages CMS content"
+          git pull --rebase origin main
+          git push

@@ -1,0 +1,14 @@
+{
+  "name": "Taqueria Los Compas",
+  "section": "food",
+  "kind": "Food truck · Mexican",
+  "website": "https://www.facebook.com/taquerialoscompas22/",
+  "address": "432 W Marine Dr (Portway pod)",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "12/12/2026",
+      "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give here a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?"
+    }
+  ]
+}

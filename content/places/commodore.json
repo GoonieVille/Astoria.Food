@@ -1,0 +1,14 @@
+{
+  "name": "Commodore Hotel",
+  "section": "stay",
+  "kind": "Downtown hotel",
+  "website": "https://commodorehotelastoria.com/",
+  "address": "",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "",
+      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above)."
+    }
+  ]
+}

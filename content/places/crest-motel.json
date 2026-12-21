@@ -1,0 +1,14 @@
+{
+  "name": "The Herondale Hotel",
+  "section": "stay",
+  "kind": "Hotel (formerly the Crest Motel)",
+  "website": "https://www.herondalehotel.com/",
+  "address": "",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "",
+      "review": "This *was* a classic American roadside motel with epic views. The views haven't changed, but the hotel sure has! The new owners spent a lot of time (and assuredly money too) into modernizing it. I haven't stayed there, but I've been through the property and it looks great!"
+    }
+  ]
+}

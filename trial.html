@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astoria.food (CMS trial)</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="A local restaurant guide website with cards for restaurants, food trucks, coffee shops, breweries, wine and cocktail bars, and hotels. Each card shows a short review, last-visited date, and star-rating links to Google, Yelp and Travelocity. Visitors can search and filter reviewed and not-yet-reviewed places.">
+<meta name="description" content="One local's honest guide to the restaurants, food trucks, coffee, beer, wine and cocktails of Astoria, Oregon.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light dark;
+    --bg:light-dark(#fbfbf9,#0c1f24); --ink:light-dark(#13262b,#e9f1ef); --muted:light-dark(#55676b,#9fb3b1);
+    --line:light-dark(#d5dfdd,#24414a); --card:light-dark(#ffffff,#122b31);
+    --river:#0f5560; --deep:#0a3c44; --buoy:#f2c230; --salmon:light-dark(#c4472f,#ff8a72); --moss:light-dark(#3f6b3d,#9bd08f)}
+  :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+  *{box-sizing:border-box;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+  h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto}
+  header.hero{background:var(--river);color:#f2f7f6;padding:48px 20px 0;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:end}
+  .hero h1{font-size:clamp(3rem,8vw,5.6rem);letter-spacing:.01em}
+  .hero h1 span{color:var(--buoy)}
+  .hero p{max-width:520px;font-size:1.12rem;margin:12px 0 40px;color:#d6e7e5}
+  .hero svg{width:100%;height:auto;display:block}
+  @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero p{margin-bottom:8px}}
+  nav.sections{position:sticky;top:0;z-index:5;background:var(--deep);color:#f2f7f6}
+  nav.sections .wrap{display:flex;gap:2px;overflow-x:auto;padding:8px 20px}
+  nav.sections a{flex:none;white-space:nowrap;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.92rem;font-weight:500}
+  nav.sections a:hover,nav.sections a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:24px 20px 0}
+  .tools input{flex:1 1 240px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+  .seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+  .seg button{border:0;background:none;padding:10px 14px;min-height:44px;font:inherit;font-size:.9rem;cursor:pointer;color:var(--muted)}
+  .seg button[aria-pressed="true"]{background:var(--river);color:#fff}
+  :focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
+  main{padding:0 20px 40px}
+  section.cat{margin-top:48px}
+  section.cat>h2{font-size:2.6rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  section.cat>h2 small{font:500 .95rem "Work Sans",sans-serif;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+  article.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:10px}
+  article.card.unreviewed{background:transparent;border-style:dashed}
+  .card h3{font-size:1.65rem;letter-spacing:.01em}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{text-decoration:underline}
+  .kind{font-size:.85rem;color:var(--muted)}
+  .badge{display:block;width:fit-content;font:600 .75rem "Work Sans",sans-serif;padding:3px 9px;border-radius:999px;margin-top:6px}
+  .b-reviewed{background:color-mix(in srgb,var(--moss) 18%,transparent);color:var(--moss)}
+  .b-initial{background:color-mix(in srgb,var(--river) 16%,transparent);color:light-dark(var(--river),#8fd3dc)}
+  .b-unreviewed{background:color-mix(in srgb,var(--salmon) 16%,transparent);color:var(--salmon)}
+  .review{margin:0}
+  .review.more{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+  .toggle{background:none;border:0;padding:0;color:inherit;font:inherit;font-size:.88rem;cursor:pointer;text-decoration:underline;align-self:flex-start}
+  .note{font-style:italic;color:var(--muted);margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:.88rem}
+  .visited{color:var(--muted);flex:1 1 100%}
+  .visited b{color:var(--ink);font-weight:600}
+  .rating{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:36px}
+  .rating:hover{border-color:var(--ink)}
+  .rating .src{font-weight:600;font-size:.8rem}
+  .stars{color:#d49a00;letter-spacing:1px}
+  .rating .na{color:var(--muted)}
+.intro{padding:20px 20px 0}.intro p{max-width:75ch;margin:10px 0;color:var(--muted)}
+  .more{padding:8px 20px 8px}
+  .more h2{font-size:2.6rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin:48px 0 14px}
+  .more h3{font-size:1.9rem;margin:28px 0 8px}
+  .more h4{font:800 1.4rem/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;margin:20px 0 6px}
+  .more p,.more li{max-width:70ch}
+  .more a{color:light-dark(var(--river),#8fd3dc)}
+  .morenav{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+  .morenav a{flex:none;text-decoration:none;font-size:.92rem;font-weight:500;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--card)}
+  .morenav a:hover,.morenav a:focus-visible{background:var(--buoy);border-color:var(--buoy);color:#13262b;outline:none}
+  .more ul{padding-left:1.2em}.more li{margin:6px 0}
+  .about{background:var(--river);color:#eef6f5;margin-top:56px;padding:48px 20px}
+  .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
+  .about p{max-width:70ch}
+  .skip{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+  .skip li{background:var(--deep);border-radius:10px;padding:14px 16px}
+  footer{background:var(--deep);color:#b8cfcc;padding:24px 20px;font-size:.88rem}
+  .empty{color:var(--muted);font-style:italic}
+  .trialbar{background:var(--buoy);color:#13262b;padding:8px 20px;font-size:.9rem;text-align:center}
+  .trialbar a{font-weight:600}
+  .mine{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:var(--river);color:#fff;border-radius:8px;padding:6px 10px;min-height:36px;font-size:.88rem}
+  .mine:hover{background:var(--deep)}
+  .mine .src{font-weight:600;font-size:.8rem}
+  .pstars{position:relative;display:inline-block;letter-spacing:1px;line-height:1}
+  .pstars::before{content:'☆☆☆☆☆';opacity:.6}
+  .pstars span{position:absolute;inset:0 auto 0 0;overflow:hidden;white-space:nowrap;color:var(--buoy)}
+</style>
+</head>
+<body>
+<div class="trialbar">Trial page: content here comes from Pages CMS. The live site at <a href="/">astoria.food</a> still comes from the Google Doc.</div>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Astoria<span>.food</span></h1>
+      <p id="tagline">One local's honest guide to eating and drinking in Astoria, Oregon.</p>
+    </div>
+    <svg viewBox="0 0 600 260" role="img" aria-label="Astoria skyline: the Column on the hill, the Astoria-Megler bridge and a fishing boat on the Columbia River">
+      <path d="M0 150 C80 120 140 95 210 92 C260 90 300 110 360 128 C420 146 500 140 600 132 L600 260 L0 260Z" fill="#0b4650"/>
+      <rect x="150" y="18" width="16" height="78" fill="#f2f7f6"/><rect x="146" y="12" width="24" height="8" fill="#f2f7f6"/><rect x="152" y="4" width="12" height="9" fill="#f2c230"/>
+      <g fill="#0a3c44"><rect x="60" y="128" width="26" height="26"/><rect x="92" y="118" width="20" height="36"/><rect x="230" y="104" width="30" height="40"/><rect x="266" y="114" width="22" height="30"/></g>
+      <path d="M330 170 Q430 96 520 150 L600 150" fill="none" stroke="#d6e7e5" stroke-width="4"/>
+      <path d="M380 176 L380 136 M470 176 L470 118 M540 176 L540 150" stroke="#d6e7e5" stroke-width="5"/>
+      <path d="M300 178 L600 178" stroke="#d6e7e5" stroke-width="5"/>
+      <rect x="0" y="178" width="600" height="82" fill="#0a3c44"/>
+      <g stroke="#2a6b75" stroke-width="2"><path d="M20 200h60M140 214h90M300 196h50M420 222h110M70 238h70"/></g>
+      <path d="M120 206 L210 206 L196 224 L132 224Z" fill="#f2c230"/><rect x="150" y="190" width="26" height="16" fill="#f2f7f6"/><path d="M178 206 L178 174 L200 200" fill="none" stroke="#f2f7f6" stroke-width="3"/>
+    </svg>
+  </div>
+</header>
+
+<nav class="sections" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+
+<div class="wrap tools">
+  <input id="q" type="search" placeholder="Search places, food, drinks…" aria-label="Search">
+  <div class="seg" role="group" aria-label="Filter by review status">
+    <button data-f="all" aria-pressed="true">All</button>
+    <button data-f="reviewed" aria-pressed="false">Reviewed</button>
+    <button data-f="unreviewed" aria-pressed="false">Not yet reviewed</button>
+  </div>
+</div>
+
+<div class="wrap intro" id="notes"></div>
+<main class="wrap" id="main"><p class="empty">Loading…</p></main>
+
+<section class="more" id="more"><div class="wrap" id="moreBody"></div></section>
+<section class="about" id="about"><div class="wrap">
+    <h2>Why this site exists</h2>
+    <div id="aboutBody"></div>
+    <h3>Things to skip</h3>
+    <ul class="skip" id="skip"></ul>
+  </div></section>
+
+<footer><div class="wrap">
+  Star ratings come from Google, Yelp and (for hotels) Travelocity and may lag behind those sites; tap a rating to see the current listing.
+  “Last visited” is the date of my most recent visit. Site updated <span id="updated"></span>.
+</div></footer>
+
+<script>
+(async function(){
+  let data;
+  try{
+    const res = await fetch('data/trial.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error(res.status);
+    data = await res.json();
+  }catch(e){
+    document.getElementById('main').innerHTML = '<p class="empty" style="margin-top:40px">The reviews didn\'t load. <a href="" onclick="location.reload();return false">Try again</a>.</p>';
+    return;
+  }
+  const md = t => esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).replace(/\*([^*]+)\*/g,'<em>$1</em>');
+  const slug = s => 'more-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const withBody = (data.more||[]).filter(b=>b.paragraphs||b.items);
+  document.getElementById('moreBody').innerHTML = (data.more||[]).length ? '<h2>More</h2>' +
+    `<nav class="morenav" aria-label="More sections">${withBody.map(b=>`<a href="#${slug(b.heading)}">${esc(b.heading)}</a>`).join('')}</nav>` +
+    data.more.map(b=>
+    (b.sub?`<h4 id="${slug(b.heading)}">${esc(b.heading)}</h4>`:`<h3 id="${slug(b.heading)}">${esc(b.heading)}</h3>`) + (b.paragraphs||[]).map(p=>`<p>${md(p)}</p>`).join('') +
+    (b.items?`<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'')).join('') : '';
+  document.getElementById('aboutBody').innerHTML=(data.about||[]).map(p=>`<p>${md(p)}</p>`).join('');
+  document.getElementById('notes').innerHTML=(data.notes||[]).map(p=>`<p>${md(p)}</p>`).join('');
+  document.getElementById('skip').innerHTML = (data.skip||[]).map(k=>`<li><b>${esc(k.name)}.</b>${k.note?' '+esc(k.note):''}</li>`).join('');
+  document.getElementById('tagline').textContent = data.site.tagline;
+  document.getElementById('updated').textContent = fmtDate(data.site.updated);
+
+  const nav = document.getElementById('nav');
+  nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#more">More</a><a href="#about">About</a>';
+
+  let filter='all', q='';
+  const main = document.getElementById('main');
+
+  function fmtDate(d){
+    if(!d) return '';
+    const [y,m,day]=d.split('-').map(Number);
+    return new Date(y,m-1,day).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  }
+  function fmtMonth(d){
+    const [y,m]=d.split('-').map(Number);
+    return new Date(y,m-1,1).toLocaleDateString('en-US',{month:'short'})+', '+y;
+  }
+  function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+  function stars(r){
+    const n=Math.round(r); return '★'.repeat(n)+'☆'.repeat(5-n);
+  }
+  const query = l => encodeURIComponent(`${l.name} Astoria OR`);
+  function ratingLink(src, label, obj, l){
+    obj = obj || {};
+    let url = obj.url;
+    if(!url){
+      if(src==='google') url = obj.placeId ? `https://www.google.com/maps/place/?q=place_id:${obj.placeId}` : `https://www.google.com/maps/search/?api=1&query=${query(l)}`;
+      if(src==='yelp') url = `https://www.yelp.com/search?find_desc=${encodeURIComponent(l.name)}&find_loc=Astoria%2C+OR`;
+      if(src==='travelocity') url = `https://www.travelocity.com/Hotel-Search?destination=${query(l)}`;
+    }
+    const inner = obj.rating!=null
+      ? `<span class="stars" aria-hidden="true">${stars(obj.rating)}</span><span>${obj.rating.toFixed(1)}</span>${obj.count?`<span class="na">(${obj.count.toLocaleString()})</span>`:''}`
+      : `<span class="na">see rating</span>`;
+    const title = obj.rating!=null ? `${label}: ${obj.rating} out of 5${obj.asOf?` as of ${obj.asOf}`:''}` : `View ${l.name} on ${label}`;
+    return `<a class="rating" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(title)}"><span class="src">${label}</span>${inner}</a>`;
+  }
+  function card(l){
+    const reviewed = l.status!=='unreviewed';
+    const badge = l.status==='reviewed' ? '<span class="badge b-reviewed">Reviewed</span>'
+               : l.status==='initial' ? '<span class="badge b-initial">First impressions</span>'
+               : '<span class="badge b-unreviewed">Not yet reviewed</span>';
+    const name = l.website ? `<a href="${esc(l.website)}" target="_blank" rel="noopener">${esc(l.name)}</a>` : esc(l.name);
+    const body = reviewed
+      ? `<p class="review${l.review.length>420?' more':''}">${esc(l.review).replace(/\*([^*]+)\*/g,'<em>$1</em>')}</p>${l.review.length>420?'<button class="toggle">Read more</button>':''}`
+      : `<p class="note">I haven't reviewed this one yet. It's on my list — check back soon.${l.address?` (${esc(l.address)})`:''}</p>`;
+    const visited = l.lastVisited
+      ? `Last visited: <b>${/^\d{4}-\d\d(-\d\d)?$/.test(l.lastVisited) ? fmtMonth(l.lastVisited) : /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(l.lastVisited) ? (([m,dd,y])=>fmtMonth(`${y}-${m}-1`))(l.lastVisited.split('/')) : /^regularly$/i.test(l.lastVisited) ? `Regularly</b> (as of last site update in ${fmtMonth(data.site.updated)})<b>` : esc(l.lastVisited)}</b>`
+      : (reviewed ? 'Last visited: <b>date not logged yet</b>' : 'Last visited: <b>not yet</b>');
+    const half = r => Math.round(r*2)/2;
+    const pstars = r => `<span class="pstars" aria-hidden="true"><span style="width:${half(r)/5*100}%">★★★★★</span></span>`;
+    const mineChip = l.mine ? `<a class="mine" href="place.html?id=${encodeURIComponent(l.id)}" title="My rating: ${l.mine.overall} out of 5. See the details"><span class="src">My rating</span>${pstars(l.mine.overall)}<span>${l.mine.overall.toFixed(1)}</span></a>` : '';
+    let ratings = mineChip + ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
+    if(l.section==='stay') ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
+    return `<article class="card ${reviewed?'':'unreviewed'}">
+      <div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>
+      ${body}
+      <div class="meta"><span class="visited">${visited}</span>${ratings}</div>
+    </article>`;
+  }
+  function render(){
+    const ql=q.toLowerCase();
+    main.innerHTML = data.sections.map(s=>{
+      let items = data.listings.filter(l=>l.section===s.id && l.published!==false)
+        .filter(l=> filter==='all' || (filter==='unreviewed' ? l.status==='unreviewed' : l.status!=='unreviewed'))
+        .filter(l=> !ql || [l.name,l.kind,l.review,l.address].join(' ').toLowerCase().includes(ql));
+      items.sort((a,b)=> (a.status==='unreviewed')-(b.status==='unreviewed') || (b.featured?1:0)-(a.featured?1:0) || a.name.localeCompare(b.name));
+      if(!items.length) return '';
+      return `<section class="cat" id="${s.id}"><h2>${esc(s.name)} <small>${items.length} place${items.length>1?'s':''}</small></h2><div class="grid">${items.map(card).join('')}</div></section>`;
+    }).join('') || '<p class="empty" style="margin-top:40px">Nothing matches that search.</p>';
+    main.querySelectorAll('.toggle').forEach(b=>b.onclick=()=>{
+      const p=b.previousElementSibling; const open=p.classList.toggle('more'); b.textContent=open?'Read more':'Show less';
+    });
+  }
+  document.getElementById('q').addEventListener('input',e=>{q=e.target.value;render()});
+  document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
+    filter=b.dataset.f; document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b)); render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

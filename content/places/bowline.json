@@ -1,0 +1,14 @@
+{
+  "name": "Bowline Hotel",
+  "section": "stay",
+  "kind": "Boutique hotel",
+  "website": "https://bowlinehotel.com/",
+  "address": "",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "",
+      "review": "It's pronounced \"bo lin\" like proper mariners would pronounce the name of the knot. A contender for the new high end boutique hotel in town. They also have a very nice bar called - of course - The Knot."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pho Mekha",
+  "section": "food",
+  "kind": "Vietnamese",
+  "website": "https://www.mekharestaurants.com/",
+  "address": "",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "Regularly",
+      "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!"
+    }
+  ]
+}
