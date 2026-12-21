@@ -79,7 +79,7 @@
     if(/^regularly$/i.test(v)) return 'Regularly'; return v; };
   const m = l.mine;
   const mq = encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR');
-  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${mq}${l.google&&l.google.placeId?`&query_place_id=${l.google.placeId}`:''}`;
+  const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${mq}${l.google&&l.google.placeId?`&destination_place_id=${l.google.placeId}`:''}`;
   head.innerHTML += `
     <div class="kind">${esc([l.kind, section].filter(Boolean).join(' · '))}</div>
     <h1>${esc(l.name)}</h1>
@@ -87,7 +87,7 @@
       ${l.lastVisited?`<span>Last visited: ${esc(visited(l.lastVisited))}</span>`:''}
       ${l.address?`<span>${esc(l.address)}</span>`:''}
       ${l.website?`<a href="${esc(l.website)}" target="_blank" rel="noopener">Website</a>`:''}
-      <a href="${esc(mapUrl)}" target="_blank" rel="noopener">Map</a>
+      <a href="${esc(mapUrl)}" target="_blank" rel="noopener">Directions</a>
       ${l.google&&l.google.url?`<a href="${esc(l.google.url)}" target="_blank" rel="noopener">Google${l.google.rating?` ${l.google.rating.toFixed(1)}★`:''}</a>`:''}
     </div>
     ${l.posted?`<div class="posted">Review posted ${esc(visited(l.posted.slice(0,7)))}</div>`:''}
