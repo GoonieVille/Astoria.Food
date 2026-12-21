@@ -75,7 +75,7 @@ content:
         description: Featured places sort to the top of their section.
       - name: visits
         label: Visits
-        description: One entry per visit. The site shows the most recent one. A place with no visits shows as "Not yet reviewed"; a visit with no date shows as "First impressions".
+        description: One entry per visit. The site shows the one you added most recently. A place with no visits shows as "Not yet reviewed".
         type: object
         list:
           collapsible: true
@@ -85,7 +85,7 @@ content:
           - name: visited
             label: Visited
             type: string
-            description: For example Dec, 2026 or 12/15/2026 or Regularly.
+            description: "For example 12/15/2026, Dec, 2026 or Regularly. Leave blank to use today's date."
           - name: review
             label: Review
             type: text
