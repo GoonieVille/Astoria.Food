@@ -2,7 +2,7 @@
   "site": {
     "title": "Astoria.food",
     "tagline": "One local's honest guide to eating and drinking in Astoria, Oregon",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "ratingsUpdated": "2026-12-21"
   },
   "sections": [
@@ -95,7 +95,6 @@
       "review": "This place is - hands down - the best restaurant in town. The farm to table trend finally caught up with Astoria in the most spectacular way. Everything is fresh, local, and delicious. The menu changes regularly to incorporate the latest fresh local ingredients. It's always a treat! Check out their Instagram for drool-worth content. Reservations recommended.",
       "lastVisited": "2026-10-04",
       "website": "https://www.instagram.com/restaurant.daphne",
-      "featured": true,
       "google": {
         "placeId": "ChIJg7hpeOp7k1QRPoZg9rJNQJ4",
         "rating": 4.7,
@@ -103,7 +102,8 @@
         "url": "https://maps.google.com/?cid=11403199687535134270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Daphne"
-      }
+      },
+      "featured": true
     },
     {
       "id": "south-bay-wild",
@@ -268,6 +268,15 @@
       }
     },
     {
+      "id": "josie-s-flip-n-the-kitchen",
+      "name": "Josie's Flip'n the Kitchen",
+      "section": "food",
+      "status": "reviewed",
+      "review": "It shouldn't be a surprise to find good Filipino food in Astoria. OK, maybe it should, but I'm not complaining. Check her socials because she'll announce specials, then within a few hours she's sold out. The locals really have responded well and for good reason. Josie makes delicious food.",
+      "lastVisited": "2026-07-19",
+      "website": "https://www.facebook.com/p/Josies-Flipn-the-Kitchn-61584454755642/"
+    },
+    {
       "id": "maskerade",
       "name": "Masquerade",
       "section": "food",
@@ -284,6 +293,15 @@
         "asOf": "2026-12-21",
         "matchedName": "Masquerade food and drink"
       }
+    },
+    {
+      "id": "montealban-mexican-restaurant",
+      "name": "MonteAlban Mexican Restaurant",
+      "section": "food",
+      "status": "reviewed",
+      "review": "This one is a unique offering in Astoria. They're specifically Oaxacan - not just generic \"Mexican.\" So you'll find their Oaxacan touch added to the home-made tortillas and mole, among other things. Delicious food and they're open all day, so you can get breakfast, lunch or dinner here!",
+      "lastVisited": "2026-05-10",
+      "website": "https://montealbanmexicanrestaurantor.com/"
     },
     {
       "id": "pho-mekha",
@@ -304,6 +322,15 @@
       }
     },
     {
+      "id": "riverwalk-restaurant",
+      "name": "Riverwalk Restaurant",
+      "section": "food",
+      "status": "reviewed",
+      "review": "Classic American breakfast. Eggs, toast, and breakfast fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while I come across something that makes me expand my mental list of \"classics\". This is one of them If you haven't tried breakfast fried rice, you don't know what you're missing.",
+      "lastVisited": "2026-10-04",
+      "website": "https://www.yelp.com/biz/riverwalk-breakfast-astoria"
+    },
+    {
       "id": "soon-yi",
       "name": "Soon Yi Sushi",
       "section": "food",
@@ -319,6 +346,25 @@
         "url": "https://maps.google.com/?cid=14797306067599878039&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Soon Yi Sushi"
+      }
+    },
+    {
+      "id": "stranded",
+      "name": "Stranded",
+      "section": "food",
+      "kind": "Breakfast · Brunch",
+      "status": "reviewed",
+      "review": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
+      "lastVisited": "2026-08-11",
+      "website": "http://strandedinastoria.com/",
+      "address": "1410 Commercial St",
+      "google": {
+        "placeId": "ChIJVdQs9DF7k1QRKnQM_cTrG1w",
+        "rating": 4.6,
+        "count": 341,
+        "url": "https://maps.google.com/?cid=6637157707152127018&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Stranded"
       }
     },
     {
@@ -355,6 +401,44 @@
         "url": "https://maps.google.com/?cid=1540646120697473631&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Tres Bro's Nicaraguan Seafood Grill"
+      }
+    },
+    {
+      "id": "los-compas",
+      "name": "Taqueria Los Compas",
+      "section": "food",
+      "kind": "Food truck · Mexican",
+      "status": "reviewed",
+      "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give here a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?",
+      "lastVisited": "2026-12-12",
+      "website": "https://www.facebook.com/taquerialoscompas22/",
+      "address": "432 W Marine Dr (Portway pod)",
+      "google": {
+        "placeId": "ChIJvXjm7i1lk1QRYaDi8WOorjA",
+        "rating": 4.6,
+        "count": 133,
+        "url": "https://maps.google.com/?cid=3507926306981584993&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Taqueria Los Compas LLC"
+      }
+    },
+    {
+      "id": "tackle-box",
+      "name": "Tackle Box Burrito",
+      "section": "food",
+      "kind": "Food cart · Breakfast burritos",
+      "status": "reviewed",
+      "review": "What's better than a burrito for breakfast? If it's Mitty's burrito from Tackle Box, then the answer is, \"Not much!\" This is the tiniest little truck. Blink and you'll miss it. Don't miss it though because he cooks his burritos fresh and he sells out early almost every day. Burritos are served from 7am to whenever he sells out (or 1pm) from Wednesday through Saturday. Get there early!",
+      "lastVisited": "2026-12-04",
+      "website": "http://tackleboxburrito.com/",
+      "address": "The Lot, 11th & Duane",
+      "google": {
+        "placeId": "ChIJUcemFX5lk1QRWzhNNI6ZlHo",
+        "rating": 5,
+        "count": 54,
+        "url": "https://maps.google.com/?cid=8832853605222266971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Tackle Box Burrito"
       }
     },
     {
@@ -416,7 +500,7 @@
       "section": "coffee",
       "kind": "Coffee",
       "status": "reviewed",
-      "review": "Rusty Cup is my favorite coffee shop and I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
+      "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
       "lastVisited": "Regularly",
       "website": "https://www.rustycupastoria.com/",
       "google": {
@@ -426,6 +510,43 @@
         "url": "https://maps.google.com/?cid=5456854842827886605&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Rusty Cup"
+      }
+    },
+    {
+      "id": "astoria-coffee-co",
+      "name": "Astoria Coffee Company",
+      "section": "coffee",
+      "kind": "Coffee roaster",
+      "status": "reviewed",
+      "review": "These folks roast their beans in-house. Until recently, that was all done on a massive steampunk roaster in the middle of the building. I don't know if it's going to come back to life, but right now they're roasting a few blocks away in an ever bigger roaster! Even if you're not into coffee, this is the best place in town for tea and for a lot of Astoria memorabilia. If you're into the Goonies, this place was featured in the movie and it's only a few blocks from the Goonies house.",
+      "lastVisited": "Regularly",
+      "website": "https://www.astoriacoffee.co/",
+      "address": "304 37th St",
+      "google": {
+        "placeId": "ChIJdyTD62h7k1QRP492XTR-S2A",
+        "rating": 4.7,
+        "count": 294,
+        "url": "https://maps.google.com/?cid=6938778414265831231&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Astoria Coffee Company"
+      }
+    },
+    {
+      "id": "sleeper",
+      "name": "Sleeper Coffee",
+      "section": "coffee",
+      "kind": "Coffee",
+      "status": "initial",
+      "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
+      "website": "http://www.sleeper.coffee/",
+      "address": "1 12th St",
+      "google": {
+        "placeId": "ChIJR4RudFB7k1QReuGZgzcmNNI",
+        "rating": 4.8,
+        "count": 418,
+        "url": "https://maps.google.com/?cid=15146773466626777466&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Sleeper Coffee"
       }
     },
     {
@@ -872,22 +993,6 @@
       }
     },
     {
-      "id": "stranded",
-      "name": "Stranded",
-      "section": "food",
-      "kind": "Breakfast · Brunch",
-      "status": "unreviewed",
-      "address": "1410 Commercial St",
-      "google": {
-        "placeId": "ChIJVdQs9DF7k1QRKnQM_cTrG1w",
-        "rating": 4.6,
-        "count": 341,
-        "url": "https://maps.google.com/?cid=6637157707152127018&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Stranded"
-      }
-    },
-    {
       "id": "t-pauls",
       "name": "T. Paul's Supper Club",
       "section": "food",
@@ -968,22 +1073,6 @@
       }
     },
     {
-      "id": "los-compas",
-      "name": "Taqueria Los Compas",
-      "section": "food",
-      "kind": "Food truck · Mexican",
-      "status": "unreviewed",
-      "address": "432 W Marine Dr (Portway pod)",
-      "google": {
-        "placeId": "ChIJvXjm7i1lk1QRYaDi8WOorjA",
-        "rating": 4.6,
-        "count": 133,
-        "url": "https://maps.google.com/?cid=3507926306981584993&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Taqueria Los Compas LLC"
-      }
-    },
-    {
       "id": "bucket-bites",
       "name": "Bucket Bites Pasties",
       "section": "food",
@@ -997,54 +1086,6 @@
         "url": "https://maps.google.com/?cid=12399882542116100407&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Bucket Bites Pasties"
-      }
-    },
-    {
-      "id": "tackle-box",
-      "name": "Tackle Box Burrito",
-      "section": "food",
-      "kind": "Food cart · Breakfast burritos",
-      "status": "unreviewed",
-      "address": "The Lot, 11th & Duane",
-      "google": {
-        "placeId": "ChIJUcemFX5lk1QRWzhNNI6ZlHo",
-        "rating": 5,
-        "count": 54,
-        "url": "https://maps.google.com/?cid=8832853605222266971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Tackle Box Burrito"
-      }
-    },
-    {
-      "id": "sleeper",
-      "name": "Sleeper Coffee",
-      "section": "coffee",
-      "kind": "Coffee",
-      "status": "unreviewed",
-      "address": "1 12th St",
-      "google": {
-        "placeId": "ChIJR4RudFB7k1QReuGZgzcmNNI",
-        "rating": 4.8,
-        "count": 418,
-        "url": "https://maps.google.com/?cid=15146773466626777466&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Sleeper Coffee"
-      }
-    },
-    {
-      "id": "astoria-coffee-co",
-      "name": "Astoria Coffee Company",
-      "section": "coffee",
-      "kind": "Coffee roaster",
-      "status": "unreviewed",
-      "address": "304 37th St",
-      "google": {
-        "placeId": "ChIJdyTD62h7k1QRP492XTR-S2A",
-        "rating": 4.7,
-        "count": 294,
-        "url": "https://maps.google.com/?cid=6938778414265831231&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Astoria Coffee Company"
       }
     },
     {
@@ -1177,7 +1218,7 @@
         "[Audrey Long Ceramics](https://www.facebook.com/audreylongceramics/) and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
         "[Gaetano's Market & Deli](https://www.gaetanosmarketanddeli.com/) opened during quarantine, a gutsy move, but it turns out to have been such a blessing. They have great sandwiches, plenty of options for deli takeout and a serious charcuterie and pasta selection.",
         "[Lonely Crab Records](https://www.lonelycrabrecords.com/). Vinyl is back, baby! Astoria has a great little shop where you can buy/sell/trade vinyl because every collector knows they could always use just one or two (…or three or four) more records.",
-        "[Gezellig Seafood and Euro-Asian Grocery](https://www.instagram.com/gezelligseafoods/) is your best bet for fresh, local seafood and for hard-to-find European (primarily Scandinavian) foods and gifts. Or you could just pick up a fresh, packaged lunch. They just expanded to include Asian options as well, which is an exceptional addition for the locals who usually have to make the trek to Portland.",
+        "[Gezellig Seafood and Euro-Asian Grocery](https://www.instagram.com/gezelligseafoods/) is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
         "[Pat's Pantry](https://patspantryastoria.com/). Spices galore, teas, mixers and more. The new owners are always adding to the portfolio, expanding what you'd think is possible in a spice shop.",
         "[Godfather's Books](https://booksgodfathers.wixsite.com/godfathers-books) and [Lucy's Books](http://www.lucys-books.com/) are both uniquely Astorian book stores. How many towns these days can say they have two locally-owned bookstores that are still thriving.",
         "[Gimre's Shoes](http://www.gimresshoesastoria.com/) is over 125 years old and has been run by the same family that entire time. It's an incredible slice of history as well as a great little shoe store!"
