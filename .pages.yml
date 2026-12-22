@@ -292,8 +292,8 @@ content:
   - *id010
   - name: visits
     label: Visits
-    description: 'Tracked like Places. Only the name, kind, photo and the newest visit''s Review show on the site for now;
-      dates, ratings, address, Google and directions are kept but not shown. Links in the Review: [link text](https://example.com).'
+    description: 'Tracked like Places. On the site, shops show the name, kind, photo, the newest visit''s Review, Directions
+      and Google rating; dates and your ratings are kept but not shown. Links in the Review: [link text](https://example.com).'
     type: object
     list: *id011
     fields: *id012

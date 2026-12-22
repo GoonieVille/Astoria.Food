@@ -250,8 +250,8 @@ const PREVIEW = false;
     const url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId?`&destination_place_id=${g.placeId}`:''}`;
     return `<a class="maplink" href="${esc(url)}" target="_blank" rel="noopener" title="Directions to ${esc(l.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>`;
   }
-  // Shops: name, kind, photo and description for now. Their other details are tracked in the CMS but not shown yet.
-  const shopCard = l => `<article class="card">${photoOf(l)}<div><div class="kind">${esc(l.kind||'')}</div><h3>${nameOf(l)}</h3></div>${textOf(l.review)}</article>`;
+  // Shops: name, kind, photo, description, Directions and Google. Dates, badges and my ratings are tracked in the CMS but not shown yet.
+  const shopCard = l => `<article class="card">${photoOf(l)}<div><div class="kind">${esc(l.kind||'')}</div><h3>${nameOf(l)}</h3></div>${textOf(l.review)}<div class="meta">${directions(l)}${ratingLink('google','Google',l.google,l)}</div></article>`;
   // Places to skip: name, kind, photo and why. No ratings, dates, directions or badges.
   const skipCard = l => `<article class="card skipcard">${photoOf(l)}<div><div class="kind">${esc(l.kind||'')}</div><h3>${nameOf(l)}</h3></div>${textOf(l.review)}</article>`;
   const matches = (l, ql) => !ql || [l.name,l.kind,l.review,l.address].join(' ').toLowerCase().includes(ql);
