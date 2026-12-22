@@ -513,6 +513,9 @@
       "url": "https://maps.google.com/?cid=3922386902323032472&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "asOf": "2026-12-21",
       "matchedName": "Xanadu Astoria"
+    },
+    "every-chinese-restaurant-in-town": {
+      "skip": true
     }
   }
 }
