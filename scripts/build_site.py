@@ -211,6 +211,8 @@ def main():
             L["featured"] = True
         if google.get(pid):
             L["google"] = google[pid]
+        if (place.get("yelp") or "").strip().startswith("http"):
+            L["yelp"] = {"url": place["yelp"].strip()}
         listings.append(L)
 
     def blocks():

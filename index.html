@@ -199,7 +199,7 @@ const PREVIEW = false;
     let url = obj.url;
     if(!url){
       if(src==='google') url = obj.placeId ? `https://www.google.com/maps/place/?q=place_id:${obj.placeId}` : `https://www.google.com/maps/search/?api=1&query=${query(l)}`;
-      if(src==='yelp') url = `https://www.yelp.com/search?find_desc=${encodeURIComponent(l.name)}&find_loc=Astoria%2C+OR`;
+      if(src==='yelp') url = `https://www.yelp.com/search?find_desc=${encodeURIComponent(l.name)}&find_loc=${encodeURIComponent((l.address?l.address+', ':'')+'Astoria, OR 97103')}`;
       if(src==='travelocity') url = `https://www.travelocity.com/Hotel-Search?destination=${query(l)}`;
     }
     const inner = obj.rating!=null
