@@ -1,11 +1,10 @@
 {
-  "name": "Hanthorn's",
+  "name": "Hanthorn's Public House",
   "sections": [
     "beer"
   ],
   "kind": "Pier 39",
-  "website": "",
   "address": "100 39th St",
-  "featured": false,
-  "visits": []
+  "skip_google": false,
+  "featured": false
 }
