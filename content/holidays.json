@@ -1,0 +1,564 @@
+{
+  "enabled": true,
+  "holidays": [
+    {
+      "name": "New Year's Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "burst",
+      "colors": [
+        "#f2c230",
+        "#f2f7f6",
+        "#c9a227"
+      ],
+      "month": 1,
+      "day": 1
+    },
+    {
+      "name": "Martin Luther King Jr. Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "dove",
+      "colors": [],
+      "month": 1,
+      "weekday": "mon",
+      "nth": "3",
+      "offset": 0
+    },
+    {
+      "name": "Lunar New Year",
+      "show": true,
+      "when": "dates",
+      "icon": "lantern",
+      "colors": [
+        "#e23b3b",
+        "#f2c230"
+      ],
+      "dates": [
+        "2027-02-06",
+        "2028-01-26",
+        "2029-02-13",
+        "2030-02-03",
+        "2031-01-23",
+        "2032-02-11",
+        "2033-01-31",
+        "2034-02-19",
+        "2035-02-08"
+      ]
+    },
+    {
+      "name": "Valentine's Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "heart",
+      "colors": [
+        "#e23b3b",
+        "#f28cb4",
+        "#f2f7f6"
+      ],
+      "month": 2,
+      "day": 14
+    },
+    {
+      "name": "Presidents' Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "flag",
+      "colors": [
+        "#e23b3b",
+        "#f2f7f6",
+        "#4a7fdf"
+      ],
+      "month": 2,
+      "weekday": "mon",
+      "nth": "3",
+      "offset": 0
+    },
+    {
+      "name": "Mardi Gras",
+      "show": true,
+      "when": "easter",
+      "icon": "mask",
+      "colors": [
+        "#8e44ad",
+        "#2fa35a",
+        "#f2c230"
+      ],
+      "offset": -47,
+      "days_before": 3,
+      "days_after": 1
+    },
+    {
+      "name": "Ramadan",
+      "show": true,
+      "when": "dates",
+      "icon": "crescent",
+      "colors": [
+        "#f2c230",
+        "#2fa35a"
+      ],
+      "dates": [
+        "2027-02-08",
+        "2028-01-28",
+        "2029-01-16",
+        "2030-01-06",
+        "2030-12-26",
+        "2031-12-15"
+      ],
+      "length": 30
+    },
+    {
+      "name": "St. Patrick's Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "shamrock",
+      "colors": [
+        "#2fa35a",
+        "#8bc34a",
+        "#f2c230"
+      ],
+      "month": 3,
+      "day": 17
+    },
+    {
+      "name": "First day of spring (equinox)",
+      "show": true,
+      "when": "season",
+      "icon": "blossom",
+      "colors": [
+        "#f6c1d0",
+        "#c8f0c0"
+      ],
+      "season": "spring"
+    },
+    {
+      "name": "Holi",
+      "show": true,
+      "when": "dates",
+      "icon": "holi",
+      "colors": [
+        "#e91e63",
+        "#ffeb3b",
+        "#2196f3",
+        "#4caf50",
+        "#ff9800"
+      ],
+      "dates": [
+        "2027-03-22",
+        "2028-03-11",
+        "2029-03-01",
+        "2030-03-20",
+        "2031-03-09",
+        "2032-03-27"
+      ]
+    },
+    {
+      "name": "Easter",
+      "show": true,
+      "when": "easter",
+      "icon": "egg",
+      "colors": [
+        "#f6c1d0",
+        "#b5e3f5",
+        "#fff1a8",
+        "#c8f0c0"
+      ],
+      "offset": 0,
+      "days_before": 3,
+      "days_after": 1
+    },
+    {
+      "name": "National Pet Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "paw",
+      "colors": [
+        "#f2c230",
+        "#d9822b"
+      ],
+      "month": 4,
+      "day": 11
+    },
+    {
+      "name": "Arbor Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "tree",
+      "colors": [
+        "#2fa35a",
+        "#8bc34a"
+      ],
+      "month": 4,
+      "weekday": "fri",
+      "nth": "last",
+      "offset": 0
+    },
+    {
+      "name": "May Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "flower",
+      "colors": [
+        "#f28cb4",
+        "#fff1a8",
+        "#c8f0c0",
+        "#b5e3f5"
+      ],
+      "month": 5,
+      "day": 1
+    },
+    {
+      "name": "Mother's Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "flower",
+      "colors": [
+        "#f28cb4",
+        "#f2f7f6",
+        "#c39bd3"
+      ],
+      "month": 5,
+      "weekday": "sun",
+      "nth": "2",
+      "offset": 0
+    },
+    {
+      "name": "Memorial Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "poppy",
+      "colors": [],
+      "month": 5,
+      "weekday": "mon",
+      "nth": "last",
+      "offset": 0
+    },
+    {
+      "name": "Father's Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "tie",
+      "colors": [
+        "#4a7fdf",
+        "#2c3e50",
+        "#f2f7f6"
+      ],
+      "month": 6,
+      "weekday": "sun",
+      "nth": "3",
+      "offset": 0
+    },
+    {
+      "name": "Juneteenth",
+      "show": true,
+      "when": "fixed",
+      "icon": "star",
+      "colors": [
+        "#e23b3b",
+        "#f2f7f6",
+        "#4a7fdf"
+      ],
+      "month": 6,
+      "day": 19
+    },
+    {
+      "name": "First day of summer (solstice)",
+      "show": true,
+      "when": "season",
+      "icon": "sun",
+      "colors": [
+        "#f2c230",
+        "#ff9800"
+      ],
+      "season": "summer"
+    },
+    {
+      "name": "Independence Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "fireworks",
+      "colors": [
+        "#e23b3b",
+        "#f2f7f6",
+        "#4a7fdf"
+      ],
+      "month": 7,
+      "day": 4
+    },
+    {
+      "name": "Bastille Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "tricolor",
+      "colors": [
+        "#4a7fdf",
+        "#f2f7f6",
+        "#e23b3b"
+      ],
+      "month": 7,
+      "day": 14
+    },
+    {
+      "name": "Labor Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "hardhat",
+      "colors": [
+        "#f2c230",
+        "#4a7fdf"
+      ],
+      "month": 9,
+      "weekday": "mon",
+      "nth": "1",
+      "offset": 0
+    },
+    {
+      "name": "Grandparents' Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "glasses",
+      "colors": [
+        "#c39bd3",
+        "#f2c230"
+      ],
+      "month": 9,
+      "weekday": "mon",
+      "nth": "1",
+      "offset": 6
+    },
+    {
+      "name": "September 11 (Patriot Day)",
+      "show": true,
+      "when": "fixed",
+      "icon": "halfstaff",
+      "colors": [],
+      "month": 9,
+      "day": 11
+    },
+    {
+      "name": "Talk Like a Pirate Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "jollyroger",
+      "colors": [
+        "#2c3e50",
+        "#f2f7f6"
+      ],
+      "month": 9,
+      "day": 19
+    },
+    {
+      "name": "First day of fall (equinox)",
+      "show": true,
+      "when": "season",
+      "icon": "leaf",
+      "colors": [
+        "#d9822b",
+        "#a0522d",
+        "#f2c230"
+      ],
+      "season": "fall"
+    },
+    {
+      "name": "Yom Kippur",
+      "show": true,
+      "when": "dates",
+      "icon": "shofar",
+      "colors": [],
+      "dates": [
+        "2027-10-11",
+        "2028-09-30",
+        "2029-09-19",
+        "2030-10-07",
+        "2031-09-27"
+      ]
+    },
+    {
+      "name": "Columbus Day / Indigenous Peoples' Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "compass",
+      "colors": [],
+      "month": 10,
+      "weekday": "mon",
+      "nth": "2",
+      "offset": 0
+    },
+    {
+      "name": "Global Cat Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "cat",
+      "colors": [
+        "#f2c230",
+        "#2c3e50"
+      ],
+      "month": 10,
+      "day": 16
+    },
+    {
+      "name": "Diwali",
+      "show": true,
+      "when": "dates",
+      "icon": "diya",
+      "colors": [
+        "#f2c230",
+        "#ff9800",
+        "#e67e22"
+      ],
+      "dates": [
+        "2027-10-29",
+        "2028-10-17",
+        "2029-11-05",
+        "2030-10-26",
+        "2031-11-14",
+        "2032-11-02",
+        "2033-10-22",
+        "2034-11-10",
+        "2035-10-30"
+      ]
+    },
+    {
+      "name": "Halloween",
+      "show": true,
+      "when": "fixed",
+      "icon": "pumpkin",
+      "colors": [
+        "#e67e22",
+        "#8e44ad",
+        "#7bc043"
+      ],
+      "month": 10,
+      "day": 31,
+      "days_before": 3,
+      "days_after": 1
+    },
+    {
+      "name": "All Saints' Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "candle",
+      "colors": [],
+      "month": 11,
+      "day": 1
+    },
+    {
+      "name": "Movember",
+      "show": true,
+      "when": "month",
+      "icon": "mustache",
+      "colors": [],
+      "month": 11
+    },
+    {
+      "name": "All Souls' Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "candle",
+      "colors": [],
+      "month": 11,
+      "day": 2
+    },
+    {
+      "name": "Guy Fawkes Night",
+      "show": true,
+      "when": "fixed",
+      "icon": "fireworks",
+      "colors": [
+        "#e67e22",
+        "#f2c230"
+      ],
+      "month": 11,
+      "day": 5
+    },
+    {
+      "name": "Veterans Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "flag",
+      "colors": [],
+      "month": 11,
+      "day": 11
+    },
+    {
+      "name": "Thanksgiving",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "pie",
+      "colors": [
+        "#d9822b",
+        "#a0522d",
+        "#f2c230"
+      ],
+      "month": 11,
+      "weekday": "thu",
+      "nth": "4",
+      "offset": 0,
+      "days_before": 3,
+      "days_after": 1
+    },
+    {
+      "name": "Buy Nothing Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "nobag",
+      "colors": [],
+      "month": 11,
+      "weekday": "thu",
+      "nth": "4",
+      "offset": 1
+    },
+    {
+      "name": "Pearl Harbor Remembrance Day",
+      "show": true,
+      "when": "fixed",
+      "icon": "halfstaff",
+      "colors": [],
+      "month": 12,
+      "day": 7
+    },
+    {
+      "name": "Ugly Christmas Sweater Day",
+      "show": true,
+      "when": "nth_weekday",
+      "icon": "sweater",
+      "colors": [
+        "#e23b3b",
+        "#2fa35a",
+        "#f2f7f6"
+      ],
+      "month": 12,
+      "weekday": "fri",
+      "nth": "3",
+      "offset": 0
+    },
+    {
+      "name": "First day of winter (solstice)",
+      "show": true,
+      "when": "season",
+      "icon": "snowflake",
+      "colors": [
+        "#b5e3f5",
+        "#f2f7f6"
+      ],
+      "season": "winter"
+    },
+    {
+      "name": "Christmas",
+      "show": true,
+      "when": "fixed",
+      "icon": "gift",
+      "colors": [
+        "#e23b3b",
+        "#2fa35a",
+        "#f2c230",
+        "#4aa3df"
+      ],
+      "month": 12,
+      "day": 25,
+      "days_before": 3,
+      "days_after": 1,
+      "extras": "christmas"
+    }
+  ]
+}

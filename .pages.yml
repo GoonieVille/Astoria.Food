@@ -43,8 +43,8 @@ content:
   fields:
   - name: sections
     label: Sections
-    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open
-      its settings. Renaming a section updates the Sections picker on every listing within a minute or two.
+    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open its settings. Renaming
+      a section updates the Sections picker on every listing within a minute or two.
     type: object
     list:
       collapsible:
@@ -59,8 +59,7 @@ content:
       label: ID
       type: string
       readonly: true
-      description: Set automatically. Listings use it to know where they belong, so it stays the same when you rename the
-        section.
+      description: Set automatically. Listings use it to know where they belong, so it stays the same when you rename the section.
     - name: publish
       label: Publish on the site
       type: boolean
@@ -69,8 +68,7 @@ content:
       label: Intro text
       type: text
       list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
     - name: show_status
       label: Show review badge
       type: boolean
@@ -132,8 +130,7 @@ content:
     label: Sections
     type: select
     required: true
-    description: Where this listing shows on the site. Pick one or more. Rename or reorder sections on the "Sections on the
-      site" page.
+    description: Where this listing shows on the site. Pick one or more. Rename or reorder sections on the "Sections on the site" page.
     options:
       multiple: true
       min: 1
@@ -192,8 +189,8 @@ content:
     description: Featured places sort to the top of their section.
   - name: visits
     label: Visits
-    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set
-      per section on the "Sections on the site" page.
+    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set per section on the
+      "Sections on the site" page.
     type: object
     list:
       collapsible:
@@ -337,3 +334,230 @@ content:
         type: text
         list: true
         description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+- name: holidays
+  label: Holidays
+  type: file
+  path: content/holidays.json
+  format: json
+  icon: Sparkles
+  fields:
+  - name: enabled
+    label: Show holiday decorations
+    type: boolean
+    description: Master switch. Off = no decorations on any day.
+  - name: holidays
+    label: Holidays
+    type: object
+    description: Click one to edit; add a new one at the bottom. Which date fields matter depends on "Date rule".
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+      description: 'Shown to visitors in "Today''s decorations: …"'
+    - name: show
+      label: Decorate for this holiday
+      type: boolean
+    - name: when
+      label: Date rule
+      type: select
+      options:
+        values:
+        - label: Same date every year (month + day)
+          value: fixed
+        - label: Nth weekday of a month (e.g. 4th Thursday of November)
+          value: nth_weekday
+        - label: Days from Easter (Offset)
+          value: easter
+        - label: Equinox or solstice
+          value: season
+        - label: The whole month
+          value: month
+        - label: A list of dates (for lunar holidays)
+          value: dates
+    - name: month
+      label: Month
+      type: number
+      description: 1–12. For "Same date", "Nth weekday" and "The whole month".
+      min: 1
+      max: 12
+    - name: day
+      label: Day
+      type: number
+      description: For "Same date".
+      min: 1
+      max: 31
+    - name: weekday
+      label: Weekday
+      type: select
+      description: For "Nth weekday".
+      options:
+        values:
+        - label: Sunday
+          value: sun
+        - label: Monday
+          value: mon
+        - label: Tuesday
+          value: tue
+        - label: Wednesday
+          value: wed
+        - label: Thursday
+          value: thu
+        - label: Friday
+          value: fri
+        - label: Saturday
+          value: sat
+    - name: nth
+      label: Which one
+      type: select
+      description: For "Nth weekday".
+      options:
+        values:
+        - label: 1st
+          value: '1'
+        - label: 2nd
+          value: '2'
+        - label: 3rd
+          value: '3'
+        - label: 4th
+          value: '4'
+        - label: Last
+          value: last
+    - name: offset
+      label: Offset (days)
+      type: number
+      description: 'Move the date: with "Days from Easter", -47 is Mardi Gras; with "Nth weekday", +1 after Thanksgiving is Buy Nothing Day.'
+    - name: season
+      label: Equinox / solstice
+      type: select
+      description: For "Equinox or solstice".
+      options:
+        values:
+        - label: Spring equinox
+          value: spring
+        - label: Summer solstice
+          value: summer
+        - label: Fall equinox
+          value: fall
+        - label: Winter solstice
+          value: winter
+    - name: dates
+      label: Dates
+      type: string
+      list: true
+      description: 'For "A list of dates": one date per box, as YYYY-MM-DD (e.g. 2028-01-26). Add next years'' dates before they run out.'
+    - name: length
+      label: Lasts (days)
+      type: number
+      description: Usually 1. Ramadan is 30.
+      min: 1
+    - name: days_before
+      label: Decorations go up (days before)
+      type: number
+      description: 0 = on the day itself.
+      min: 0
+    - name: days_after
+      label: Decorations come down (days after)
+      type: number
+      description: 0 = gone the next day; 1 = still up the day after.
+      min: 0
+    - name: icon
+      label: Icon
+      type: select
+      description: The small picture added to the skyline.
+      options:
+        values:
+        - label: Starburst
+          value: burst
+        - label: Fireworks
+          value: fireworks
+        - label: Dove
+          value: dove
+        - label: US flag
+          value: flag
+        - label: Flag at half-staff
+          value: halfstaff
+        - label: Poppy
+          value: poppy
+        - label: Star
+          value: star
+        - label: Hard hat
+          value: hardhat
+        - label: Compass
+          value: compass
+        - label: Pie
+          value: pie
+        - label: Gift
+          value: gift
+        - label: Wreath
+          value: wreath
+        - label: Heart
+          value: heart
+        - label: Tree
+          value: tree
+        - label: Shamrock
+          value: shamrock
+        - label: Mardi Gras mask
+          value: mask
+        - label: Pumpkin
+          value: pumpkin
+        - label: Mustache
+          value: mustache
+        - label: Easter egg
+          value: egg
+        - label: Color splash
+          value: holi
+        - label: Red lantern
+          value: lantern
+        - label: Paw print
+          value: paw
+        - label: Flower
+          value: flower
+        - label: Blossom
+          value: blossom
+        - label: Necktie
+          value: tie
+        - label: Glasses
+          value: glasses
+        - label: Sun
+          value: sun
+        - label: Autumn leaf
+          value: leaf
+        - label: Snowflake
+          value: snowflake
+        - label: French flag
+          value: tricolor
+        - label: Pirate flag
+          value: jollyroger
+        - label: Shofar
+          value: shofar
+        - label: Cat
+          value: cat
+        - label: Diya lamp
+          value: diya
+        - label: Candle
+          value: candle
+        - label: No shopping bag
+          value: nobag
+        - label: Sweater
+          value: sweater
+        - label: Crescent moon and star
+          value: crescent
+    - name: colors
+      label: Light colors
+      type: string
+      list: true
+      description: 'Colors for the string of lights, as hex codes like #e23b3b. Leave empty for a quiet day of remembrance (icon only, no lights).'
+    - name: extras
+      label: Extra skyline decorations
+      type: select
+      options:
+        values:
+        - label: None
+          value: none
+        - label: 'Christmas: snow, a wreath on the Column, lights on the bridge'
+          value: christmas
