@@ -248,8 +248,8 @@ content:
   - *id010
   - name: visits
     label: Visits
-    description: Why to skip it goes in the newest visit's Review. Only the name, kind, photo and that review show on the
-      site.
+    description: 'Tracked like Places. Only the name, kind, photo and the newest visit''s Review show on the site for now;
+      dates, ratings, address, Google and directions are kept but not shown. Links in the Review: [link text](https://example.com).'
     type: object
     list: *id011
     fields: *id012
@@ -276,6 +276,12 @@ content:
       order: asc
   fields:
   - *id001
+  - name: section
+    label: Section
+    type: select
+    required: false
+    options: *id002
+    description: Optional.
   - *id003
   - *id004
   - *id005
@@ -286,7 +292,8 @@ content:
   - *id010
   - name: visits
     label: Visits
-    description: 'The newest visit''s Review is the description shown on the site. Links: [link text](https://example.com).'
+    description: 'Tracked like Places. Only the name, kind, photo and the newest visit''s Review show on the site for now;
+      dates, ratings, address, Google and directions are kept but not shown. Links in the Review: [link text](https://example.com).'
     type: object
     list: *id011
     fields: *id012
