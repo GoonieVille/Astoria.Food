@@ -4,6 +4,9 @@
       "name": "Food",
       "id": "food",
       "publish": true,
+      "intro": [
+        "This little town swings hard. When it comes to food, Astoria has some real treats - well beyond what you might expect for such a small town."
+      ],
       "show_status": true,
       "show_last_visited": true,
       "show_my_rating": true,
