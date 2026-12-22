@@ -1,9 +1,10 @@
 {
   "name": "Gaetano's",
   "section": "food",
-  "kind": "Deli · Market",
+  "kind": "Italian Deli · Market",
   "website": "https://www.gaetanosmarketanddeli.com/",
-  "address": "",
+  "last_visited": "2026-11-20",
+  "last_updated": "2026-11-20",
   "featured": false,
   "visits": [
     {
@@ -11,7 +12,5 @@
       "review": "This deli belongs in the list with my favorite restaurants in town. In fact, this is a good time to point out that the entire neighborhood around Gaetano's is packed with great choices for food and drink. The sandwiches here are excellent and they have a nice deli case with salads, cold cuts, cheeses and multiple options for noshing.",
       "posted": "2026-11-20"
     }
-  ],
-  "last_visited": "2026-11-20",
-  "last_updated": "2026-11-20"
+  ]
 }
