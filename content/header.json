@@ -14,15 +14,21 @@
       ]
     },
     {
-      "question": "Something you've written here is wrong. How do I change it?",
+      "question": "I disagree with something you've written here!",
       "answer": [
-        "Everything here is just my opinion. You may have a different experience from mine or you may have something more to say and that's fine. If you find something wonderful that's missing from this site, I either haven't been there enough times to write up anything useful or I haven't really enjoyed it yet."
+        "I respect that. It's good to form your own opinions and no one should have to agree with some arbitrary guy on the internet about every little thing. What I've written here are my opinions based on my experiences."
       ]
     },
     {
       "question": "Who are you?",
       "answer": [
         "I'm an Astorian who cares about how people experience the town I love. This site is about Astoria, it's not about me."
+      ]
+    },
+    {
+      "question": "Where did you get your information about *X*?",
+      "answer": [
+        "Everything here is just my opinion, based on my own visits. If I haven't visited somewhere, you won't find a review of it here. You may have had a different experience from mine or you may have something more to say and that's fine. If you find something wonderful that's missing from this site, I either haven't been there enough times to write up anything useful or maybe I haven't enjoyed it yet."
       ]
     }
   ]
