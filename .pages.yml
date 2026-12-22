@@ -134,6 +134,7 @@ content:
     search:
     - name
     - kind
+    - section_list
     default:
       sort: name
       order: asc
