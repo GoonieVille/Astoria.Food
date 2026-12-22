@@ -17,7 +17,10 @@
         "directions": true,
         "travelocity": false,
         "count": true
-      }
+      },
+      "intro": [
+        "This little town swings hard. When it comes to food, Astoria has some real treats - well beyond what you might expect for such a small town."
+      ]
     },
     {
       "id": "coffee",
