@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Astoria.food — Eat &amp; drink in Astoria, Oregon</title>
-<meta name="claude:search" content="A local restaurant guide website with cards for restaurants, food trucks, coffee shops, breweries, wine and cocktail bars, and hotels. Each card shows a short review, last-visited date, and star-rating links to Google, Yelp and Travelocity. Visitors can search and filter reviewed and not-yet-reviewed places.">
+<meta name="claude:search" content="A local restaurant guide website with cards for restaurants, food trucks, coffee shops, breweries, wine and cocktail bars, and hotels. Each card shows a short review, last-visited date, and star-rating links to Google and Travelocity. Visitors can search and filter reviewed and not-yet-reviewed places.">
 <meta name="description" content="One local's honest guide to the restaurants, food trucks, coffee, beer, wine and cocktails of Astoria, Oregon.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -143,7 +143,7 @@
   </div></section>
 
 <footer><div class="wrap">
-  Star ratings come from Google, Yelp and (for hotels) Travelocity and may lag behind those sites; tap a rating to see the current listing.
+  Star ratings come from Google and (for hotels) Travelocity and may lag behind those sites; tap a rating to see the current listing.
   “Last visited” is the date of my most recent visit. Site updated <span id="updated"></span>.
 </div></footer>
 
@@ -199,7 +199,6 @@ const PREVIEW = false;
     let url = obj.url;
     if(!url){
       if(src==='google') url = obj.placeId ? `https://www.google.com/maps/place/?q=place_id:${obj.placeId}` : `https://www.google.com/maps/search/?api=1&query=${query(l)}`;
-      if(src==='yelp') url = `https://www.yelp.com/search?find_desc=${encodeURIComponent(l.name)}&find_loc=${encodeURIComponent((l.address?l.address+', ':'')+'Astoria, OR 97103')}`;
       if(src==='travelocity') url = `https://www.travelocity.com/Hotel-Search?destination=${query(l)}`;
     }
     const inner = obj.rating!=null
@@ -226,7 +225,7 @@ const PREVIEW = false;
     const g = l.google||{};
     const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId?`&destination_place_id=${g.placeId}`:''}`;
     const mapChip = `<a class="maplink" href="${esc(mapUrl)}" target="_blank" rel="noopener" title="Directions to ${esc(l.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>`;
-    let ratings = mineChip + mapChip + ratingLink('google','Google',l.google,l) + ratingLink('yelp','Yelp',l.yelp,l);
+    let ratings = mineChip + mapChip + ratingLink('google','Google',l.google,l);
     if(l.section==='stay') ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
     const photo = l.photo ? `<div class="photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}" loading="lazy" decoding="async"></div>` : '';
     return `<article class="card ${reviewed?'':'unreviewed'}">

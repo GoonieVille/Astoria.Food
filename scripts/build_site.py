@@ -170,6 +170,11 @@ def main():
                     y, m, d = TODAY.split("-")
                     v["visited"] = f"{int(m)}/{int(d)}/{y}"
                 dirty = True
+        # Fill in a missing address from Google (once; edit it in the CMS if it's wrong).
+        gaddr = ((google.get(pid) or {}).get("address") or "").strip()
+        if gaddr and not (place.get("address") or "").strip():
+            place["address"] = re.sub(r",\s*Astoria(, OR)?$", "", gaddr)
+            dirty = True
         visits = [v for v in (place.get("visits") or []) if has_content(v)]
         # Newest = most recently posted; same day -> the one added later in the list.
         order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
@@ -211,8 +216,6 @@ def main():
             L["featured"] = True
         if google.get(pid):
             L["google"] = google[pid]
-        if (place.get("yelp") or "").strip().startswith("http"):
-            L["yelp"] = {"url": place["yelp"].strip()}
         listings.append(L)
 
     def blocks():

@@ -19,7 +19,7 @@ KEY = os.environ.get("GOOGLE_PLACES_API_KEY")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "google.json"
 TODAY = datetime.date.today().isoformat()
-FIELDS = "id,displayName,rating,userRatingCount,googleMapsUri"
+FIELDS = "id,displayName,rating,userRatingCount,googleMapsUri,shortFormattedAddress"
 ASTORIA = {"circle": {"center": {"latitude": 46.1879, "longitude": -123.8313}, "radius": 15000.0}}
 
 
@@ -66,7 +66,8 @@ def main():
             print(f"? {l['name']}: no match — add a placeId for {pid} in data/google.json")
             continue
         new = {"placeId": p["id"], "rating": p.get("rating"), "count": p.get("userRatingCount"),
-               "url": p.get("googleMapsUri"), "asOf": TODAY, "matchedName": p.get("displayName", {}).get("text")}
+               "url": p.get("googleMapsUri"), "asOf": TODAY, "matchedName": p.get("displayName", {}).get("text"),
+               "address": p.get("shortFormattedAddress")}
         if g.get("query"):
             new["query"] = g["query"]
         if new != {**g, "asOf": TODAY}:

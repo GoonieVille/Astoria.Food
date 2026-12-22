@@ -51,10 +51,6 @@ content:
       - name: address
         label: Address
         type: string
-      - name: yelp
-        label: Yelp link
-        type: string
-        description: Optional. Paste the place's Yelp page address if the Yelp button finds the wrong place.
       - name: photo
         label: Photo
         type: image
