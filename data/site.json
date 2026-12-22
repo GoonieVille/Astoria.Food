@@ -1136,6 +1136,7 @@
     {
       "id": "godfathers-books-lucys-books",
       "name": "Godfather's Books & Lucy's Books",
+      "kind": "Books",
       "review": "Godfather's Books and [Lucy's Books](http://www.lucys-books.com/) are both uniquely Astorian book stores. How many towns these days can say they have two locally-owned book stores that are still thriving?",
       "website": "https://booksgodfathers.wixsite.com/godfathers-books"
     },
