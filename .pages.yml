@@ -39,6 +39,49 @@ content:
     type: text
     list: true
     description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+- name: sections
+  label: Sections on the site
+  type: file
+  path: content/sections.json
+  format: json
+  icon: ToggleOn
+  fields:
+  - name: food
+    label: Publish Food
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: coffee
+    label: Publish Coffee & Bakeries
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: beer
+    label: Publish Beer & Cider
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: wine
+    label: Publish Wine
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: cocktails
+    label: Publish Cocktails & Bars
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: stay
+    label: Publish Places to Stay
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: skip
+    label: Publish Things to skip
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: shopping
+    label: Publish Shopping
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+  - name: more
+    label: Publish More
+    type: boolean
+    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
 - name: places
   label: Places
   type: collection

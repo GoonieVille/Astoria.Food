@@ -1,0 +1,11 @@
+{
+  "food": true,
+  "coffee": true,
+  "beer": true,
+  "wine": true,
+  "cocktails": true,
+  "stay": false,
+  "skip": true,
+  "shopping": true,
+  "more": true
+}

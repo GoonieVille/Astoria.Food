@@ -24,10 +24,6 @@
     {
       "id": "cocktails",
       "name": "Cocktails & Bars"
-    },
-    {
-      "id": "stay",
-      "name": "Places to Stay"
     }
   ],
   "listings": [
@@ -180,24 +176,6 @@
       }
     },
     {
-      "id": "bowline",
-      "name": "Bowline Hotel",
-      "section": "stay",
-      "kind": "Boutique hotel",
-      "review": "It's pronounced \"bo lin\" like proper mariners would pronounce the name of the knot. A contender for the new high end boutique hotel in town. They also have a very nice bar called - of course - The Knot.",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://bowlinehotel.com/",
-      "google": {
-        "placeId": "ChIJTYZSC_N7k1QR7AFQTPfqruU",
-        "rating": 4.5,
-        "count": 507,
-        "url": "https://maps.google.com/?cid=16550424028491284972&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Bowline Hotel"
-      }
-    },
-    {
       "id": "bowpicker",
       "name": "The Bowpicker",
       "section": "food",
@@ -346,24 +324,6 @@
       }
     },
     {
-      "id": "cannery-pier",
-      "name": "Cannery Pier Hotel and Spa",
-      "section": "stay",
-      "kind": "Hotel · Over the water",
-      "review": "At the top of the list, the Cannery Pier is an experience. It sits out over the water and all of the rooms have epic views with spa tubs. It's also the most expensive spot in town, but that's because there's nothing else like it.",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://www.cannerypierhotel.com/",
-      "google": {
-        "placeId": "ChIJXQjsTclkk1QRZ2f6c-yEv44",
-        "rating": 4.7,
-        "count": 856,
-        "url": "https://maps.google.com/?cid=10286086225030440807&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Cannery Pier Hotel & Spa"
-      }
-    },
-    {
       "id": "chart-room",
       "name": "The Chart Room",
       "section": "cocktails",
@@ -400,42 +360,6 @@
         "url": "https://maps.google.com/?cid=17005942447679834937&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Coffee Girl"
-      }
-    },
-    {
-      "id": "commodore",
-      "name": "Commodore Hotel",
-      "section": "stay",
-      "kind": "Downtown hotel",
-      "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://commodorehotelastoria.com/",
-      "google": {
-        "placeId": "ChIJU3EsD1Z7k1QRcUXoRWmEc1A",
-        "rating": 4.4,
-        "count": 102,
-        "url": "https://maps.google.com/?cid=5797122733035242865&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Commodore Hotel"
-      }
-    },
-    {
-      "id": "crest-motel",
-      "name": "The Herondale Hotel",
-      "section": "stay",
-      "kind": "Hotel (formerly the Crest Motel)",
-      "review": "This *was* a classic American roadside motel with epic views. The views haven't changed, but the hotel sure has! The new owners spent a lot of time (and assuredly money too) modernizing it. I haven't stayed there, but I've been through the property and it looks great!",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://www.herondalehotel.com/",
-      "google": {
-        "placeId": "ChIJE3aT1nh7k1QREHAa8GLFyYY",
-        "rating": 4.3,
-        "count": 739,
-        "url": "https://maps.google.com/?cid=9712511100126916624&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "The Herondale Hotel"
       }
     },
     {
@@ -609,24 +533,6 @@
       }
     },
     {
-      "id": "hotel-elliott",
-      "name": "Hotel Elliott",
-      "section": "stay",
-      "kind": "Historic hotel",
-      "review": "The Elliott was renovated not long ago and they did a lovely job. The rooms are nicely appointed and packed with modern features like heated floors, in-room fireplaces, and great beds.",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://hotelelliott.com/",
-      "google": {
-        "placeId": "ChIJIdkX50t7k1QRza39ixJfwY0",
-        "rating": 4.4,
-        "count": 514,
-        "url": "https://maps.google.com/?cid=10214549963115703757&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Hotel Elliott Astoria"
-      }
-    },
-    {
       "id": "hurricane-rons",
       "name": "Hurricane Ron's",
       "section": "food",
@@ -790,24 +696,6 @@
         "url": "https://maps.google.com/?cid=15978575677150342640&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Nisa's Thai Kitchen"
-      }
-    },
-    {
-      "id": "norblad",
-      "name": "Norblad Hotel",
-      "section": "stay",
-      "kind": "Budget hotel · Hostel-style",
-      "review": "If you'd like to save a few pennies, but still stay in the heart of town, the Norblad is your spot. It's closer to a hostel than a hotel, so expect to see cyclists, backpackers, and other folks on a budget. It's a fun spot, but be sure to check your expectations first because you might have to share a bathroom.",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://www.norbladhotel.com/",
-      "google": {
-        "placeId": "ChIJEdXkU0l7k1QRBrQASsK7sng",
-        "rating": 4.6,
-        "count": 1070,
-        "url": "https://maps.google.com/?cid=8697220273545458694&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Norblad Hotel"
       }
     },
     {
