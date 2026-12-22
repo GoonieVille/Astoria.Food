@@ -22,7 +22,12 @@
   h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
   a{color:inherit}
   .wrap{max-width:1180px;margin:0 auto}
-  header.hero{background:var(--river);color:#f2f7f6;padding:48px 20px 0;overflow:hidden}
+  header.hero{background:var(--river);color:#f2f7f6;padding:48px 20px 0;overflow:hidden;position:relative}
+  /* Holiday decorations: static (no motion), drawn on top of the page, never change its layout */
+  .bling{display:none}
+  body.holiday-christmas .bling.christmas{display:block}
+  .garland{position:absolute;left:0;right:0;top:0;height:24px;pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='24'%3E%3Cpath d='M0 3 Q30 15 60 3 Q90 15 120 3' fill='none' stroke='%23123' stroke-width='1.5'/%3E%3Cg stroke='%23123' stroke-width='1'%3E%3Cpath d='M15 9v3M45 9v3M75 9v3M105 9v3M30 13v3M90 13v3'/%3E%3C/g%3E%3Cellipse cx='15' cy='15.5' rx='3' ry='4.2' fill='%23f2c230'/%3E%3Cellipse cx='30' cy='19.5' rx='3' ry='4.2' fill='%23e23b3b'/%3E%3Cellipse cx='45' cy='15.5' rx='3' ry='4.2' fill='%234aa3df'/%3E%3Cellipse cx='75' cy='15.5' rx='3' ry='4.2' fill='%23e23b3b'/%3E%3Cellipse cx='90' cy='19.5' rx='3' ry='4.2' fill='%232fa35a'/%3E%3Cellipse cx='105' cy='15.5' rx='3' ry='4.2' fill='%23f2c230'/%3E%3C/svg%3E") repeat-x}
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:end}
   .hero h1{font-size:clamp(3rem,8vw,5.6rem);letter-spacing:.01em}
   .hero h1 span{color:var(--buoy)}
@@ -125,6 +130,7 @@
 <body>
 <div class="trialbar">Preview: shows your ratings and every section, published or not. The live site is <a href="/">astoria.food</a>.</div>
 <header class="hero">
+  <div class="bling christmas garland" aria-hidden="true"></div>
   <div class="wrap">
     <div>
       <h1>Astoria<span>.food</span></h1>
@@ -141,6 +147,7 @@
       <rect x="0" y="178" width="600" height="82" fill="#0a3c44"/>
       <g stroke="#2a6b75" stroke-width="2"><path d="M20 200h60M140 214h90M300 196h50M420 222h110M70 238h70"/></g>
       <path d="M120 206 L210 206 L196 224 L132 224Z" fill="#f2c230"/><rect x="150" y="190" width="26" height="16" fill="#f2f7f6"/><path d="M178 206 L178 174 L200 200" fill="none" stroke="#f2f7f6" stroke-width="3"/>
+    <g class="bling christmas" aria-hidden="true"><g transform="translate(40 40)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(92 22)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(118 70)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(205 30)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(250 58)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(300 18)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(340 62)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(395 28)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(450 52)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(500 20)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(560 44)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(585 90)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(20 96)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(275 86)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><g transform="translate(420 82)"><path d="M0-4V4M-3.5-2L3.5 2M-3.5 2L3.5-2" stroke="#f2f7f6" stroke-width="1.2" stroke-linecap="round" opacity=".75"/></g><path d="M0 150 C80 120 140 95 210 92 C260 90 300 110 360 128 C420 146 500 140 600 132" fill="none" stroke="#f2f7f6" stroke-width="5" stroke-linecap="round" opacity=".9"/><g fill="#f2f7f6"><rect x="60" y="125" width="26" height="4" rx="2"/><rect x="92" y="115" width="20" height="4" rx="2"/><rect x="230" y="101" width="30" height="4" rx="2"/><rect x="266" y="111" width="22" height="4" rx="2"/></g><circle cx="158" cy="44" r="9" fill="none" stroke="#2fa35a" stroke-width="5"/><circle cx="152" cy="38" r="1.6" fill="#e23b3b"/><circle cx="165" cy="41" r="1.6" fill="#e23b3b"/><circle cx="156" cy="52" r="1.6" fill="#e23b3b"/><path d="M158 52 l-5 7 M158 52 l5 7" stroke="#e23b3b" stroke-width="2.5" stroke-linecap="round"/><circle cx="158" cy="52" r="2.5" fill="#e23b3b"/><circle cx="344.2" cy="165.1" r="3" fill="#e23b3b"/><circle cx="358.4" cy="156.5" r="3" fill="#2fa35a"/><circle cx="372.4" cy="149.2" r="3" fill="#f2c230"/><circle cx="386.3" cy="143.2" r="3" fill="#4aa3df"/><circle cx="400.2" cy="138.5" r="3" fill="#e23b3b"/><circle cx="413.9" cy="135.1" r="3" fill="#2fa35a"/><circle cx="427.5" cy="133.0" r="3" fill="#f2c230"/><circle cx="441.0" cy="132.2" r="3" fill="#4aa3df"/><circle cx="454.4" cy="132.8" r="3" fill="#e23b3b"/><circle cx="467.8" cy="134.6" r="3" fill="#2fa35a"/><circle cx="481.0" cy="137.7" r="3" fill="#f2c230"/><circle cx="494.1" cy="142.2" r="3" fill="#4aa3df"/><circle cx="507.1" cy="147.9" r="3" fill="#e23b3b"/><circle cx="540.0" cy="155.0" r="3" fill="#2fa35a"/><circle cx="560.0" cy="155.0" r="3" fill="#f2c230"/><circle cx="580.0" cy="155.0" r="3" fill="#4aa3df"/></g>
     </svg>
   </div>
 </header>
@@ -177,6 +184,15 @@
 </div></footer>
 
 <script>
+// Holiday decorations by date (Pacific time on the visitor's clock). Add more here: [name, 'MM-DD' from, 'MM-DD' to].
+// Preview any time with ?holiday=christmas; turn off with ?holiday=off.
+(function(){
+  const HOLIDAYS = [['christmas', '12-22', '12-25']];
+  const now = new Date(), md = String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+  const forced = new URLSearchParams(location.search).get('holiday');
+  const h = forced ? (forced==='off' ? null : HOLIDAYS.find(x=>x[0]===forced)) : HOLIDAYS.find(([,a,b])=> a<=b ? md>=a && md<=b : md>=a || md<=b);
+  if(h) document.body.classList.add('holiday-' + h[0]);
+})();
 const PREVIEW = true;
 (async function(){
   let data;
