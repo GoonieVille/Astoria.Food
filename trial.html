@@ -94,7 +94,7 @@
   .morenav a{flex:none;text-decoration:none;font-size:.92rem;font-weight:500;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--card)}
   .morenav a:hover,.morenav a:focus-visible{background:var(--buoy);border-color:var(--buoy);color:#13262b;outline:none}
   .more ul{padding-left:1.2em}.more li{margin:6px 0}
-  .about{background:var(--river);color:#eef6f5;margin-top:56px;padding:48px 20px}
+  .about{background:var(--river);color:#eef6f5;margin-top:56px;padding:48px 20px;box-sizing:border-box;min-height:calc(100vh - var(--navh, 56px));min-height:calc(100svh - var(--navh, 56px));scroll-margin-top:-12px}
   .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
   .about p{max-width:70ch}
   .skip{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
@@ -311,6 +311,7 @@ const PREVIEW = true;
   document.getElementById('nav').addEventListener('click', e => { if(e.target.closest('a')){ document.body.classList.remove('menu-open'); menuUp.setAttribute('aria-expanded', false); } });
   function stickyMore(){
     const navH = document.querySelector('nav.sections').offsetHeight || 0;
+    document.documentElement.style.setProperty('--navh', navH + 'px');   // lets About fill the screen below the menu
     spyMain(navH);
     if(!(more.pages||[]).length){ subnav.hidden = true; return; }
     const r = moreSec.getBoundingClientRect();
