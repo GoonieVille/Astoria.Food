@@ -56,7 +56,8 @@ def main():
         l = json.loads(path.read_text())
         l.setdefault("name", pid)
         g = store.get(pid) or {}
-        if g.get("skip"):
+        if g.get("skip") or l.get("skip_google"):
+            store.pop(pid, None) if l.get("skip_google") else None
             continue
         try:
             p = lookup(l, g)

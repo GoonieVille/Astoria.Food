@@ -214,6 +214,8 @@ def build_entries(google, touched, valid_ids, first_id):
                     v["visited"] = f"{int(m)}/{int(d)}/{y}"
                 dirty = True
         # Fill in a missing address from Google (once; edit it in the CMS if it's wrong).
+        if place.get("skip_google"):
+            google = {k: v for k, v in google.items() if k != pid}
         gaddr = ((google.get(pid) or {}).get("address") or "").strip()
         if gaddr and not (place.get("address") or "").strip():
             place["address"] = re.sub(r",\s*Astoria(, OR)?$", "", gaddr)

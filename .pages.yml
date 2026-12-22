@@ -43,13 +43,13 @@ content:
   fields:
   - name: sections
     label: Sections
-    description: Drag to change the order they appear on the site. Rename a section here and the Sections picker on every
-      listing follows within a minute or two.
+    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open
+      its settings. Renaming a section updates the Sections picker on every listing within a minute or two.
     type: object
     list:
-      collapsible: true
-      collapsed: true
-      summary: '{name}'
+      collapsible:
+        collapsed: true
+        summary: '{index}. {name}'
     fields:
     - name: name
       label: Name
@@ -164,6 +164,10 @@ content:
   - name: address
     label: Address
     type: string
+  - name: skip_google
+    label: Skip Google lookup
+    type: boolean
+    description: On = no Google rating or address lookup for this listing (for entries like "Every Chinese restaurant in town").
   - name: photo
     label: Photo
     type: image
@@ -192,9 +196,9 @@ content:
       per section on the "Sections on the site" page.
     type: object
     list:
-      collapsible: true
-      collapsed: true
-      summary: '{visited}'
+      collapsible:
+        collapsed: true
+        summary: '{visited}'
     fields:
     - name: visited
       label: Visited
@@ -292,9 +296,9 @@ content:
     description: Drag to reorder; rename by editing a heading.
     type: object
     list:
-      collapsible: true
-      collapsed: true
-      summary: '{heading}'
+      collapsible:
+        collapsed: true
+        summary: '{index}. {heading}'
     fields:
     - name: heading
       label: Heading
@@ -316,9 +320,9 @@ content:
       label: Sub-sections
       type: object
       list:
-        collapsible: true
-        collapsed: true
-        summary: '{heading}'
+        collapsible:
+          collapsed: true
+          summary: '{heading}'
       fields:
       - name: heading
         label: Heading
