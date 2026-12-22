@@ -5,7 +5,10 @@
   ],
   "kind": "Belgian fries · Ice cream",
   "website": "https://www.friteandscoop.com/",
-  "address": "Frite & Scoop, 175 14th St",
+  "address": "175 14th St",
+  "skip_google": false,
+  "last_visited": "2025-08-25",
+  "last_updated": "2025-08-25",
   "featured": false,
   "visits": [
     {
@@ -13,7 +16,5 @@
       "review": "French fries (Belgian, actually) and ice cream are a surprisingly good combo. They're both good, but if I had to pick just one, it'd be the ice cream. Bonus points for the fact that it's all made on site! You'll find new flavors all the time.",
       "posted": "2025-08-25"
     }
-  ],
-  "last_visited": "2025-08-25",
-  "last_updated": "2025-08-25"
+  ]
 }
