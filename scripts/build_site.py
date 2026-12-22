@@ -44,7 +44,7 @@ SECTIONS = [
     {"id": "coffee", "name": "Coffee"},
     {"id": "beer", "name": "Beer & Cider"},
     {"id": "wine", "name": "Wine"},
-    {"id": "cocktails", "name": "Cocktails & Bars"},
+    {"id": "cocktails", "name": "Cocktails"},
     {"id": "stay", "name": "Places to Stay"},
 ]
 

@@ -63,7 +63,7 @@ content:
     type: boolean
     description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
   - name: cocktails
-    label: Publish Cocktails & Bars
+    label: Publish Cocktails
     type: boolean
     description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
   - name: stay
@@ -127,7 +127,7 @@ content:
         value: beer
       - label: Wine
         value: wine
-      - label: Cocktails & Bars
+      - label: Cocktails
         value: cocktails
       - label: Places to Stay
         value: stay
