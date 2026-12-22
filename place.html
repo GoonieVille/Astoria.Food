@@ -56,7 +56,7 @@
 <div class="trialbar" id="pbar" hidden>Preview: your ratings show here before they go on the site.</div>
 <header><div class="wrap" id="head"><a class="back" id="back" href="/">← All places</a></div></header>
 <main class="wrap" id="main"><p class="muted">Loading…</p></main>
-<footer><div class="wrap">Ratings and review are mine, from my most recent visit. Overall = food 40%, service 40%, other 20% (re-weighted when a category isn't rated).</div></footer>
+<footer><div class="wrap" id="foot">Ratings and review are mine, from my most recent visit.</div></footer>
 <script>
 (async function(){
   const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -92,8 +92,16 @@
     </div>
     ${l.posted?`<div class="posted">Review posted ${esc(visited(l.posted.slice(0,7)))}</div>`:''}
     ${m?`<div class="overall"><span class="big">${m.overall.toFixed(1)}</span><div>${pstars(m.overall)}<small>My overall rating</small></div></div>`:''}`;
+  // Weights: food 40%, service 40%, other 20%, re-scaled over the categories actually rated
+  // (no Other rating -> food 50% / service 50%). Matches how the overall rating is worked out.
+  const W = {food:.4, service:.4, other:.2};
+  const rated = m ? Object.keys(W).filter(k=>m[k]!=null) : [];
+  const total = rated.reduce((t,k)=>t+W[k],0) || 1;
+  const pct = k => Math.round(W[k]/total*100) + '%';
   const cat = (key,label,weight) => m && m[key]!=null ? `<div class="cat"><h2><span>${esc(label)} <span class="weight">${weight}</span></span>${pstars(m[key])}</h2>${m[key+'Note']?`<p>${it(m[key+'Note'])}</p>`:''}</div>` : '';
-  main.innerHTML = (l.photo?`<div class="hero-photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}"></div>`:'') + (m ? `<div class="cats">${cat('food','Food','40%')}${cat('service','Service','40%')}${cat('other',m.otherLabel||'Other','20%')}</div>` : '')
+  if(rated.length) document.getElementById('foot').textContent = 'Ratings and review are mine, from my most recent visit. My overall rating weighs ' +
+    rated.map(k=>`${k==='other'?(m.otherLabel||'Other').toLowerCase():k} ${pct(k)}`).join(', ').replace(/, ([^,]*)$/,' and $1') + '.';
+  main.innerHTML = (l.photo?`<div class="hero-photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}"></div>`:'') + (m ? `<div class="cats">${cat('food','Food',pct('food'))}${cat('service','Service',pct('service'))}${cat('other',m.otherLabel||'Other',pct('other'))}</div>` : '')
     + (l.review?`<section class="review"><h2>My review</h2><p>${it(l.review)}</p></section>`:'');
 })();
 </script>
