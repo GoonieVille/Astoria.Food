@@ -1840,8 +1840,19 @@
     {
       "q": "Why does this site exist?",
       "a": [
-        "That's simple; I love this town and I want visitors to have the best possible experience while they're here.",
-        "Everything here is just my opinion. You may have a different experience from mine or you may have something more to say and thhat's fine. If you find something wonderful that's missing from this site, I either haven't been there enough times to write up anything useful or I haven't really enjoyed it yet."
+        "That's simple; I love this town and I want visitors to have the best possible experience while they're here."
+      ]
+    },
+    {
+      "q": "Something you've written here is wrong. How do I change it?",
+      "a": [
+        "Everything here is just my opinion. You may have a different experience from mine or you may have something more to say and that's fine. If you find something wonderful that's missing from this site, I either haven't been there enough times to write up anything useful or I haven't really enjoyed it yet."
+      ]
+    },
+    {
+      "q": "Who are you?",
+      "a": [
+        "I'm an Astorian who cares about how people experience the town I love. This site is about Astoria, it's not about me."
       ]
     }
   ],
