@@ -1,205 +1,230 @@
 {
-  "ratingsUpdated": "2026-12-21",
+  "ratingsUpdated": "2026-12-22",
   "places": {
     "almas": {
       "placeId": "ChIJrRzwKzR7k1QRbsc-1zTXa4g",
       "rating": 4.4,
       "count": 58,
       "url": "https://maps.google.com/?cid=9830187233615726446&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Alma's Mexican cuisine"
+      "asOf": "2026-12-22",
+      "matchedName": "Alma's Mexican cuisine",
+      "address": "433 13th St, Astoria"
     },
     "athena": {
       "placeId": "ChIJNcb9LqF7k1QRJ6zR6U31JN4",
       "rating": 4.8,
       "count": 209,
       "url": "https://maps.google.com/?cid=16007188690565704743&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Athena Mediterranean Kitchen"
+      "asOf": "2026-12-22",
+      "matchedName": "Athena Mediterranean Kitchen",
+      "address": "100 39th St #22, Astoria"
     },
     "busu": {
       "placeId": "ChIJK9eeFzJ7k1QR2nRUFPxDpqE",
       "rating": 4.9,
       "count": 203,
       "url": "https://maps.google.com/?cid=11648072236192265434&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Būsu Eatery Astoria | Japanese"
+      "asOf": "2026-12-22",
+      "matchedName": "Būsu Eatery Astoria | Japanese",
+      "address": "275 11th St, Astoria"
     },
     "daphne": {
       "placeId": "ChIJg7hpeOp7k1QRPoZg9rJNQJ4",
       "rating": 4.7,
       "count": 165,
       "url": "https://maps.google.com/?cid=11403199687535134270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Daphne"
+      "asOf": "2026-12-22",
+      "matchedName": "Daphne",
+      "address": "125 9th St, Astoria"
     },
     "south-bay-wild": {
       "placeId": "ChIJk-u-ZIx7k1QRy_Ov9AMl6z4",
       "rating": 4.6,
       "count": 1191,
       "url": "https://maps.google.com/?cid=4533758148798837707&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "South Bay Wild Fish House"
+      "asOf": "2026-12-22",
+      "matchedName": "South Bay Wild Fish House",
+      "address": "262 9th St, Astoria"
     },
     "bridgewater": {
       "placeId": "ChIJv-UkEclkk1QRwQxEvJ3kGug",
       "rating": 4.4,
       "count": 2948,
       "url": "https://maps.google.com/?cid=16724931532313332929&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Bridgewater Bistro"
+      "asOf": "2026-12-22",
+      "matchedName": "Bridgewater Bistro",
+      "address": "The Red Building, 20 Basin St Ste A, Astoria"
     },
     "blue-scorcher": {
       "placeId": "ChIJuxw-S0l7k1QRrqZFSOXxvkw",
       "rating": 4.5,
-      "count": 1238,
+      "count": 1239,
       "url": "https://maps.google.com/?cid=5530123359519876782&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Blue Scorcher Bakery & Cafe"
+      "asOf": "2026-12-22",
+      "matchedName": "Blue Scorcher Bakery & Cafe",
+      "address": "1493 Duane St, Astoria"
     },
     "bowpicker": {
       "placeId": "ChIJecscLUl7k1QRENbj1gR19pM",
       "rating": 4.7,
       "count": 3735,
       "url": "https://maps.google.com/?cid=10661837831491802640&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Bowpicker Fish and Chips"
+      "asOf": "2026-12-22",
+      "matchedName": "Bowpicker Fish and Chips",
+      "address": "1634 Duane St, Astoria"
     },
     "gaetanos": {
       "placeId": "ChIJyZtfvlR7k1QRl86r6TOOZko",
       "rating": 4.8,
       "count": 232,
       "url": "https://maps.google.com/?cid=5361128760045981335&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Gaetano's Market & Deli"
+      "asOf": "2026-12-22",
+      "matchedName": "Gaetano's Market & Deli",
+      "address": "1004 Commercial St, Astoria"
     },
     "el-jarocho": {
       "placeId": "ChIJOdtD_k97k1QRlvFggJeM08M",
       "rating": 4.5,
       "count": 458,
       "url": "https://maps.google.com/?cid=14110776639803683222&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "El Jarocho Mexican Restaurant"
+      "asOf": "2026-12-22",
+      "matchedName": "El Jarocho Mexican Restaurant",
+      "address": "175 14th St Ste 180, Astoria"
     },
     "fede": {
       "placeId": "ChIJPRG1gLp7k1QRyuh3BPCybRk",
       "rating": 4.7,
       "count": 424,
       "url": "https://maps.google.com/?cid=1832317367346522314&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Fede (no reservations)"
+      "asOf": "2026-12-22",
+      "matchedName": "Fede (no reservations)",
+      "address": "1 12th St #2, Astoria"
     },
     "frite-scoop": {
       "placeId": "ChIJ0ylTc0l7k1QRl4RQWtPFm-4",
       "rating": 4.7,
       "count": 1053,
       "url": "https://maps.google.com/?cid=17193553513960998039&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Frite & Scoop"
+      "asOf": "2026-12-22",
+      "matchedName": "Frite & Scoop",
+      "address": "Frite & Scoop, 175 14th St, Astoria"
     },
     "himani": {
       "placeId": "ChIJrSN3L0p7k1QR4grIyl0N3No",
       "rating": 4.2,
-      "count": 640,
+      "count": 639,
       "url": "https://maps.google.com/?cid=15770494691629861602&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Himani Indian Cuisine"
+      "asOf": "2026-12-22",
+      "matchedName": "Himani Indian Cuisine",
+      "address": "Sanborn Building, 1044 Marine Dr, Astoria"
     },
     "josie-s-flip-n-the-kitchen": {
       "placeId": "ChIJdfMhSwBlk1QRrYUwxS02UDc",
       "rating": 4.8,
       "count": 17,
-      "url": "https://maps.google.com/?cid=3985745240432608685&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Josie's Flip'n the Kitch'n"
+      "url": "https://maps.google.com/?cid=3985745240432608685&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Josie's Flip'n the Kitch'n",
+      "address": "432 W Marine Dr, Astoria"
     },
     "maskerade": {
       "placeId": "ChIJiWqgRo57k1QRYAdOsazWuE8",
       "rating": 4.8,
       "count": 24,
       "url": "https://maps.google.com/?cid=5744577361908467552&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Masquerade food and drink"
+      "asOf": "2026-12-22",
+      "matchedName": "Masquerade food and drink",
+      "address": "1020 Commercial St, Astoria"
     },
     "montealban-mexican-restaurant": {
       "placeId": "ChIJr6fVO-57k1QRmUhV_u5WmBs",
       "rating": 4.5,
       "count": 290,
-      "url": "https://maps.google.com/?cid=1988434819953281177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Montealban Mexican Restaurant"
+      "url": "https://maps.google.com/?cid=1988434819953281177&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Montealban Mexican Restaurant",
+      "address": "2975 Marine Dr, Astoria"
     },
     "pho-mekha": {
       "placeId": "ChIJQY5Cs_17k1QRO3DLB1-saM8",
       "rating": 4.4,
       "count": 230,
       "url": "https://maps.google.com/?cid=14945384887581634619&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Mekha Astoria"
+      "asOf": "2026-12-22",
+      "matchedName": "Mekha Astoria",
+      "address": "1313 Marine Dr, Astoria"
     },
     "riverwalk-restaurant": {
       "placeId": "ChIJDyxhigF7k1QR9sXgjDRas7g",
       "rating": 4.3,
       "count": 346,
-      "url": "https://maps.google.com/?cid=13309080505558287862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Riverwalk Restaurant"
+      "url": "https://maps.google.com/?cid=13309080505558287862&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Riverwalk Restaurant",
+      "address": "77 11th St Ste c, Astoria"
     },
     "soon-yi": {
       "placeId": "ChIJa-vz15Zlk1QRl-cFEHiXWs0",
       "rating": 4.7,
       "count": 280,
       "url": "https://maps.google.com/?cid=14797306067599878039&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Soon Yi Sushi"
+      "asOf": "2026-12-22",
+      "matchedName": "Soon Yi Sushi",
+      "address": "100 Columbia Ave, Astoria"
     },
     "stranded": {
       "placeId": "ChIJVdQs9DF7k1QRKnQM_cTrG1w",
       "rating": 4.6,
       "count": 341,
       "url": "https://maps.google.com/?cid=6637157707152127018&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Stranded"
+      "asOf": "2026-12-22",
+      "matchedName": "Stranded",
+      "address": "1410 Commercial St, Astoria"
     },
     "surf2soul": {
       "placeId": "ChIJ8VbEEyB7k1QRe0Y4SqOKDZQ",
       "rating": 5,
       "count": 506,
       "url": "https://maps.google.com/?cid=10668335526240077435&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Surf 2 Soul"
+      "asOf": "2026-12-22",
+      "matchedName": "Surf 2 Soul",
+      "address": "395 11th St, Astoria"
     },
     "tres-bros": {
       "placeId": "ChIJIa3Oup9lk1QRX6rB7Ht5YRU",
       "rating": 4.9,
       "count": 730,
       "url": "https://maps.google.com/?cid=1540646120697473631&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Tres Bro's Nicaraguan Seafood Grill"
+      "asOf": "2026-12-22",
+      "matchedName": "Tres Bro's Nicaraguan Seafood Grill",
+      "address": "915 Commercial St, Astoria"
     },
     "los-compas": {
       "placeId": "ChIJvXjm7i1lk1QRYaDi8WOorjA",
       "rating": 4.6,
       "count": 133,
       "url": "https://maps.google.com/?cid=3507926306981584993&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Taqueria Los Compas LLC"
+      "asOf": "2026-12-22",
+      "matchedName": "Taqueria Los Compas LLC",
+      "address": "432 W Marine Dr, Astoria"
     },
     "tackle-box": {
       "placeId": "ChIJUcemFX5lk1QRWzhNNI6ZlHo",
       "rating": 5,
       "count": 54,
       "url": "https://maps.google.com/?cid=8832853605222266971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Tackle Box Burrito"
+      "asOf": "2026-12-22",
+      "matchedName": "Tackle Box Burrito",
+      "address": "395 11th St, Astoria"
     },
     "portway": {
       "placeId": "ChIJdW4M1sdkk1QR3_GUxyyqA1w",
       "rating": 4.4,
       "count": 1130,
       "url": "https://maps.google.com/?cid=6630330185723212255&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "matchedName": "Portway Tavern",
+      "address": "422 W Marine Dr, Astoria",
       "query": "Portway Tavern, Astoria, OR"
     },
     "nisas": {
@@ -207,312 +232,423 @@
       "rating": 4.7,
       "count": 815,
       "url": "https://maps.google.com/?cid=15978575677150342640&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Nisa's Thai Kitchen"
+      "asOf": "2026-12-22",
+      "matchedName": "Nisa's Thai Kitchen",
+      "address": "575 E Harbor Dr, Warrenton"
     },
     "coffee-girl": {
       "placeId": "ChIJMe37I297k1QROYuxCI4-Aew",
       "rating": 4.7,
       "count": 1435,
       "url": "https://maps.google.com/?cid=17005942447679834937&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Coffee Girl"
+      "asOf": "2026-12-22",
+      "matchedName": "Coffee Girl",
+      "address": "100 39th St, Astoria"
     },
     "rusty-cup": {
       "placeId": "ChIJqz5wQ317k1QRDVCgYZGkuks",
       "rating": 4.6,
       "count": 251,
       "url": "https://maps.google.com/?cid=5456854842827886605&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Rusty Cup"
+      "asOf": "2026-12-22",
+      "matchedName": "Rusty Cup",
+      "address": "1213 Commercial St, Astoria"
     },
     "astoria-coffee-co": {
       "placeId": "ChIJdyTD62h7k1QRP492XTR-S2A",
       "rating": 4.7,
       "count": 294,
       "url": "https://maps.google.com/?cid=6938778414265831231&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Astoria Coffee Company"
+      "asOf": "2026-12-22",
+      "matchedName": "Astoria Coffee Company",
+      "address": "304 37th St, Astoria"
     },
     "sleeper": {
       "placeId": "ChIJR4RudFB7k1QReuGZgzcmNNI",
       "rating": 4.8,
       "count": 418,
       "url": "https://maps.google.com/?cid=15146773466626777466&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Sleeper Coffee"
+      "asOf": "2026-12-22",
+      "matchedName": "Sleeper Coffee",
+      "address": "1 12th St Ste 101, Astoria"
     },
     "bridge-tunnel": {
       "placeId": "ChIJwYwCW0l7k1QRsLM_cvC5kno",
       "rating": 4.9,
       "count": 260,
       "url": "https://maps.google.com/?cid=8832326261587030960&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Bridge & Tunnel Bottleshop & Taproom"
+      "asOf": "2026-12-22",
+      "matchedName": "Bridge & Tunnel Bottleshop & Taproom",
+      "address": "1390 Duane St, Astoria"
     },
     "fort-george": {
       "placeId": "ChIJdcLOS0l7k1QRqSywtIrereQ",
       "rating": 4.5,
       "count": 2819,
       "url": "https://maps.google.com/?cid=16478071298936810665&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Fort George Brewery"
+      "asOf": "2026-12-22",
+      "matchedName": "Fort George Brewery",
+      "address": "1483 Duane St, Astoria"
     },
     "buoy": {
       "placeId": "ChIJrVtq9jV7k1QRwvUmoGhZi50",
       "rating": 4.5,
       "count": 1920,
       "url": "https://maps.google.com/?cid=11352265591615845826&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Buoy Beer Co. Taproom"
+      "asOf": "2026-12-22",
+      "matchedName": "Buoy Beer Co. Taproom",
+      "address": "1343 Duane St, Astoria"
     },
     "obelisk": {
       "placeId": "ChIJgXkQ7VF7k1QRJfkLPr-EP4E",
       "rating": 4.9,
       "count": 113,
       "url": "https://maps.google.com/?cid=9313308511340067109&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Obelisk Beer Co"
+      "asOf": "2026-12-22",
+      "matchedName": "Obelisk Beer Co",
+      "address": "598 Bond St, Astoria"
     },
     "breakside": {
       "placeId": "ChIJv1ZZ6CR7k1QR8-daR-OIHls",
       "rating": 4.3,
       "count": 75,
       "url": "https://maps.google.com/?cid=6565835816488855539&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Breakside Brewery - Astoria"
+      "asOf": "2026-12-22",
+      "matchedName": "Breakside Brewery - Astoria",
+      "address": "1355 Exchange St, Astoria"
     },
     "astoria-brewing": {
       "placeId": "ChIJiYgpKkp7k1QR4x05tNuJKcI",
       "rating": 4.4,
       "count": 3560,
       "url": "https://maps.google.com/?cid=13990865294117641699&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Astoria Brewing Company"
+      "asOf": "2026-12-22",
+      "matchedName": "Astoria Brewing Company",
+      "address": "144 11th St, Astoria"
     },
     "brut": {
       "placeId": "ChIJLQNFpjJ7k1QRlX3QlAw355o",
       "rating": 5,
       "count": 103,
       "url": "https://maps.google.com/?cid=11161950728636890517&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Brut Wine Bar and Bottle Shop"
+      "asOf": "2026-12-22",
+      "matchedName": "Brut Wine Bar and Bottle Shop",
+      "address": "Occident Building, 240 10th St, Astoria"
     },
     "winekraft": {
       "placeId": "ChIJpX-VIUp7k1QRgV1zTBaYsyo",
       "rating": 4.8,
       "count": 169,
       "url": "https://maps.google.com/?cid=3076970191963512193&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "WineKraft Wine Bar"
+      "asOf": "2026-12-22",
+      "matchedName": "WineKraft Wine Bar",
+      "address": "77 11th St, Astoria"
     },
     "vineside": {
       "placeId": "ChIJmYNDNyuhlFQRIfWNfT08wlM",
       "rating": 4.9,
       "count": 64,
       "url": "https://maps.google.com/?cid=6035452685427012897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Vineside Wine Bar"
+      "asOf": "2026-12-22",
+      "matchedName": "Vineside Wine Bar",
+      "address": "100 39th St, Astoria"
     },
     "blaylocks": {
       "placeId": "ChIJFZ5Kxcx7k1QRK2MPpE9B_tE",
       "rating": 4.7,
       "count": 369,
       "url": "https://maps.google.com/?cid=15131603608322138923&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Blaylock's Whiskey Bar"
+      "asOf": "2026-12-22",
+      "matchedName": "Blaylock's Whiskey Bar",
+      "address": "433 13th St, Astoria"
     },
     "dead-mans-isle": {
       "placeId": "ChIJDY5-2Vt7k1QRyp6xU7GgoyA",
       "rating": 4.8,
       "count": 277,
       "url": "https://maps.google.com/?cid=2351900113891335882&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Dead Man’s Isle"
+      "asOf": "2026-12-22",
+      "matchedName": "Dead Man’s Isle",
+      "address": "1239 Duane St, Astoria"
     },
     "yakimon": {
       "placeId": "ChIJa83kGgB7k1QRGrw1vaEMZxs",
       "rating": 5,
       "count": 15,
       "url": "https://maps.google.com/?cid=1974560850428935194&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Yakimon Izakaya"
+      "asOf": "2026-12-22",
+      "matchedName": "Yakimon Izakaya",
+      "address": "1239 Duane St, Astoria"
     },
     "labor-temple": {
       "placeId": "ChIJg0KCr0t7k1QRN6cboxsqd_U",
       "rating": 4.3,
       "count": 783,
       "url": "https://maps.google.com/?cid=17687652359709894455&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Labor Temple Diner & Bar"
+      "asOf": "2026-12-22",
+      "matchedName": "Labor Temple Diner & Bar",
+      "address": "934 Duane St, Astoria"
     },
     "merry-time": {
       "placeId": "ChIJSZRBLEp7k1QRgZPnUi4d9W0",
       "rating": 4.3,
       "count": 975,
       "url": "https://maps.google.com/?cid=7923271204224865153&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Merry Time Bar and Grill"
+      "asOf": "2026-12-22",
+      "matchedName": "Merry Time Bar and Grill",
+      "address": "995 Marine Dr, Astoria"
     },
     "inferno": {
       "placeId": "ChIJaU3jikl7k1QRo-Mm7prshwY",
       "rating": 4.5,
       "count": 909,
       "url": "https://maps.google.com/?cid=470604836248150947&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Inferno Lounge"
+      "asOf": "2026-12-22",
+      "matchedName": "Inferno Lounge",
+      "address": "77 11th St Ste G, Astoria"
     },
     "pacifick": {
       "placeId": "ChIJDeH9EF97k1QR3JmRhKG_w0s",
       "rating": 4.8,
       "count": 29,
       "url": "https://maps.google.com/?cid=5459417873737947612&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Pacifick Distillers"
+      "asOf": "2026-12-22",
+      "matchedName": "Pacifick Distillers",
+      "address": "55 4th St, Astoria"
     },
     "chart-room": {
       "placeId": "ChIJXWmI3Et7k1QR6X9eL_tDs1E",
       "rating": 4.3,
-      "count": 187,
+      "count": 188,
       "url": "https://maps.google.com/?cid=5887123884013944809&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "The Chart Room"
+      "asOf": "2026-12-22",
+      "matchedName": "The Chart Room",
+      "address": "1196 Marine Dr, Astoria"
     },
     "the-triangle-tavern": {
       "placeId": "ChIJ4S3bzstkk1QRvfLGmaKBUi8",
       "rating": 4.2,
       "count": 286,
       "url": "https://maps.google.com/?cid=3409930403237524157&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Triangle Tavern"
+      "asOf": "2026-12-22",
+      "matchedName": "Triangle Tavern",
+      "address": "222 W Marine Dr, Astoria"
     },
     "the-desdemona-club": {
       "placeId": "ChIJpQ2ubEN7k1QRmuBYG1YgmLo",
       "rating": 4.1,
       "count": 233,
       "url": "https://maps.google.com/?cid=13445532241712701594&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Desdemona Club"
+      "asOf": "2026-12-22",
+      "matchedName": "Desdemona Club",
+      "address": "2997 Marine Dr, Astoria"
     },
     "bowline": {
       "placeId": "ChIJTYZSC_N7k1QR7AFQTPfqruU",
       "rating": 4.5,
       "count": 507,
       "url": "https://maps.google.com/?cid=16550424028491284972&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Bowline Hotel"
+      "asOf": "2026-12-22",
+      "matchedName": "Bowline Hotel",
+      "address": "1 9th St, Astoria"
     },
     "cannery-pier": {
       "placeId": "ChIJXQjsTclkk1QRZ2f6c-yEv44",
       "rating": 4.7,
       "count": 856,
       "url": "https://maps.google.com/?cid=10286086225030440807&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Cannery Pier Hotel & Spa"
+      "asOf": "2026-12-22",
+      "matchedName": "Cannery Pier Hotel & Spa",
+      "address": "10 Basin St, Astoria"
     },
     "hotel-elliott": {
       "placeId": "ChIJIdkX50t7k1QRza39ixJfwY0",
       "rating": 4.4,
       "count": 514,
       "url": "https://maps.google.com/?cid=10214549963115703757&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Hotel Elliott Astoria"
+      "asOf": "2026-12-22",
+      "matchedName": "Hotel Elliott Astoria",
+      "address": "Hotel Elliott Lower Level, 357 12th St, Astoria"
     },
     "commodore": {
       "placeId": "ChIJU3EsD1Z7k1QRcUXoRWmEc1A",
       "rating": 4.4,
       "count": 102,
       "url": "https://maps.google.com/?cid=5797122733035242865&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Commodore Hotel"
+      "asOf": "2026-12-22",
+      "matchedName": "Commodore Hotel",
+      "address": "258 14th St, Astoria"
     },
     "crest-motel": {
       "placeId": "ChIJE3aT1nh7k1QREHAa8GLFyYY",
       "rating": 4.3,
       "count": 739,
       "url": "https://maps.google.com/?cid=9712511100126916624&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "The Herondale Hotel"
+      "asOf": "2026-12-22",
+      "matchedName": "The Herondale Hotel",
+      "address": "5366 Lief Erikson Dr, Astoria"
     },
     "norblad": {
       "placeId": "ChIJEdXkU0l7k1QRBrQASsK7sng",
       "rating": 4.6,
       "count": 1070,
       "url": "https://maps.google.com/?cid=8697220273545458694&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Norblad Hotel"
+      "asOf": "2026-12-22",
+      "matchedName": "Norblad Hotel",
+      "address": "443 14th St, Astoria"
     },
     "t-pauls": {
       "placeId": "ChIJEz_d4Et7k1QRKkra48f1MS4",
       "rating": 4.5,
       "count": 1014,
       "url": "https://maps.google.com/?cid=3328711838473538090&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "T. Paul's Supper Club"
+      "asOf": "2026-12-22",
+      "matchedName": "T. Paul's Supper Club",
+      "address": "360 12th St, Astoria"
     },
     "silver-salmon": {
       "placeId": "ChIJ-46vxUt7k1QR9MTbrzB_gYQ",
       "rating": 4.4,
       "count": 1945,
       "url": "https://maps.google.com/?cid=9548052532087735540&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Silver Salmon Grille"
+      "asOf": "2026-12-22",
+      "matchedName": "Silver Salmon Grille",
+      "address": "1105 Commercial St, Astoria"
     },
     "hurricane-rons": {
       "placeId": "ChIJw6vAHet7k1QRC3EkKG-D2JI",
       "rating": 4.1,
       "count": 867,
       "url": "https://maps.google.com/?cid=10581351837945065739&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Hurricane Ron's"
+      "asOf": "2026-12-22",
+      "matchedName": "Hurricane Ron's",
+      "address": "1335 Marine Dr, Astoria"
     },
     "astoria-coffee-house": {
       "placeId": "ChIJ-eoiLUp7k1QR1YObPvj-lxw",
       "rating": 4.2,
-      "count": 1268,
+      "count": 1269,
       "url": "https://maps.google.com/?cid=2060395696701014997&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Astoria Coffee House & Bistro"
+      "asOf": "2026-12-22",
+      "matchedName": "Astoria Coffee House & Bistro",
+      "address": "243 11th St, Astoria"
     },
     "bucket-bites": {
       "placeId": "ChIJz1x9CMdkk1QRN9llg3k7Faw",
       "rating": 5,
       "count": 156,
       "url": "https://maps.google.com/?cid=12399882542116100407&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Bucket Bites Pasties"
+      "asOf": "2026-12-22",
+      "matchedName": "Bucket Bites Pasties",
+      "address": "490 W Marine Dr, Astoria"
     },
     "bluebell": {
       "placeId": "ChIJz_0Lrf9llFQRKWev7qZ22qI",
       "rating": 4.6,
       "count": 57,
       "url": "https://maps.google.com/?cid=11734822238408369961&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Bluebell Bakeshop"
+      "asOf": "2026-12-22",
+      "matchedName": "Bluebell Bakeshop",
+      "address": "1184 Commercial St, Astoria"
     },
     "hanthorns": {
       "placeId": "ChIJ2ew-SOl7k1QRicJRCe9Ema8",
       "rating": 4.1,
       "count": 79,
       "url": "https://maps.google.com/?cid=12653220421518344841&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Hanthorn’s Public House"
+      "asOf": "2026-12-22",
+      "matchedName": "Hanthorn’s Public House",
+      "address": "Pier39-AstoriA, 100 39th St suite 600, Astoria"
     },
     "the-knot": {
       "placeId": "ChIJtaLp7EF7k1QRlXGbg8NdiXA",
       "rating": 4.2,
       "count": 132,
       "url": "https://maps.google.com/?cid=8109115698365297045&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "The Knot"
+      "asOf": "2026-12-22",
+      "matchedName": "The Knot",
+      "address": "1 9th St, Astoria"
     },
     "xanadu": {
       "placeId": "ChIJp8TG28J7k1QRmPGbIBsebzY",
       "rating": 4.7,
       "count": 264,
       "url": "https://maps.google.com/?cid=3922386902323032472&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-      "asOf": "2026-12-21",
-      "matchedName": "Xanadu Astoria"
+      "asOf": "2026-12-22",
+      "matchedName": "Xanadu Astoria",
+      "address": "1104 Marine Dr, Astoria"
+    },
+    "audrey-long-ceramics-astoria-visual-arts": {
+      "placeId": "ChIJbwFq_OV7k1QR1Aw-Muvn7VQ",
+      "rating": 5,
+      "count": 3,
+      "url": "https://maps.google.com/?cid=6119802466012630228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Audrey Long Ceramics",
+      "address": "1030 Duane St, Astoria"
+    },
+    "gezellig-seafood-and-euro-asian-grocery": {
+      "placeId": "ChIJaV2lh9R7k1QRiWNe5azEblA",
+      "rating": 4.8,
+      "count": 70,
+      "url": "https://maps.google.com/?cid=5795786017333994377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Gezellig Seafoods and Euro-Asian Grocery",
+      "address": "1271 Commercial St, Astoria"
+    },
+    "gimres-shoes": {
+      "placeId": "ChIJOaFdaUl7k1QRt3MKKLw62XI",
+      "rating": 4.8,
+      "count": 146,
+      "url": "https://maps.google.com/?cid=8275710370070033335&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Gimre's Shoe Store Astoria",
+      "address": "239 14th St, Astoria"
+    },
+    "godfathers-books-lucys-books": {
+      "placeId": "ChIJr1iE0Ut7k1QR0b5duvvQB_8",
+      "rating": 4.6,
+      "count": 293,
+      "url": "https://maps.google.com/?cid=18376886584090672849&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Godfather's Books",
+      "address": "1108 Commercial St, Astoria"
+    },
+    "lonely-crab-records": {
+      "placeId": "ChIJ36tLRAB7k1QR-4DcMs40oZE",
+      "rating": 4.9,
+      "count": 55,
+      "url": "https://maps.google.com/?cid=10493726666971185403&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Lonely Crab Records",
+      "address": "905 Commercial St, Astoria"
+    },
+    "munktiki": {
+      "placeId": "ChIJyxCz6pt7k1QRvha1610gNtU",
+      "rating": 4.5,
+      "count": 30,
+      "url": "https://maps.google.com/?cid=15363502766579586750&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Munktiki",
+      "address": "1241 Duane St, Astoria"
+    },
+    "pats-pantry": {
+      "placeId": "ChIJCQaW0Et7k1QRic2GhWIi4NQ",
+      "rating": 5,
+      "count": 94,
+      "url": "https://maps.google.com/?cid=15339298137366252937&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Pat's Pantry",
+      "address": "1153 Commercial St, Astoria"
+    },
+    "shift-wheeler": {
+      "placeId": "ChIJvWy9LN57k1QRMVx461_WDEU",
+      "rating": 4.9,
+      "count": 38,
+      "url": "https://maps.google.com/?cid=4975587395798326321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "asOf": "2026-12-22",
+      "matchedName": "Shift + Wheeler",
+      "address": "Sanborn Building, 1062 Marine Dr, Astoria"
     }
   }
 }
