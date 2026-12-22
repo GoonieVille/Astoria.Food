@@ -1,0 +1,17 @@
+{
+  "name": "Lucy's Books",
+  "sections": [
+    "shopping"
+  ],
+  "kind": "Books",
+  "website": "https://www.facebook.com/LucysBooksAstoria/",
+  "address": "951 Commercial St.",
+  "skip_google": false,
+  "featured": false,
+  "visits": [
+    {
+      "visited": "4/9/2026",
+      "review": "Lucy's Books has been serving Astoria for close to 30 years. The space is open and filled with light. You'll have an easy time browsing, but if you need help, the knowledgeable staff is close at hand."
+    }
+  ]
+}
