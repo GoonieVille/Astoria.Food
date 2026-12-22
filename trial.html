@@ -29,7 +29,20 @@
   .hero p{max-width:520px;font-size:1.12rem;margin:12px 0 40px;color:#d6e7e5}
   .hero svg{width:100%;height:auto;display:block}
   @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero p{margin-bottom:8px}}
-  nav.sections{position:sticky;top:0;z-index:5;background:var(--deep);color:#f2f7f6}
+  .stick{position:sticky;top:0;z-index:5}
+  nav.sections{background:var(--deep);color:#f2f7f6}
+  .subnav{position:absolute;left:0;right:0;top:100%;background:var(--river);color:#f2f7f6;border-top:1px solid rgba(255,255,255,.12);box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  .subnav .wrap{display:flex;align-items:center;gap:6px;padding:6px 20px}
+  .sublinks{display:flex;gap:2px;overflow-x:auto;flex:1}
+  .sublinks a{flex:none;white-space:nowrap;text-decoration:none;padding:6px 12px;border-radius:999px;font-size:.88rem;font-weight:500;color:#f2f7f6}
+  .sublinks a:hover,.sublinks a:focus-visible,.sublinks a.on{background:var(--buoy);color:#13262b;outline:none}
+  .menuup{display:none;flex:none;align-items:center;gap:4px;background:rgba(255,255,255,.12);color:#f2f7f6;border:0;border-radius:999px;padding:6px 10px;font:inherit;font-size:.8rem;cursor:pointer}
+  .menuup svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  @media(max-width:760px){
+    .menuup{display:inline-flex}
+    body.in-more:not(.menu-open) .subnav{top:0;bottom:0;border-top:0}
+    body.in-more:not(.menu-open) .subnav .wrap{height:100%}
+  }
   nav.sections .wrap{display:flex;gap:2px;overflow-x:auto;padding:8px 20px}
   nav.sections a{flex:none;white-space:nowrap;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.92rem;font-weight:500}
   nav.sections a:hover,nav.sections a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
@@ -130,7 +143,13 @@
   </div>
 </header>
 
-<nav class="sections" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<div class="stick" id="stick">
+  <nav class="sections" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+  <nav class="subnav" id="subnav" aria-label="More sections" hidden><div class="wrap">
+    <button class="menuup" id="menuUp" aria-expanded="false" aria-controls="nav" title="Show the main menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span>Menu</span></button>
+    <div class="sublinks" id="subLinks"></div>
+  </div></nav>
+</div>
 
 <div class="wrap tools">
   <input id="q" type="search" placeholder="Search places, food, drinks…" aria-label="Search">
@@ -227,7 +246,6 @@ const PREVIEW = true;
   const more = data.more || {pages:[]};
   const slug = s => 'more-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   document.getElementById('moreBody').innerHTML = (more.pages||[]).length ? `<h2>${esc(more.heading||'More')}</h2>` + intro(more.intro) +
-    `<nav class="morenav" aria-label="${esc(more.heading||'More')} sections">${more.pages.map(b=>`<a href="#${slug(b.heading)}">${esc(b.heading)}</a>`).join('')}</nav>` +
     more.pages.map(b=>`<h3 id="${slug(b.heading)}">${esc(b.heading)}</h3>` + paras(b.paragraphs) + (b.items?`<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'') +
       (b.sub||[]).map(x=>`<h4 id="${slug(x.heading)}">${esc(x.heading)}</h4>` + paras(x.paragraphs) + (x.items?`<ul>${x.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'')).join('')).join('') : '';
   document.getElementById('aboutBody').innerHTML = paras(data.about);
@@ -278,7 +296,36 @@ const PREVIEW = true;
   document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
     filter=b.dataset.f; document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b)); render();
   });
-  let rt; addEventListener('resize',()=>{clearTimeout(rt); rt=setTimeout(fitReviews,150)});
+  let rt; addEventListener('resize',()=>{clearTimeout(rt); rt=setTimeout(()=>{fitReviews(); stickyMore();},150)});
+
+  // More's sub-menu: a second sticky row under the main menu while the reader is in the More section.
+  // On phones the main menu folds away (a "Menu" button brings it back) and the sub-menu takes its place.
+  const stick = document.getElementById('stick'), subnav = document.getElementById('subnav');
+  const moreSec = document.getElementById('more'), subLinks = document.getElementById('subLinks'), menuUp = document.getElementById('menuUp');
+  subLinks.innerHTML = (more.pages||[]).map(b=>`<a href="#${slug(b.heading)}">${esc(b.heading)}</a>`).join('');
+  subnav.setAttribute('aria-label', `${more.heading||'More'} sections`);
+  menuUp.onclick = () => { const open = document.body.classList.toggle('menu-open'); menuUp.setAttribute('aria-expanded', open); stickyMore(); };
+  document.getElementById('nav').addEventListener('click', e => { if(e.target.closest('a')){ document.body.classList.remove('menu-open'); menuUp.setAttribute('aria-expanded', false); } });
+  function stickyMore(){
+    if(!(more.pages||[]).length){ subnav.hidden = true; return; }
+    const navH = document.querySelector('nav.sections').offsetHeight || 0;
+    const r = moreSec.getBoundingClientRect();
+    const inMore = r.top <= navH + 48 && r.bottom > navH + 80;
+    subnav.hidden = !inMore;
+    document.body.classList.toggle('in-more', inMore);
+    if(!inMore && document.body.classList.contains('menu-open')){ document.body.classList.remove('menu-open'); menuUp.setAttribute('aria-expanded', false); }
+    const overlay = inMore && !matchMedia('(max-width:760px)').matches || document.body.classList.contains('menu-open');
+    document.documentElement.style.scrollPaddingTop = (navH + (overlay ? subnav.offsetHeight : 0) + 12) + 'px';
+    if(inMore){   // highlight the page being read
+      const line = navH + subnav.offsetHeight + 24;
+      let cur = null;
+      (more.pages||[]).forEach(b=>{ const h = document.getElementById(slug(b.heading)); if(h && h.getBoundingClientRect().top <= line) cur = slug(b.heading); });
+      subLinks.querySelectorAll('a').forEach(a=>a.classList.toggle('on', a.getAttribute('href')==='#'+cur));
+    }
+  }
+  let ticking = false;
+  addEventListener('scroll', ()=>{ if(!ticking){ ticking = true; requestAnimationFrame(()=>{ ticking = false; stickyMore(); }); } }, {passive:true});
+  stickyMore();
   render();
   buildNav();
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitReviews);
