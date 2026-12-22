@@ -195,9 +195,9 @@
       "id": "bluebell",
       "name": "Bluebell Bakeshop",
       "sections": [
-        "coffee"
+        "food"
       ],
-      "section": "coffee",
+      "section": "food",
       "kind": "Bakery",
       "status": "unreviewed",
       "address": "1184 Commercial St",

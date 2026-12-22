@@ -184,7 +184,7 @@
       "id": "bluebell",
       "name": "Bluebell Bakeshop",
       "sections": [
-        "coffee"
+        "food"
       ],
       "kind": "Bakery",
       "status": "unreviewed",
@@ -197,7 +197,7 @@
         "asOf": "2026-12-21",
         "matchedName": "Bluebell Bakeshop"
       },
-      "section": "coffee"
+      "section": "food"
     },
     {
       "id": "bowpicker",
