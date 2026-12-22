@@ -38,7 +38,7 @@
     },
     {
       "id": "beer",
-      "name": "Beer & Cider",
+      "name": "Beer",
       "publish": true,
       "show": {
         "status": true,
@@ -691,7 +691,10 @@
       ],
       "review": "They all have bars with cheap drinks, but that's about all I can say.",
       "status": "initial",
-      "posted": "2026-12-21"
+      "posted": "2026-12-21",
+      "google": {
+        "skip": true
+      }
     },
     {
       "id": "fede",

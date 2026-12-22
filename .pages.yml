@@ -142,7 +142,7 @@ content:
         value: food
       - label: Coffee
         value: coffee
-      - label: Beer & Cider
+      - label: Beer
         value: beer
       - label: Wine
         value: wine
