@@ -309,7 +309,8 @@ def main():
         "site": {"title": "Astoria.food", "tagline": header.get("tagline") or "", "updated": TODAY},
         "sections": sections,
         "entries": entries,
-        "about": clean(header.get("about")),
+        "faq": [{"q": (f.get("question") or "").strip(), "a": clean(f.get("answer"))}
+                for f in header.get("faq") or [] if (f.get("question") or "").strip()],
         "notes": clean(header.get("notes")),
         "more": more,
     }

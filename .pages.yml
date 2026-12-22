@@ -29,11 +29,23 @@ content:
     type: text
     list: true
     description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-  - name: about
-    label: Why this site exists (the About link)
-    type: text
-    list: true
-    description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: faq
+    label: FAQ (the About link)
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.question}'
+    description: Questions show on the site in this order, collapsed; visitors click + to open one answer at a time. Drag to reorder.
+    fields:
+    - name: question
+      label: Question
+      type: string
+    - name: answer
+      label: Answer
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
 - name: sections
   label: Sections on the site
   type: file

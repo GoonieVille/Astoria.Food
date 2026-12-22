@@ -104,6 +104,14 @@
   .about{background:var(--river);color:#eef6f5;margin-top:56px;padding:48px 20px;box-sizing:border-box;min-height:calc(100vh - var(--navh, 56px));min-height:calc(100svh - var(--navh, 56px));scroll-margin-top:-12px}
   .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
   .about p{max-width:70ch}
+  .faq{list-style:none;margin:8px 0 0;padding:0;max-width:70ch}
+  .faq li{border-top:1px solid rgba(255,255,255,.2)}
+  .faq li:last-child{border-bottom:1px solid rgba(255,255,255,.2)}
+  .faq button{all:unset;box-sizing:border-box;display:flex;gap:14px;align-items:baseline;width:100%;padding:14px 0;cursor:pointer;font-weight:600;font-size:1.1rem;color:#fff}
+  .faq button:focus-visible{outline:2px solid var(--buoy);outline-offset:2px}
+  .faq .sign{flex:none;width:1.68rem;text-align:center;color:var(--buoy);font-size:1.4rem;line-height:1;font-weight:400}
+  .faq .ans{padding:0 0 10px calc(1.68rem + 14px)}
+  .faq .ans[hidden]{display:none}
   .skip{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
   article.card.warn{border-left:4px solid var(--salmon)}
   .intro2 p{max-width:75ch;margin:0 0 16px;color:var(--muted)}
@@ -177,7 +185,7 @@
 
 <section class="more" id="more"><div class="wrap" id="moreBody"></div></section>
 <section class="about" id="about"><div class="wrap">
-    <h2>Why this site exists</h2>
+    <h2>FAQ</h2>
     <div id="aboutBody"></div>
   </div></section>
 
@@ -261,7 +269,14 @@ const PREVIEW = false;
   document.getElementById('moreBody').innerHTML = (more.pages||[]).length ? `<h2>${esc(more.heading||'More')}</h2>` + intro(more.intro) +
     more.pages.map(b=>`<h3 id="${slug(b.heading)}">${esc(b.heading)}</h3>` + paras(b.paragraphs) + (b.items?`<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'') +
       (b.sub||[]).map(x=>`<h4 id="${slug(x.heading)}">${esc(x.heading)}</h4>` + paras(x.paragraphs) + (x.items?`<ul>${x.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'')).join('')).join('') : '';
-  document.getElementById('aboutBody').innerHTML = paras(data.about);
+  const faq = data.faq || [];
+  document.getElementById('aboutBody').innerHTML = faq.length ? '<ul class="faq">' + faq.map((f,i)=>`<li><button type="button" aria-expanded="false" aria-controls="faq${i}"><span class="sign" aria-hidden="true">+</span><span>${md(f.q)}</span></button><div class="ans" id="faq${i}" hidden>${paras(f.a)}</div></li>`).join('') + '</ul>' : '';
+  document.getElementById('aboutBody').addEventListener('click', e => {
+    const b = e.target.closest('.faq button'); if(!b) return;
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    document.querySelectorAll('.faq button').forEach(x => { x.setAttribute('aria-expanded','false'); x.querySelector('.sign').textContent = '+'; document.getElementById(x.getAttribute('aria-controls')).hidden = true; });
+    if(open){ b.setAttribute('aria-expanded','true'); b.querySelector('.sign').textContent = '−'; document.getElementById(b.getAttribute('aria-controls')).hidden = false; }
+  });
   document.getElementById('notes').innerHTML = paras(data.notes);
   document.getElementById('tagline').textContent = data.site.tagline;
   document.getElementById('updated').textContent = fmtDate(data.site.updated);
