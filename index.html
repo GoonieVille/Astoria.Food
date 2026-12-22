@@ -118,6 +118,8 @@
   .pstars::before{content:'☆☆☆☆☆';opacity:.6}
   .pstars span{position:absolute;inset:0 auto 0 0;overflow:hidden;white-space:nowrap;color:var(--buoy)}
 </style>
+<!-- GoatCounter: privacy-friendly visit counts (no cookies). Dashboard: https://astoriafood.goatcounter.com -->
+<script data-goatcounter="https://astoriafood.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="hero">
@@ -237,7 +239,7 @@ const PREVIEW = false;
     if(show.google) chips.push(ratingLink('google','Google',l.google,l));
     if(show.travelocity) chips.push(ratingLink('travelocity','Travelocity',l.travelocity,l));
     const cls = ['card', show.status && !reviewed ? 'unreviewed' : '', sec.style==='warning' ? 'warn' : ''].filter(Boolean).join(' ');
-    return `<article class="${cls}"><div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>${body}${chips.length?`<div class="meta">${chips.join('')}</div>`:''}</article>`;
+    return `<article class="${cls}" data-id="${esc(l.id)}" data-name="${esc(l.name)}"><div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>${body}${chips.length?`<div class="meta">${chips.join('')}</div>`:''}</article>`;
   }
 
   // More: heading, intro and pages in the order set in the CMS.
@@ -339,6 +341,15 @@ const PREVIEW = false;
   let ticking = false;
   addEventListener('scroll', ()=>{ if(!ticking){ ticking = true; requestAnimationFrame(()=>{ ticking = false; stickyMore(); }); } }, {passive:true});
   stickyMore();
+  // Count clicks on each card's links in GoatCounter as events, e.g. "directions/bowpicker".
+  document.addEventListener('click', e => {
+    const a = e.target.closest('article.card a'); const gc = window.goatcounter;
+    if(!a || !gc || !gc.count) return;
+    const card = a.closest('article.card');
+    const type = a.classList.contains('maplink') ? 'directions' : a.classList.contains('mine') ? 'my-rating'
+      : a.classList.contains('rating') ? (a.querySelector('.src')||{}).textContent.trim().toLowerCase() : a.closest('h3') ? 'website' : 'link';
+    gc.count({path: `${type}/${card.dataset.id}`, title: `${card.dataset.name} — ${type}`, event: true});
+  });
   render();
   buildNav();
   stickyMore();

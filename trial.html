@@ -241,7 +241,7 @@ const PREVIEW = true;
     if(show.google) chips.push(ratingLink('google','Google',l.google,l));
     if(show.travelocity) chips.push(ratingLink('travelocity','Travelocity',l.travelocity,l));
     const cls = ['card', show.status && !reviewed ? 'unreviewed' : '', sec.style==='warning' ? 'warn' : ''].filter(Boolean).join(' ');
-    return `<article class="${cls}"><div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>${body}${chips.length?`<div class="meta">${chips.join('')}</div>`:''}</article>`;
+    return `<article class="${cls}" data-id="${esc(l.id)}" data-name="${esc(l.name)}"><div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>${body}${chips.length?`<div class="meta">${chips.join('')}</div>`:''}</article>`;
   }
 
   // More: heading, intro and pages in the order set in the CMS.
