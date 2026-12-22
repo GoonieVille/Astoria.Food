@@ -28,6 +28,12 @@ def collect():
     def walk(text, where):
         for label, url in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", text):
             add(url, f"{where}: {label}")
+    for group, label in (("shopping", "Shopping"), ("skip", "Things to skip")):
+        for l in DATA.get(group, []):
+            if l.get("website"):
+                add(l["website"], f"{label}: {l['name']} (website)")
+            walk(l.get("review") or "", f"{label}: {l['name']}")
+    for s in DATA.get("shoppingIntro", []): walk(s, "Shopping intro")
     for b in DATA.get("more", []):
         for key in ("paragraphs", "items"):
             for s in b.get(key, []): walk(s, b["heading"])

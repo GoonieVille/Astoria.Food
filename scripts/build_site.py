@@ -1,9 +1,12 @@
 """Build the site's data from the Pages CMS content.
 
-Inputs
-- content/places/*.json  one file per place (edited in Pages CMS), with a list of visits
-- content/site.json      tagline, about, intro notes, skip list, More sections,
-                         and the show_ratings switch
+Inputs (all edited in Pages CMS)
+- content/places/*.json    one file per place, with a list of visits
+- content/shopping/*.json  one file per shop (same fields)
+- content/skip/*.json      one file per place to skip (same fields)
+- content/header.json      tagline, intro, shopping intro, About text, show_ratings
+- content/more/*.json      Things to do (with sub-sections), More in the area,
+                           events, Astoria in the media
 - data/google.json       Google ratings by place id (kept up to date by the weekly job)
 
 Outputs
@@ -152,98 +155,131 @@ def has_content(v):
     return any(str(x or "").strip() for k, x in v.items() if k != "posted")
 
 
-def main():
-    site = load(p("content/site.json"), {})
-    google = (load(p("data/google.json"), {}) or {}).get("places", {})
-    stamped = []
-    listings = []
-    for path in sorted(glob.glob(p("content/places/*.json"))):
+def build_entries(folder, google, touched, kind):
+    """Read one collection (places, skip or shopping), stamp new visits, fill the
+    read-only columns, and return listing-like dicts for the site."""
+    out = []
+    for path in sorted(glob.glob(p("content", folder, "*.json"))):
         pid = os.path.splitext(os.path.basename(path))[0]
         place = load(path)
-        # Stamp new visits with the date they were posted.
         dirty = False
+        # Stamp new visits with the date they were posted.
         for v in place.get("visits") or []:
             if has_content(v) and not (v.get("posted") or "").strip():
                 v["posted"] = TODAY
                 # A new visit with no date counts as a visit today.
-                if not (v.get("visited") or "").strip():
+                if kind == "place" and not (v.get("visited") or "").strip():
                     y, m, d = TODAY.split("-")
                     v["visited"] = f"{int(m)}/{int(d)}/{y}"
                 dirty = True
         # Fill in a missing address from Google (once; edit it in the CMS if it's wrong).
         gaddr = ((google.get(pid) or {}).get("address") or "").strip()
-        if gaddr and not (place.get("address") or "").strip():
+        if kind != "skip" and gaddr and not (place.get("address") or "").strip():
             place["address"] = re.sub(r",\s*Astoria(, OR)?$", "", gaddr)
             dirty = True
         visits = [v for v in (place.get("visits") or []) if has_content(v)]
         # Newest = most recently posted; same day -> the one added later in the list.
         order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
         visits = [visits[i] for i in order]
-        # Read-only columns for the Places list in Pages CMS (sortable text, newest = largest).
+        # Read-only columns for the list views in Pages CMS (sortable text, newest = largest).
         cols = {
-            "last_visited": stored_date(visits[0].get("visited")) if visits else "",
+            "last_visited": (stored_date(visits[0].get("visited")) if visits else "") or "",
             "last_updated": max((v.get("posted") or "" for v in visits), default=""),
         }
-        cols["last_visited"] = cols["last_visited"] or ""
         if any(place.get(k, "") != val for k, val in cols.items()):
             place.update(cols)
             dirty = True
-        if dirty and dump(path, place) and pid not in stamped:
-            stamped.append(pid)
-        L = {"id": pid, "name": place.get("name") or pid, "section": place.get("section") or "food"}
+        if dirty and dump(path, place):
+            touched.append(f"{folder}/{pid}")
+        L = {"id": pid, "name": place.get("name") or pid}
+        if kind == "place":
+            L["section"] = place.get("section") or "food"
         if place.get("kind"):
             L["kind"] = place["kind"]
         if visits:
             latest = visits[0]
-            L["status"] = "reviewed" if (latest.get("visited") or "").strip() else "initial"
             L["review"] = (latest.get("review") or "").strip()
-            lv = stored_date(latest.get("visited"))
-            if lv:
-                L["lastVisited"] = lv
-            if latest.get("posted"):
-                L["posted"] = latest["posted"]
-            m = mine(latest)
-            if m:
-                L["mine"] = m
-        else:
+            if kind == "place":
+                L["status"] = "reviewed" if (latest.get("visited") or "").strip() else "initial"
+                lv = stored_date(latest.get("visited"))
+                if lv:
+                    L["lastVisited"] = lv
+                if latest.get("posted"):
+                    L["posted"] = latest["posted"]
+                m = mine(latest)
+                if m:
+                    L["mine"] = m
+        elif kind == "place":
             L["status"] = "unreviewed"
-        for k in ("website", "address", "photo_alt"):
+        keep = ("website", "photo_alt") if kind == "skip" else ("website", "address", "photo_alt")
+        for k in keep:
             if (place.get(k) or "").strip():
                 L[k] = place[k].strip()
         if (place.get("photo") or "").strip():
             L["photo"] = web_photo(place["photo"].strip())
         if place.get("featured"):
             L["featured"] = True
-        if google.get(pid):
+        if kind != "skip" and google.get(pid):
             L["google"] = google[pid]
-        listings.append(L)
+        out.append(L)
+    return out
 
-    def blocks():
-        out = []
-        for b in site.get("more") or []:
-            blk = {"heading": b.get("heading", "")}
-            if b.get("sub"):
-                blk["sub"] = True
-            paras = [x for x in b.get("paragraphs") or [] if x and x.strip()]
-            items = [x for x in b.get("items") or [] if x and x.strip()]
-            if paras:
-                blk["paragraphs"] = paras
-            if items:
-                blk["items"] = items
-            out.append(blk)
-        return out
+
+def clean(xs):
+    return [x for x in xs or [] if x and str(x).strip()]
+
+
+def more_blocks():
+    out = []
+    td = load(p("content/more/things-to-do.json"), {}) or {}
+    if td:
+        blk = {"heading": td.get("heading") or "Things to do"}
+        if clean(td.get("paragraphs")):
+            blk["paragraphs"] = clean(td.get("paragraphs"))
+        if clean(td.get("items")):
+            blk["items"] = clean(td.get("items"))
+        out.append(blk)
+        for s in td.get("sections") or []:
+            b = {"heading": s.get("heading", ""), "sub": True}
+            if clean(s.get("paragraphs")):
+                b["paragraphs"] = clean(s.get("paragraphs"))
+            if clean(s.get("items")):
+                b["items"] = clean(s.get("items"))
+            out.append(b)
+    for name in ("area", "events", "media"):
+        f = load(p(f"content/more/{name}.json"), {}) or {}
+        if not f:
+            continue
+        b = {"heading": f.get("heading", "")}
+        if clean(f.get("paragraphs")):
+            b["paragraphs"] = clean(f.get("paragraphs"))
+        if clean(f.get("items")):
+            b["items"] = clean(f.get("items"))
+        out.append(b)
+    return out
+
+
+def main():
+    header = load(p("content/header.json"), {}) or {}
+    google = (load(p("data/google.json"), {}) or {}).get("places", {})
+    touched = []
+    listings = build_entries("places", google, touched, "place")
+    shopping = build_entries("shopping", google, touched, "shop")
+    skip = build_entries("skip", google, touched, "skip")
 
     preview = {
-        "site": {"title": "Astoria.food", "tagline": site.get("tagline") or "", "updated": TODAY},
+        "site": {"title": "Astoria.food", "tagline": header.get("tagline") or "", "updated": TODAY},
         "sections": SECTIONS,
         "listings": listings,
-        "about": [x for x in site.get("about") or [] if x and x.strip()],
-        "notes": [x for x in site.get("notes") or [] if x and x.strip()],
-        "skip": [s for s in site.get("skip") or [] if s.get("name")],
-        "more": blocks(),
+        "shopping": shopping,
+        "shoppingIntro": clean(header.get("shopping_intro")),
+        "skip": skip,
+        "about": clean(header.get("about")),
+        "notes": clean(header.get("notes")),
+        "more": more_blocks(),
     }
     live = copy.deepcopy(preview)
-    if not site.get("show_ratings"):
+    if not header.get("show_ratings"):
         for L in live["listings"]:
             L.pop("mine", None)
 
@@ -251,7 +287,7 @@ def main():
     def content_only(d):
         d = copy.deepcopy(d)
         d["site"].pop("updated", None)
-        for L in d["listings"]:
+        for L in d.get("listings", []) + d.get("shopping", []):
             L.pop("google", None)
         return d
 
@@ -260,8 +296,8 @@ def main():
         if prev and content_only(prev) == content_only(data):
             data["site"]["updated"] = prev["site"].get("updated", TODAY)
         print(f"{'wrote' if dump(p('data', name), data) else 'unchanged'} data/{name}")
-    if stamped:
-        print("updated place files:", ", ".join(stamped))
+    if touched:
+        print("updated content files:", ", ".join(touched))
 
 
 if __name__ == "__main__":

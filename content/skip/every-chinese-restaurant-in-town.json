@@ -1,0 +1,16 @@
+{
+  "name": "Every Chinese restaurant in town",
+  "kind": "",
+  "website": "",
+  "address": "",
+  "featured": false,
+  "visits": [
+    {
+      "visited": "",
+      "review": "They all have bars with cheap drinks, but that's about all I can say.",
+      "posted": "2026-12-21"
+    }
+  ],
+  "last_visited": "",
+  "last_updated": "2026-12-21"
+}

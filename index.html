@@ -80,7 +80,9 @@
   .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
   .about p{max-width:70ch}
   .skip{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
-  .skip li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--salmon);border-radius:10px;padding:14px 16px}
+  article.card.skipcard{border-left:4px solid var(--salmon)}
+  .intro2 p{max-width:75ch;margin:0 0 16px;color:var(--muted)}
+  .review a{color:light-dark(var(--river),#8fd3dc)}
   .skipsec{padding:8px 20px 8px}
   .skipsec h2{font-size:2.6rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin:48px 0 18px}
   footer{background:var(--deep);color:#b8cfcc;padding:24px 20px;font-size:.88rem}
@@ -136,9 +138,14 @@
 <div class="wrap intro" id="notes"></div>
 <main class="wrap" id="main"><p class="empty">Loading…</p></main>
 
-<section class="skipsec" id="skip-list"><div class="wrap">
+<section class="skipsec" id="skip-list" hidden><div class="wrap">
     <h2>Things to skip</h2>
-    <ul class="skip" id="skip"></ul>
+    <div class="grid" id="skipGrid"></div>
+  </div></section>
+<section class="skipsec" id="shopping" hidden><div class="wrap">
+    <h2>Shopping</h2>
+    <div class="intro2" id="shopIntro"></div>
+    <div class="grid" id="shopGrid"></div>
   </div></section>
 <section class="more" id="more"><div class="wrap" id="moreBody"></div></section>
 <section class="about" id="about"><div class="wrap">
@@ -173,13 +180,10 @@ const PREVIEW = false;
     (b.items?`<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`:'')).join('') : '';
   document.getElementById('aboutBody').innerHTML=(data.about||[]).map(p=>`<p>${md(p)}</p>`).join('');
   document.getElementById('notes').innerHTML=(data.notes||[]).map(p=>`<p>${md(p)}</p>`).join('');
-  document.getElementById('skip').innerHTML = (data.skip||[]).map(k=>`<li><b>${esc(k.name)}.</b>${k.note?' '+esc(k.note):''}</li>`).join('');
   document.getElementById('tagline').textContent = data.site.tagline;
   document.getElementById('updated').textContent = fmtDate(data.site.updated);
   document.getElementById('updatedTop').textContent = 'Last updated ' + fmtDate(data.site.updated);
 
-  const nav = document.getElementById('nav');
-  nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#skip-list">Things to skip</a><a href="#more">More</a><a href="#about">About</a>';
 
   let filter='all', q='';
   const main = document.getElementById('main');
@@ -238,6 +242,40 @@ const PREVIEW = false;
       <div class="meta"><span class="visited">${visited}</span>${ratings}</div>
     </article>`;
   }
+  const photoOf = l => l.photo ? `<div class="photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}" loading="lazy" decoding="async"></div>` : '';
+  const nameOf = l => l.website ? `<a href="${esc(l.website)}" target="_blank" rel="noopener">${esc(l.name)}</a>` : esc(l.name);
+  const textOf = t => t ? `<p class="review${t.length>420?' more':''}">${md(t)}</p>${t.length>420?'<button class="toggle">Read more</button>':''}` : '';
+  function directions(l){
+    const g = l.google||{};
+    const url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId?`&destination_place_id=${g.placeId}`:''}`;
+    return `<a class="maplink" href="${esc(url)}" target="_blank" rel="noopener" title="Directions to ${esc(l.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>`;
+  }
+  // Shops: like places, minus review status, last visited and my rating.
+  const shopCard = l => `<article class="card">${photoOf(l)}<div><div class="kind">${esc(l.kind||'')}</div><h3>${nameOf(l)}</h3></div>${textOf(l.review)}<div class="meta">${directions(l)}${ratingLink('google','Google',l.google,l)}</div></article>`;
+  // Places to skip: name, kind, photo and why. No ratings, dates, directions or badges.
+  const skipCard = l => `<article class="card skipcard">${photoOf(l)}<div><div class="kind">${esc(l.kind||'')}</div><h3>${nameOf(l)}</h3></div>${textOf(l.review)}</article>`;
+  const matches = (l, ql) => !ql || [l.name,l.kind,l.review,l.address].join(' ').toLowerCase().includes(ql);
+  const byName = (a,b) => (b.featured?1:0)-(a.featured?1:0) || a.name.localeCompare(b.name);
+  function renderExtra(id, gridId, list, cardFn, ql){
+    const sec = document.getElementById(id), items = (list||[]).filter(l=>matches(l,ql)).sort(byName);
+    sec.hidden = !items.length;
+    document.getElementById(gridId).innerHTML = items.map(cardFn).join('');
+  }
+  // Menu: one link per section that's on the page, in page order; About always last.
+  function buildNav(){
+    const about = document.getElementById('about');
+    document.body.insertBefore(about, document.querySelector('footer'));   // keep About at the bottom
+    const targets = [
+      ...data.sections.filter(s=>data.listings.some(l=>l.section===s.id && l.published!==false)).map(s=>[s.id,s.name]),
+      ...((data.skip||[]).length ? [['skip-list','Things to skip']] : []),
+      ...((data.shopping||[]).length ? [['shopping','Shopping']] : []),
+      ...((data.more||[]).length ? [['more','More']] : []),
+    ];
+    targets.sort((a,b)=> (document.getElementById(a[0])&&document.getElementById(b[0])) ? (document.getElementById(a[0]).compareDocumentPosition(document.getElementById(b[0])) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1) : 0);
+    if (document.getElementById('aboutBody').textContent.trim()) targets.push(['about','About']);
+    document.getElementById('nav').innerHTML = targets.map(([id,name])=>`<a href="#${id}">${esc(name)}</a>`).join('');
+  }
+  document.getElementById('shopIntro').innerHTML = (data.shoppingIntro||[]).map(p=>`<p>${md(p)}</p>`).join('');
   function render(){
     const ql=q.toLowerCase();
     main.innerHTML = data.sections.map(s=>{
@@ -248,7 +286,9 @@ const PREVIEW = false;
       if(!items.length) return '';
       return `<section class="cat" id="${s.id}"><h2>${esc(s.name)} <small>${items.length} place${items.length>1?'s':''}</small></h2><div class="grid">${items.map(card).join('')}</div></section>`;
     }).join('') || '<p class="empty" style="margin-top:40px">Nothing matches that search.</p>';
-    main.querySelectorAll('.toggle').forEach(b=>b.onclick=()=>{
+    renderExtra('skip-list','skipGrid',data.skip,skipCard,ql);
+    renderExtra('shopping','shopGrid',data.shopping,shopCard,ql);
+    document.querySelectorAll('.toggle').forEach(b=>b.onclick=()=>{
       const p=b.previousElementSibling; const open=p.classList.toggle('more'); b.textContent=open?'Read more':'Show less';
     });
   }
@@ -257,6 +297,7 @@ const PREVIEW = false;
     filter=b.dataset.f; document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b)); render();
   });
   render();
+  buildNav();
 })();
 </script>
 </body>

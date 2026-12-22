@@ -1,201 +1,393 @@
 # Pages CMS configuration for Astoria.food.
-# Edits are saved to content/ (and photos to images/places/); a GitHub Action
-# then rebuilds data/site.json, which astoria.food shows.
+# Edits are saved to content/ (photos to images/places/); a GitHub Action then
+# rebuilds data/site.json, which astoria.food shows.
 
 media:
   input: images/places
   output: /images/places
-  categories: [image]
+  categories:
+  - image
   rename: safe
   maxsize: 8MB
-
 content:
-  - name: places
-    label: Places
-    type: collection
-    path: content/places
-    format: json
-    filename: "{primary}.json"
-    view:
-      fields: [name, section, last_visited, last_updated]
-      primary: name
-      sort: [name, section, last_visited, last_updated]
-      search: [name, kind]
-      default:
-        sort: name
-        order: asc
+- name: header
+  label: Header & About
+  type: file
+  path: content/header.json
+  format: json
+  icon: Home01
+  fields:
+  - name: tagline
+    label: Tagline
+    type: string
+  - name: show_ratings
+    label: Show my ratings on the site
+    type: boolean
+    description: Off = your food/service/other ratings stay hidden on astoria.food (you can still see them on astoria.food/trial.html).
+  - name: notes
+    label: Intro above the listings
+    type: text
+    list: true
+    description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: shopping_intro
+    label: Intro above Shopping
+    type: text
+    list: true
+    description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: about
+    label: Why this site exists (the About link)
+    type: text
+    list: true
+    description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+- name: places
+  label: Places
+  type: collection
+  path: content/places
+  format: json
+  filename: '{primary}.json'
+  icon: Restaurant01
+  view:
     fields:
-      - name: name
-        label: Name
-        type: string
-        required: true
-      - name: section
-        label: Section
-        type: select
-        required: true
-        options:
-          values:
-            - { label: Food, value: food }
-            - { label: Coffee & Bakeries, value: coffee }
-            - { label: Beer & Cider, value: beer }
-            - { label: Wine, value: wine }
-            - { label: Cocktails & Bars, value: cocktails }
-            - { label: Places to Stay, value: stay }
-      - name: kind
-        label: Kind
-        type: string
-        description: Short label shown above the name, e.g. "Food truck" or "Brewpub". Optional.
-      - name: website
-        label: Website
-        type: string
-      - name: address
-        label: Address
-        type: string
-      - name: photo
-        label: Photo
-        type: image
-        description: Shown on the listing card and the review page. Landscape photos work best.
-      - name: photo_alt
-        label: Photo description
-        type: string
-        description: A few words describing the photo, for people using screen readers.
-      - name: last_visited
-        label: Last visited
-        type: string
-        readonly: true
-        description: Filled in automatically from the newest visit.
-      - name: last_updated
-        label: Last updated
-        type: string
-        readonly: true
-        description: Filled in automatically. The date the newest review was posted.
-      - name: featured
-        label: Featured
-        type: boolean
-        description: Featured places sort to the top of their section.
-      - name: visits
-        label: Visits
-        description: One entry per visit. The site shows the one you added most recently. A place with no visits shows as "Not yet reviewed".
-        type: object
-        list:
-          collapsible: true
-          collapsed: true
-          summary: "{visited}"
-        fields:
-          - name: visited
-            label: Visited
-            type: string
-            description: "For example 12/15/2026, Dec, 2026 or Regularly. Leave blank to use today's date."
-          - name: review
-            label: Review
-            type: text
-            description: "Use *word* for italics."
-          - name: food
-            label: Food
-            type: select
-            options:
-              values:
-                - { label: "★ 1", value: 1 }
-                - { label: "★★ 2", value: 2 }
-                - { label: "★★★ 3", value: 3 }
-                - { label: "★★★★ 4", value: 4 }
-                - { label: "★★★★★ 5", value: 5 }
-          - name: food_note
-            label: About the food
-            type: text
-          - name: service
-            label: Service
-            type: select
-            options:
-              values:
-                - { label: "★ 1", value: 1 }
-                - { label: "★★ 2", value: 2 }
-                - { label: "★★★ 3", value: 3 }
-                - { label: "★★★★ 4", value: 4 }
-                - { label: "★★★★★ 5", value: 5 }
-          - name: service_note
-            label: About the service
-            type: text
-          - name: other_label
-            label: Other (what is it?)
-            type: string
-            description: Optional, e.g. View, Decor, Beer list. Counts for 20% of the overall rating.
-          - name: other
-            label: Other rating
-            type: select
-            options:
-              values:
-                - { label: "★ 1", value: 1 }
-                - { label: "★★ 2", value: 2 }
-                - { label: "★★★ 3", value: 3 }
-                - { label: "★★★★ 4", value: 4 }
-                - { label: "★★★★★ 5", value: 5 }
-          - name: other_note
-            label: About the other
-            type: text
-          - name: posted
-            label: Posted
-            type: string
-            readonly: true
-            description: Filled in automatically the day you save a new visit.
-
-  - name: site
-    label: Site pages
+    - name
+    - section
+    - last_visited
+    - last_updated
+    primary: name
+    sort:
+    - name
+    - section
+    - last_visited
+    - last_updated
+    search:
+    - name
+    - kind
+    default:
+      sort: name
+      order: asc
+  fields:
+  - &id001
+    name: name
+    label: Name
+    type: string
+    required: true
+  - name: section
+    label: Section
+    type: select
+    required: true
+    options: &id002
+      values:
+      - label: Food
+        value: food
+      - label: Coffee & Bakeries
+        value: coffee
+      - label: Beer & Cider
+        value: beer
+      - label: Wine
+        value: wine
+      - label: Cocktails & Bars
+        value: cocktails
+      - label: Places to Stay
+        value: stay
+  - &id003
+    name: kind
+    label: Kind
+    type: string
+    description: Short label shown above the name, e.g. "Food truck" or "Brewpub". Optional.
+  - &id004
+    name: website
+    label: Website
+    type: string
+  - &id005
+    name: address
+    label: Address
+    type: string
+  - &id006
+    name: photo
+    label: Photo
+    type: image
+    description: Shown on the listing card and the review page. Landscape photos work best.
+  - &id007
+    name: photo_alt
+    label: Photo description
+    type: string
+    description: A few words describing the photo, for people using screen readers.
+  - &id008
+    name: last_visited
+    label: Last visited
+    type: string
+    readonly: true
+    description: Filled in automatically from the newest visit.
+  - &id009
+    name: last_updated
+    label: Last updated
+    type: string
+    readonly: true
+    description: Filled in automatically. The date the newest review was posted.
+  - &id010
+    name: featured
+    label: Featured
+    type: boolean
+    description: Featured places sort to the top of their section.
+  - name: visits
+    label: Visits
+    description: One entry per visit. The site shows the one you added most recently. A place with no visits shows as "Not
+      yet reviewed".
+    type: object
+    list: &id011
+      collapsible: true
+      collapsed: true
+      summary: '{visited}'
+    fields: &id012
+    - name: visited
+      label: Visited
+      type: string
+      description: For example 12/15/2026, Dec, 2026 or Regularly. Leave blank to use today's date.
+    - name: review
+      label: Review
+      type: text
+      description: Use *word* for italics.
+    - name: food
+      label: Food
+      type: select
+      options:
+        values:
+        - label: ★ 1
+          value: 1
+        - label: ★★ 2
+          value: 2
+        - label: ★★★ 3
+          value: 3
+        - label: ★★★★ 4
+          value: 4
+        - label: ★★★★★ 5
+          value: 5
+    - name: food_note
+      label: About the food
+      type: text
+    - name: service
+      label: Service
+      type: select
+      options:
+        values:
+        - label: ★ 1
+          value: 1
+        - label: ★★ 2
+          value: 2
+        - label: ★★★ 3
+          value: 3
+        - label: ★★★★ 4
+          value: 4
+        - label: ★★★★★ 5
+          value: 5
+    - name: service_note
+      label: About the service
+      type: text
+    - name: other_label
+      label: Other (what is it?)
+      type: string
+      description: Optional, e.g. View, Decor, Beer list. Counts for 20% of the overall rating.
+    - name: other
+      label: Other rating
+      type: select
+      options:
+        values:
+        - label: ★ 1
+          value: 1
+        - label: ★★ 2
+          value: 2
+        - label: ★★★ 3
+          value: 3
+        - label: ★★★★ 4
+          value: 4
+        - label: ★★★★★ 5
+          value: 5
+    - name: other_note
+      label: About the other
+      type: text
+    - name: posted
+      label: Posted
+      type: string
+      readonly: true
+      description: Filled in automatically the day you save a new visit.
+- name: skip
+  label: Things to skip
+  type: collection
+  path: content/skip
+  format: json
+  filename: '{primary}.json'
+  icon: Cancel01
+  view:
+    fields:
+    - name
+    - last_updated
+    primary: name
+    sort:
+    - name
+    - last_updated
+    search:
+    - name
+    - kind
+    default:
+      sort: name
+      order: asc
+  fields:
+  - *id001
+  - name: section
+    label: Section
+    type: select
+    required: false
+    options: *id002
+    description: Optional.
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  - name: visits
+    label: Visits
+    description: Why to skip it goes in the newest visit's Review. Only the name, kind, photo and that review show on the
+      site.
+    type: object
+    list: *id011
+    fields: *id012
+- name: shopping
+  label: Shopping
+  type: collection
+  path: content/shopping
+  format: json
+  filename: '{primary}.json'
+  icon: ShoppingBag01
+  view:
+    fields:
+    - name
+    - last_updated
+    primary: name
+    sort:
+    - name
+    - last_updated
+    search:
+    - name
+    - kind
+    default:
+      sort: name
+      order: asc
+  fields:
+  - *id001
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  - name: visits
+    label: Visits
+    description: 'The newest visit''s Review is the description shown on the site. Links: [link text](https://example.com).'
+    type: object
+    list: *id011
+    fields: *id012
+- name: more
+  label: More
+  type: group
+  items:
+  - name: things_to_do
+    label: Things to do
     type: file
-    path: content/site.json
+    path: content/more/things-to-do.json
     format: json
     fields:
-      - name: tagline
-        label: Tagline
+    - name: heading
+      label: Heading on the site
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+    - name: items
+      label: Bullet items
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+    - name: sections
+      label: Sub-sections
+      type: object
+      list:
+        collapsible: true
+        collapsed: true
+        summary: '{heading}'
+      fields:
+      - name: heading
+        label: Heading
         type: string
-      - name: show_ratings
-        label: Show my ratings on the site
-        type: boolean
-        description: Off = your food/service/other ratings stay hidden on astoria.food (you can still see them on astoria.food/trial.html).
-      - name: about
-        label: Why this site exists
-        description: "One box per paragraph. Links: [link text](https://example.com). Italics: *word*."
+      - name: paragraphs
+        label: Paragraphs
         type: text
         list: true
-      - name: notes
-        label: Intro above the listings
-        description: One box per paragraph.
+        description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+      - name: items
+        label: Bullet items
         type: text
         list: true
-      - name: skip
-        label: Things to skip
-        type: object
-        list:
-          collapsible: true
-          collapsed: true
-          summary: "{name}"
-        fields:
-          - name: name
-            label: Name
-            type: string
-          - name: note
-            label: Why
-            type: text
-      - name: more
-        label: More (Things to do, Events, Media…)
-        type: object
-        list:
-          collapsible: true
-          collapsed: true
-          summary: "{heading}"
-        fields:
-          - name: heading
-            label: Heading
-            type: string
-          - name: sub
-            label: Sub-heading (under Things to do)
-            type: boolean
-          - name: paragraphs
-            label: Paragraphs
-            description: "One box per paragraph. Links: [link text](https://example.com)."
-            type: text
-            list: true
-          - name: items
-            label: Bullet items
-            type: text
-            list: true
+        description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: area
+    label: More in the area
+    type: file
+    path: content/more/area.json
+    format: json
+    fields:
+    - name: heading
+      label: Heading on the site
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+    - name: items
+      label: Bullet items
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: events
+    label: Astorian Events
+    type: file
+    path: content/more/events.json
+    format: json
+    fields:
+    - name: heading
+      label: Heading on the site
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+    - name: items
+      label: Bullet items
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: media
+    label: Astoria in the media
+    type: file
+    path: content/more/media.json
+    format: json
+    fields:
+    - name: heading
+      label: Heading on the site
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+    - name: items
+      label: Bullet items
+      type: text
+      list: true
+      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
