@@ -39,12 +39,28 @@ content:
   type: file
   path: content/sections.json
   format: json
-  icon: ToggleOn
+  icon: LayoutGrid
   fields:
-  - name: food
-    label: Food
+  - name: sections
+    label: Sections
+    description: Drag to change the order they appear on the site. Rename a section here and the Sections picker on every
+      listing follows within a minute or two.
     type: object
+    list:
+      collapsible: true
+      collapsed: true
+      summary: '{name}'
     fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: id
+      label: ID
+      type: string
+      readonly: true
+      description: Set automatically. Listings use it to know where they belong, so it stays the same when you rename the
+        section.
     - name: publish
       label: Publish on the site
       type: boolean
@@ -55,120 +71,36 @@ content:
       list: true
       description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
         Italics: *word*.'
-  - name: coffee
-    label: Coffee
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+    - name: show_status
+      label: Show review badge
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: beer
-    label: Beer & Cider
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+      description: Reviewed / First impressions / Not yet reviewed
+    - name: show_last_visited
+      label: Show last visited date
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: wine
-    label: Wine
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+    - name: show_my_rating
+      label: Show my rating
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: cocktails
-    label: Cocktails
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+      description: Only shows once "Show my ratings on the site" is on in Header & About.
+    - name: show_google
+      label: Show Google rating
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: stay
-    label: Places to Stay
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+    - name: show_directions
+      label: Show Directions button
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: skip
-    label: Things to skip
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+    - name: show_travelocity
+      label: Show Travelocity rating
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: shopping
-    label: Shopping
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+      description: For hotels.
+    - name: show_count
+      label: Show the number of places next to the heading
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
-  - name: more
-    label: More
-    type: object
-    fields:
-    - name: publish
-      label: Publish on the site
+    - name: warning_style
+      label: Warning style
       type: boolean
-      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
-    - name: intro
-      label: Intro text
-      type: text
-      list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
-        Italics: *word*.'
+      description: Red edge on the cards, as for places to skip.
 - name: places
-  label: Places
+  label: Listings
   type: collection
   path: content/places
   format: json
@@ -183,7 +115,6 @@ content:
     primary: name
     sort:
     - name
-    - section
     - last_visited
     - last_updated
     search:
@@ -193,8 +124,7 @@ content:
       sort: name
       order: asc
   fields:
-  - &id001
-    name: name
+  - name: name
     label: Name
     type: string
     required: true
@@ -202,8 +132,9 @@ content:
     label: Sections
     type: select
     required: true
-    description: Where this entry shows on the site. Pick one or more, e.g. Food + Shopping.
-    options: &id002
+    description: Where this listing shows on the site. Pick one or more. Rename or reorder sections on the "Sections on the
+      site" page.
+    options:
       multiple: true
       min: 1
       values:
@@ -219,61 +150,52 @@ content:
         value: cocktails
       - label: Places to Stay
         value: stay
-      - label: Shopping
-        value: shopping
       - label: Things to skip
         value: skip
-  - &id003
-    name: kind
+      - label: Shopping
+        value: shopping
+  - name: kind
     label: Kind
     type: string
     description: Short label shown above the name, e.g. "Food truck" or "Brewpub". Optional.
-  - &id004
-    name: website
+  - name: website
     label: Website
     type: string
-  - &id005
-    name: address
+  - name: address
     label: Address
     type: string
-  - &id006
-    name: photo
+  - name: photo
     label: Photo
     type: image
     description: Shown on the listing card and the review page. Landscape photos work best.
-  - &id007
-    name: photo_alt
+  - name: photo_alt
     label: Photo description
     type: string
     description: A few words describing the photo, for people using screen readers.
-  - &id008
-    name: last_visited
+  - name: last_visited
     label: Last visited
     type: string
     readonly: true
     description: Filled in automatically from the newest visit.
-  - &id009
-    name: last_updated
+  - name: last_updated
     label: Last updated
     type: string
     readonly: true
     description: Filled in automatically. The date the newest review was posted.
-  - &id010
-    name: featured
+  - name: featured
     label: Featured
     type: boolean
     description: Featured places sort to the top of their section.
   - name: visits
     label: Visits
-    description: One entry per visit. The site shows the one you added most recently. In Food, Coffee, Beer, Wine, Cocktails
-      and Places to Stay an entry shows in full; in Shopping it shows the photo, description, Directions and Google; in Things
-      to skip only the name, kind, photo and review.
+    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set
+      per section on the "Sections on the site" page.
     type: object
-    list: &id011
+    list:
       collapsible: true
       collapsed: true
       summary: '{visited}'
-    fields: &id012
+    fields:
     - name: visited
       label: Visited
       type: string
@@ -345,111 +267,41 @@ content:
       type: string
       readonly: true
       description: Filled in automatically the day you save a new visit.
-- name: skip
-  label: Things to skip
-  type: collection
-  path: content/skip
-  format: json
-  filename: '{primary}.json'
-  icon: Cancel01
-  view:
-    fields:
-    - name
-    - sections
-    - last_updated
-    primary: name
-    sort:
-    - name
-    - last_updated
-    search:
-    - name
-    - kind
-    default:
-      sort: name
-      order: asc
-  fields:
-  - *id001
-  - name: sections
-    label: Sections
-    type: select
-    required: true
-    description: Where this entry shows on the site. Pick one or more, e.g. Food + Shopping.
-    options: *id002
-  - *id003
-  - *id004
-  - *id005
-  - *id006
-  - *id007
-  - *id008
-  - *id009
-  - *id010
-  - name: visits
-    label: Visits
-    description: One entry per visit. The site shows the one you added most recently. In Food, Coffee, Beer, Wine, Cocktails
-      and Places to Stay an entry shows in full; in Shopping it shows the photo, description, Directions and Google; in Things
-      to skip only the name, kind, photo and review.
-    type: object
-    list: *id011
-    fields: *id012
-- name: shopping
-  label: Shopping
-  type: collection
-  path: content/shopping
-  format: json
-  filename: '{primary}.json'
-  icon: ShoppingBag01
-  view:
-    fields:
-    - name
-    - sections
-    - last_updated
-    primary: name
-    sort:
-    - name
-    - last_updated
-    search:
-    - name
-    - kind
-    default:
-      sort: name
-      order: asc
-  fields:
-  - *id001
-  - name: sections
-    label: Sections
-    type: select
-    required: true
-    description: Where this entry shows on the site. Pick one or more, e.g. Food + Shopping.
-    options: *id002
-  - *id003
-  - *id004
-  - *id005
-  - *id006
-  - *id007
-  - *id008
-  - *id009
-  - *id010
-  - name: visits
-    label: Visits
-    description: One entry per visit. The site shows the one you added most recently. In Food, Coffee, Beer, Wine, Cocktails
-      and Places to Stay an entry shows in full; in Shopping it shows the photo, description, Directions and Google; in Things
-      to skip only the name, kind, photo and review.
-    type: object
-    list: *id011
-    fields: *id012
+  description: 'Every card on the site: restaurants, bars, shops, places to skip… Pick the Sections each one shows in.'
 - name: more
   label: More
-  type: group
-  items:
-  - name: things_to_do
-    label: Things to do
-    type: file
-    path: content/more/things-to-do.json
-    format: json
+  type: file
+  path: content/more.json
+  format: json
+  icon: Compass
+  fields:
+  - name: heading
+    label: Section heading
+    type: string
+    description: Shown on the site and in the menu bar.
+  - name: publish
+    label: Publish on the site
+    type: boolean
+  - name: intro
+    label: Intro text
+    type: text
+    list: true
+    description: 'Optional. One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: pages
+    label: Pages
+    description: Drag to reorder; rename by editing a heading.
+    type: object
+    list:
+      collapsible: true
+      collapsed: true
+      summary: '{heading}'
     fields:
     - name: heading
-      label: Heading on the site
+      label: Heading
       type: string
+    - name: publish
+      label: Publish on the site
+      type: boolean
     - name: paragraphs
       label: Paragraphs
       type: text
@@ -460,7 +312,7 @@ content:
       type: text
       list: true
       description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-    - name: sections
+    - name: sub_sections
       label: Sub-sections
       type: object
       list:
@@ -481,60 +333,3 @@ content:
         type: text
         list: true
         description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-  - name: area
-    label: More in the area
-    type: file
-    path: content/more/area.json
-    format: json
-    fields:
-    - name: heading
-      label: Heading on the site
-      type: string
-    - name: paragraphs
-      label: Paragraphs
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-    - name: items
-      label: Bullet items
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-  - name: events
-    label: Astorian Events
-    type: file
-    path: content/more/events.json
-    format: json
-    fields:
-    - name: heading
-      label: Heading on the site
-      type: string
-    - name: paragraphs
-      label: Paragraphs
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-    - name: items
-      label: Bullet items
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-  - name: media
-    label: Astoria in the media
-    type: file
-    path: content/more/media.json
-    format: json
-    fields:
-    - name: heading
-      label: Heading on the site
-      type: string
-    - name: paragraphs
-      label: Paragraphs
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-    - name: items
-      label: Bullet items
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'

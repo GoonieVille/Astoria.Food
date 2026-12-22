@@ -22,22 +22,22 @@ BOT_BLOCKERS = ("facebook.com", "instagram.com", "yelp.com", "wikipedia.org",
 def collect():
     links = {}
     def add(url, where): links.setdefault(url, []).append(where)
-    for l in DATA["listings"]:
-        if l.get("website") and l.get("published", True):
-            add(l["website"], f"{l['name']} (website)")
     def walk(text, where):
-        for label, url in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", text):
+        for label, url in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", text or ""):
             add(url, f"{where}: {label}")
-    for group, label in (("shopping", "Shopping"), ("skip", "Things to skip")):
-        for l in DATA.get(group, []):
-            if l.get("website"):
-                add(l["website"], f"{label}: {l['name']} (website)")
-            walk(l.get("review") or "", f"{label}: {l['name']}")
-    for s in DATA.get("shoppingIntro", []): walk(s, "Shopping intro")
-    for b in DATA.get("more", []):
-        for key in ("paragraphs", "items"):
-            for s in b.get(key, []): walk(s, b["heading"])
-    for s in DATA.get("about", []) + DATA.get("notes", []): walk(s, "Intro")
+    for l in DATA.get("entries", []):
+        if l.get("website"):
+            add(l["website"], f"{l['name']} (website)")
+        walk(l.get("review"), l["name"])
+    for s in DATA.get("sections", []):
+        for t in s.get("intro", []): walk(t, f"{s['name']} intro")
+    more = DATA.get("more") or {}
+    for t in more.get("intro", []): walk(t, more.get("heading", "More"))
+    for pg in more.get("pages", []):
+        for b in [pg] + pg.get("sub", []):
+            for key in ("paragraphs", "items"):
+                for t in b.get(key, []): walk(t, b.get("heading", ""))
+    for t in DATA.get("about", []) + DATA.get("notes", []): walk(t, "Intro")
     return links
 
 

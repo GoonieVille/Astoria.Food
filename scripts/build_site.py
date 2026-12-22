@@ -1,30 +1,29 @@
 """Build the site's data from the Pages CMS content.
 
 Inputs (all edited in Pages CMS)
-- content/places/*.json    one file per place, with a list of visits
-- content/shopping/*.json  one file per shop (same fields)
-- content/skip/*.json      one file per place to skip (same fields)
-- content/header.json      tagline, intro, About text, show_ratings
-- content/sections.json    per section: publish switch and optional intro text
-- content/more/*.json      Things to do (with sub-sections), More in the area,
-                           events, Astoria in the media
-- data/google.json       Google ratings by place id (kept up to date by the weekly job)
+- content/places/*.json  one file per listing (restaurant, bar, shop, place to skip…),
+                         with a list of visits and "sections" tags saying where it shows
+- content/sections.json  the card sections, in display order: id, name, publish switch,
+                         intro text, which details each section's cards show, card style
+- content/more.json      the More section: heading, publish, intro and its pages (each
+                         with paragraphs, bullet items and optional sub-sections), in order
+- content/header.json    tagline, intro above the listings, About text, show_ratings
+- data/google.json       Google ratings by listing id (kept up to date by the weekly job)
 
 Outputs
-- data/site.json     what astoria.food shows. Personal ratings are left out
-                     unless show_ratings is on in Site pages.
-- data/preview.json  the same, always with personal ratings (trial.html / place.html?preview=1)
+- data/site.json     what astoria.food shows. Unpublished sections are left out, and
+                     personal ratings are left out unless show_ratings is on.
+- data/preview.json  everything, with personal ratings (trial.html / place.html?preview=1)
 
-It also stamps a "posted" date (today, Pacific time) on any visit that doesn't
-have one yet and saves that back into the place's file, so each review knows
-when it went up.
+Housekeeping it does in content/ and .pages.yml:
+- stamps a "posted" date (today, Pacific time) on any new visit, and today's date as the
+  visit date if that was left blank
+- fills the read-only Last visited / Last updated columns and a missing address (from Google)
+- gives a new section an id, and keeps the Sections picker in .pages.yml in step with the
+  section names and order in content/sections.json
 
-The newest visit is the one posted most recently (so a new visit always wins,
-even over an older "Regularly"); on the same day, the one added later wins.
-A new visit saved without a date gets today's date as its visit date.
-Overall rating: food 40%, service 40%, other 20%, re-weighted over the
-categories that were actually rated.
-
+The newest visit is the one posted most recently; on the same day, the one added later wins.
+Overall rating: food 40%, service 40%, other 20%, re-weighted over the rated categories.
 site.updated changes only when the content changes (not when Google ratings do).
 """
 import copy
@@ -39,14 +38,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
 MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
 WEIGHTS = {"food": 0.4, "service": 0.4, "other": 0.2}
-SECTIONS = [
-    {"id": "food", "name": "Food"},
-    {"id": "coffee", "name": "Coffee"},
-    {"id": "beer", "name": "Beer & Cider"},
-    {"id": "wine", "name": "Wine"},
-    {"id": "cocktails", "name": "Cocktails"},
-    {"id": "stay", "name": "Places to Stay"},
-]
 
 
 def p(*parts):
@@ -156,31 +147,68 @@ def has_content(v):
     return any(str(x or "").strip() for k, x in v.items() if k != "posted")
 
 
-PLACE_SECTIONS = ("food", "coffee", "beer", "wine", "cocktails", "stay")
-ALL_SECTIONS = PLACE_SECTIONS + ("shopping", "skip")
-DEFAULT_SECTION = {"places": "food", "shopping": "shopping", "skip": "skip"}
+SHOW_KEYS = ("status", "last_visited", "my_rating", "google", "directions", "travelocity", "count")
 
 
-def build_entries(folder, google, touched, seen):
-    """Read one table (places, skip or shopping), stamp new visits, fill the
-    read-only columns, and return entry dicts for the site. Where an entry shows
-    is decided by its "sections" tags, not by which table it's in."""
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", (text or "").lower().replace("'", "")).strip("-") or "section"
+
+
+def load_sections():
+    """content/sections.json -> ordered list; gives new sections a stable id (saved back)."""
+    path = p("content/sections.json")
+    cfg = load(path, {}) or {}
+    secs = cfg.get("sections") or []
+    used, changed = set(), False
+    for sec in secs:
+        sid = (sec.get("id") or "").strip()
+        if not sid or sid in used:
+            base = slugify(sec.get("name")); sid = base; n = 2
+            while sid in used:
+                sid = f"{base}-{n}"; n += 1
+            sec["id"] = sid
+            changed = True
+        used.add(sid)
+    if changed:
+        dump(path, cfg)
+    return secs
+
+
+def sync_pages_yml(secs):
+    """Keep the Sections picker's choices (labels and order) matching content/sections.json."""
+    import yaml
+    path = p(".pages.yml")
+    text = open(path).read()
+    head, _, body = text.partition("\n\n")
+    cfg = yaml.safe_load(text)
+    values = [{"label": s.get("name") or s["id"], "value": s["id"]} for s in secs]
+    hit = False
+    for entry in cfg.get("content", []):
+        for f in entry.get("fields", []) if entry.get("type") == "collection" else []:
+            if f.get("name") == "sections" and f.get("type") == "select":
+                hit = True
+                if f.setdefault("options", {}).get("values") != values:
+                    f["options"]["values"] = values
+                    with open(path, "w") as out:
+                        out.write(head + "\n\n" + yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True, width=120))
+                    return True
+    return False
+
+
+def build_entries(google, touched, valid_ids, first_id):
     out = []
-    for path in sorted(glob.glob(p("content", folder, "*.json"))):
+    for path in sorted(glob.glob(p("content", "places", "*.json"))):
         pid = os.path.splitext(os.path.basename(path))[0]
-        uid = pid if pid not in seen else f"{folder}-{pid}"
-        seen.add(uid)
         place = load(path)
         dirty = False
         tags = place.get("sections")
         if isinstance(tags, str):
             tags = [tags]
-        tags = [t for t in (tags or []) if t in ALL_SECTIONS] or [DEFAULT_SECTION[folder]]
+        tags = [t for t in (tags or []) if t in valid_ids]
         # Stamp new visits with the date they were posted.
         for v in place.get("visits") or []:
             if has_content(v) and not (v.get("posted") or "").strip():
                 v["posted"] = TODAY
-                # A new visit with no date counts as a visit today.
                 if not (v.get("visited") or "").strip():
                     y, m, d = TODAY.split("-")
                     v["visited"] = f"{int(m)}/{int(d)}/{y}"
@@ -191,10 +219,8 @@ def build_entries(folder, google, touched, seen):
             place["address"] = re.sub(r",\s*Astoria(, OR)?$", "", gaddr)
             dirty = True
         visits = [v for v in (place.get("visits") or []) if has_content(v)]
-        # Newest = most recently posted; same day -> the one added later in the list.
         order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
         visits = [visits[i] for i in order]
-        # Read-only columns for the list views in Pages CMS (sortable text, newest = largest).
         cols = {
             "last_visited": (stored_date(visits[0].get("visited")) if visits else "") or "",
             "last_updated": max((v.get("posted") or "" for v in visits), default=""),
@@ -203,11 +229,8 @@ def build_entries(folder, google, touched, seen):
             place.update(cols)
             dirty = True
         if dirty and dump(path, place):
-            touched.append(f"{folder}/{pid}")
-        L = {"id": uid, "name": place.get("name") or pid, "sections": tags}
-        places_tags = [t for t in tags if t in PLACE_SECTIONS]
-        if places_tags:
-            L["section"] = places_tags[0]
+            touched.append(pid)
+        L = {"id": pid, "name": place.get("name") or pid, "sections": tags}
         if place.get("kind"):
             L["kind"] = place["kind"]
         if visits:
@@ -241,102 +264,88 @@ def clean(xs):
     return [x for x in xs or [] if x and str(x).strip()]
 
 
-def more_blocks():
-    out = []
-    td = load(p("content/more/things-to-do.json"), {}) or {}
-    if td:
-        blk = {"heading": td.get("heading") or "Things to do"}
-        if clean(td.get("paragraphs")):
-            blk["paragraphs"] = clean(td.get("paragraphs"))
-        if clean(td.get("items")):
-            blk["items"] = clean(td.get("items"))
-        out.append(blk)
-        for s in td.get("sections") or []:
-            b = {"heading": s.get("heading", ""), "sub": True}
-            if clean(s.get("paragraphs")):
-                b["paragraphs"] = clean(s.get("paragraphs"))
-            if clean(s.get("items")):
-                b["items"] = clean(s.get("items"))
-            out.append(b)
-    for name in ("area", "events", "media"):
-        f = load(p(f"content/more/{name}.json"), {}) or {}
-        if not f:
-            continue
-        b = {"heading": f.get("heading", "")}
-        if clean(f.get("paragraphs")):
-            b["paragraphs"] = clean(f.get("paragraphs"))
-        if clean(f.get("items")):
-            b["items"] = clean(f.get("items"))
-        out.append(b)
+def block(b):
+    out = {"heading": (b.get("heading") or "").strip()}
+    for k in ("paragraphs", "items"):
+        if clean(b.get(k)):
+            out[k] = clean(b.get(k))
     return out
 
 
 def main():
     header = load(p("content/header.json"), {}) or {}
-    sections_cfg = load(p("content/sections.json"), {}) or {}
     google = (load(p("data/google.json"), {}) or {}).get("places", {})
-    touched, seen = [], set()
-    entries = []
-    for folder in ("places", "skip", "shopping"):
-        entries += build_entries(folder, google, touched, seen)
+    secs = load_sections()
+    yml_changed = sync_pages_yml(secs)
+    ids = [s["id"] for s in secs]
+    touched = []
+    entries = build_entries(google, touched, set(ids), ids[0] if ids else "")
 
-    def split(es):
-        """Entries -> (listings for the place sections, shopping, skip) by their tags."""
-        return ([e for e in es if any(t in PLACE_SECTIONS for t in e["sections"])],
-                [e for e in es if "shopping" in e["sections"]],
-                [e for e in es if "skip" in e["sections"]])
+    sections = []
+    for s in secs:
+        out = {"id": s["id"], "name": (s.get("name") or s["id"]).strip(), "publish": s.get("publish", True) is not False,
+               "show": {k: bool(s.get("show_" + k)) for k in SHOW_KEYS}}
+        if clean(s.get("intro")):
+            out["intro"] = clean(s.get("intro"))
+        if s.get("warning_style"):
+            out["style"] = "warning"
+        sections.append(out)
 
-    listings, shopping, skip = split(entries)
+    more_cfg = load(p("content/more.json"), {}) or {}
+    pages = []
+    for pg in more_cfg.get("pages") or []:
+        b = block(pg)
+        b["publish"] = pg.get("publish", True) is not False
+        subs = [block(x) for x in pg.get("sub_sections") or []]
+        if subs:
+            b["sub"] = subs
+        pages.append(b)
+    more = {"heading": (more_cfg.get("heading") or "More").strip(), "publish": more_cfg.get("publish", True) is not False,
+            "intro": clean(more_cfg.get("intro")), "pages": pages}
 
     preview = {
         "site": {"title": "Astoria.food", "tagline": header.get("tagline") or "", "updated": TODAY},
-        "sections": SECTIONS,
-        "listings": listings,
-        "shopping": shopping,
-        "intros": {k: clean((sections_cfg.get(k) or {}).get("intro")) for k in ALL_SECTIONS + ("more",)
-                   if isinstance(sections_cfg.get(k), dict) and clean((sections_cfg.get(k) or {}).get("intro"))},
-        "skip": skip,
+        "sections": sections,
+        "entries": entries,
         "about": clean(header.get("about")),
         "notes": clean(header.get("notes")),
-        "more": more_blocks(),
+        "more": more,
     }
+
     live = copy.deepcopy(preview)
-    # Section switches (content/sections.json): hidden on the live site, still in the preview.
-    def on(key):
-        v = sections_cfg.get(key, True)
-        return (v.get("publish", True) if isinstance(v, dict) else v) is not False
-    live["sections"] = [s for s in live["sections"] if on(s["id"])]
+    live["sections"] = [s for s in live["sections"] if s["publish"]]
+    on = {s["id"] for s in live["sections"]}
     kept = []
-    for e in copy.deepcopy(entries):
-        e["sections"] = [t for t in e["sections"] if on(t)]
-        pt = [t for t in e["sections"] if t in PLACE_SECTIONS]
-        e.pop("section", None)
-        if pt:
-            e["section"] = pt[0]
+    for e in live["entries"]:
+        e["sections"] = [t for t in e["sections"] if t in on]
         if e["sections"]:
             kept.append(e)
-    live["listings"], live["shopping"], live["skip"] = split(kept)
-    if not on("more"):
-        live["more"] = []
+    live["entries"] = kept
+    live["more"]["pages"] = [pg for pg in live["more"]["pages"] if pg["publish"]]
+    if not live["more"]["publish"]:
+        live["more"]["pages"] = []
     if not header.get("show_ratings"):
-        for L in live["listings"] + live["shopping"] + live["skip"]:
-            L.pop("mine", None)
+        for e in live["entries"]:
+            e.pop("mine", None)
+        for s in live["sections"]:
+            s["show"]["my_rating"] = False
 
-    # Keep the previous "updated" date unless the content itself changed.
     def content_only(d):
         d = copy.deepcopy(d)
         d["site"].pop("updated", None)
-        for L in d.get("listings", []) + d.get("shopping", []):
-            L.pop("google", None)
+        for e in d.get("entries", []):
+            e.pop("google", None)
         return d
 
     for name, data in (("site.json", live), ("preview.json", preview)):
         prev = load(p("data", name))
-        if prev and content_only(prev) == content_only(data):
+        if prev and "entries" in prev and content_only(prev) == content_only(data):
             data["site"]["updated"] = prev["site"].get("updated", TODAY)
         print(f"{'wrote' if dump(p('data', name), data) else 'unchanged'} data/{name}")
     if touched:
-        print("updated content files:", ", ".join(touched))
+        print("updated listing files:", ", ".join(touched))
+    if yml_changed:
+        print("updated the Sections picker in .pages.yml")
 
 
 if __name__ == "__main__":

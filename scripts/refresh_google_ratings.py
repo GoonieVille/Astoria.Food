@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh Google star ratings in data/google.json using the Google Places API (New).
 
-Places come from content/places/*.json and content/shopping/*.json (edited in Pages CMS); results are stored
+Listings come from content/places/*.json (edited in Pages CMS); results are stored
 by place id in data/google.json, which scripts/build_site.py merges into the site.
 
 Run by the weekly GitHub Action (.github/workflows/refresh-ratings.yml).
@@ -50,7 +50,7 @@ def main():
     data = json.loads(DATA.read_text()) if DATA.exists() else {}
     store = data.setdefault("places", {})
     changed = 0
-    paths = [x for folder in ("places", "shopping", "skip") for x in sorted((ROOT / "content" / folder).glob("*.json"))]
+    paths = sorted((ROOT / "content" / "places").glob("*.json"))
     for path in paths:
         pid = path.stem
         l = json.loads(path.read_text())

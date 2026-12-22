@@ -29,8 +29,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Pillow (for resizing photos)
-        run: pip install pillow
+      - name: Install Pillow and PyYAML
+        run: pip install pillow pyyaml
       - name: Build data/site.json and data/preview.json
         run: python scripts/build_site.py
       - name: Commit if changed
@@ -38,7 +38,7 @@ jobs:
           git config user.name "cms-bot"
           git config user.email "cms-bot@users.noreply.github.com"
           mkdir -p images/web
-          git add data/site.json data/preview.json content/places images/web
+          git add data/site.json data/preview.json content/places content/sections.json .pages.yml images/web
           git diff --cached --quiet && exit 0
           git commit -m "Rebuild site data from Pages CMS content"
           git pull --rebase origin main

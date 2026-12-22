@@ -69,10 +69,10 @@
   let data;
   try{ const r = await fetch(preview?'data/preview.json':'data/site.json',{cache:'no-cache'}); if(!r.ok) throw 0; data = await r.json(); }
   catch(e){ main.innerHTML = '<p class="muted">This page didn\'t load. <a href="" onclick="location.reload();return false">Try again</a>.</p>'; return; }
-  const l = data.listings.find(x=>x.id===id);
+  const l = (data.entries||data.listings||[]).find(x=>x.id===id);
   if(!l){ main.innerHTML = '<p class="muted">I couldn\'t find that place. <a href="/">See all places</a>.</p>'; return; }
   document.title = `${l.name} — Astoria.food`;
-  const section = (data.sections.find(s=>s.id===l.section)||{}).name || '';
+  const section = (data.sections.find(s=>(l.sections||[]).includes(s.id))||{}).name || '';
   const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const visited = v => { if(!v) return ''; let m;
     if((m=/^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(v))) return `${M[+m[2]-1]}, ${m[1]}`;

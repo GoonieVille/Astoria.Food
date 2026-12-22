@@ -7,26 +7,121 @@
   "sections": [
     {
       "id": "food",
-      "name": "Food"
+      "name": "Food",
+      "publish": true,
+      "show": {
+        "status": true,
+        "last_visited": true,
+        "my_rating": false,
+        "google": true,
+        "directions": true,
+        "travelocity": false,
+        "count": true
+      }
     },
     {
       "id": "coffee",
-      "name": "Coffee"
+      "name": "Coffee",
+      "publish": true,
+      "show": {
+        "status": true,
+        "last_visited": true,
+        "my_rating": false,
+        "google": true,
+        "directions": true,
+        "travelocity": false,
+        "count": true
+      },
+      "intro": [
+        "Is it possible to have more than one favorite? Ok, there are plenty of coffee spots in Astoria. Most of them aren’t listed here. I’ll just say that if the coffee spot is listed here, then it’s one of my favorites. Whether that’s for the spectacular view, the superlative coffee, the attention to detail that goes into roasting or just the chill vibe. They’re all my favorites."
+      ]
     },
     {
       "id": "beer",
-      "name": "Beer & Cider"
+      "name": "Beer & Cider",
+      "publish": true,
+      "show": {
+        "status": true,
+        "last_visited": true,
+        "my_rating": false,
+        "google": true,
+        "directions": true,
+        "travelocity": false,
+        "count": true
+      }
     },
     {
       "id": "wine",
-      "name": "Wine"
+      "name": "Wine",
+      "publish": true,
+      "show": {
+        "status": true,
+        "last_visited": true,
+        "my_rating": false,
+        "google": true,
+        "directions": true,
+        "travelocity": false,
+        "count": true
+      }
     },
     {
       "id": "cocktails",
-      "name": "Cocktails"
+      "name": "Cocktails",
+      "publish": true,
+      "show": {
+        "status": true,
+        "last_visited": true,
+        "my_rating": false,
+        "google": true,
+        "directions": true,
+        "travelocity": false,
+        "count": true
+      }
+    },
+    {
+      "id": "skip",
+      "name": "Things to skip",
+      "publish": true,
+      "show": {
+        "status": false,
+        "last_visited": false,
+        "my_rating": false,
+        "google": false,
+        "directions": false,
+        "travelocity": false,
+        "count": false
+      },
+      "style": "warning"
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "publish": true,
+      "show": {
+        "status": false,
+        "last_visited": false,
+        "my_rating": false,
+        "google": true,
+        "directions": true,
+        "travelocity": false,
+        "count": false
+      },
+      "intro": [
+        "So many nifty options. Shop local, people!"
+      ]
     }
   ],
-  "listings": [
+  "entries": [
+    {
+      "id": "akres-on-the-pier",
+      "name": "Akres on the Pier",
+      "sections": [
+        "skip"
+      ],
+      "review": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly.",
+      "status": "initial",
+      "posted": "2026-12-21"
+    },
     {
       "id": "almas",
       "name": "Alma's Mexican Cuisine",
@@ -46,8 +141,7 @@
         "url": "https://maps.google.com/?cid=9830187233615726446&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Alma's Mexican cuisine"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "astoria-brewing",
@@ -69,8 +163,7 @@
         "url": "https://maps.google.com/?cid=13990865294117641699&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Astoria Brewing Company"
-      },
-      "section": "beer"
+      }
     },
     {
       "id": "astoria-coffee-co",
@@ -92,8 +185,7 @@
         "url": "https://maps.google.com/?cid=6938778414265831231&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Astoria Coffee Company"
-      },
-      "section": "coffee"
+      }
     },
     {
       "id": "astoria-coffee-house",
@@ -111,8 +203,7 @@
         "url": "https://maps.google.com/?cid=2060395696701014997&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Astoria Coffee House & Bistro"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "athena",
@@ -133,8 +224,18 @@
         "url": "https://maps.google.com/?cid=16007188690565704743&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Athena Mediterranean Kitchen"
-      },
-      "section": "food"
+      }
+    },
+    {
+      "id": "audrey-long-ceramics-astoria-visual-arts",
+      "name": "Audrey Long Ceramics & Astoria Visual Arts",
+      "sections": [
+        "shopping"
+      ],
+      "review": "Audrey Long Ceramics and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
+      "status": "initial",
+      "posted": "2026-12-21",
+      "website": "https://www.facebook.com/audreylongceramics/"
     },
     {
       "id": "blaylocks",
@@ -155,8 +256,7 @@
         "url": "https://maps.google.com/?cid=15131603608322138923&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Blaylock's Whiskey Bar"
-      },
-      "section": "cocktails"
+      }
     },
     {
       "id": "blue-scorcher",
@@ -177,8 +277,7 @@
         "url": "https://maps.google.com/?cid=5530123359519876782&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Blue Scorcher Bakery & Cafe"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "bluebell",
@@ -196,8 +295,7 @@
         "url": "https://maps.google.com/?cid=11734822238408369961&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Bluebell Bakeshop"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "bowpicker",
@@ -218,8 +316,7 @@
         "url": "https://maps.google.com/?cid=10661837831491802640&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Bowpicker Fish and Chips"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "breakside",
@@ -239,8 +336,7 @@
         "url": "https://maps.google.com/?cid=6565835816488855539&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Breakside Brewery - Astoria"
-      },
-      "section": "beer"
+      }
     },
     {
       "id": "bridge-tunnel",
@@ -261,8 +357,7 @@
         "url": "https://maps.google.com/?cid=8832326261587030960&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Bridge & Tunnel Bottleshop & Taproom"
-      },
-      "section": "beer"
+      }
     },
     {
       "id": "bridgewater",
@@ -283,8 +378,7 @@
         "url": "https://maps.google.com/?cid=16724931532313332929&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Bridgewater Bistro"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "brut",
@@ -305,8 +399,7 @@
         "url": "https://maps.google.com/?cid=11161950728636890517&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Brut Wine Bar and Bottle Shop"
-      },
-      "section": "wine"
+      }
     },
     {
       "id": "bucket-bites",
@@ -324,8 +417,7 @@
         "url": "https://maps.google.com/?cid=12399882542116100407&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Bucket Bites Pasties"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "buoy",
@@ -346,8 +438,7 @@
         "url": "https://maps.google.com/?cid=11352265591615845826&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Buoy Beer Co. Taproom"
-      },
-      "section": "beer"
+      }
     },
     {
       "id": "busu",
@@ -368,8 +459,7 @@
         "url": "https://maps.google.com/?cid=11648072236192265434&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Būsu Eatery Astoria | Japanese"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "chart-room",
@@ -391,8 +481,7 @@
         "url": "https://maps.google.com/?cid=5887123884013944809&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "The Chart Room"
-      },
-      "section": "cocktails"
+      }
     },
     {
       "id": "coffee-girl",
@@ -413,8 +502,7 @@
         "url": "https://maps.google.com/?cid=17005942447679834937&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Coffee Girl"
-      },
-      "section": "coffee"
+      }
     },
     {
       "id": "daphne",
@@ -437,8 +525,7 @@
         "url": "https://maps.google.com/?cid=11403199687535134270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Daphne"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "dead-mans-isle",
@@ -459,8 +546,7 @@
         "url": "https://maps.google.com/?cid=2351900113891335882&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Dead Man’s Isle"
-      },
-      "section": "cocktails"
+      }
     },
     {
       "id": "el-jarocho",
@@ -481,8 +567,17 @@
         "url": "https://maps.google.com/?cid=14110776639803683222&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "El Jarocho Mexican Restaurant"
-      },
-      "section": "food"
+      }
+    },
+    {
+      "id": "every-chinese-restaurant-in-town",
+      "name": "Every Chinese restaurant in town",
+      "sections": [
+        "skip"
+      ],
+      "review": "They all have bars with cheap drinks, but that's about all I can say.",
+      "status": "initial",
+      "posted": "2026-12-21"
     },
     {
       "id": "fede",
@@ -503,8 +598,7 @@
         "url": "https://maps.google.com/?cid=1832317367346522314&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Fede (no reservations)"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "fort-george",
@@ -525,8 +619,7 @@
         "url": "https://maps.google.com/?cid=16478071298936810665&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Fort George Brewery"
-      },
-      "section": "beer"
+      }
     },
     {
       "id": "frite-scoop",
@@ -547,8 +640,7 @@
         "url": "https://maps.google.com/?cid=17193553513960998039&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Frite & Scoop"
-      },
-      "section": "food"
+      }
     },
     {
       "id": "gaetanos",
@@ -570,750 +662,7 @@
         "url": "https://maps.google.com/?cid=5361128760045981335&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
         "asOf": "2026-12-21",
         "matchedName": "Gaetano's Market & Deli"
-      },
-      "section": "food"
-    },
-    {
-      "id": "hanthorns",
-      "name": "Hanthorn's",
-      "sections": [
-        "beer"
-      ],
-      "kind": "Pier 39",
-      "status": "unreviewed",
-      "address": "100 39th St",
-      "google": {
-        "placeId": "ChIJ2ew-SOl7k1QRicJRCe9Ema8",
-        "rating": 4.1,
-        "count": 79,
-        "url": "https://maps.google.com/?cid=12653220421518344841&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Hanthorn’s Public House"
-      },
-      "section": "beer"
-    },
-    {
-      "id": "himani",
-      "name": "Himani Indian Cuisine",
-      "sections": [
-        "food"
-      ],
-      "kind": "Indian · Nepalese",
-      "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well.",
-      "status": "reviewed",
-      "lastVisited": "2024-11-29",
-      "posted": "2024-11-29",
-      "website": "https://www.facebook.com/himaniindian/",
-      "google": {
-        "placeId": "ChIJrSN3L0p7k1QR4grIyl0N3No",
-        "rating": 4.2,
-        "count": 640,
-        "url": "https://maps.google.com/?cid=15770494691629861602&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Himani Indian Cuisine"
-      },
-      "section": "food"
-    },
-    {
-      "id": "hurricane-rons",
-      "name": "Hurricane Ron's",
-      "sections": [
-        "food"
-      ],
-      "kind": "Seafood · Bar & grill",
-      "status": "unreviewed",
-      "address": "1335 Marine Dr",
-      "google": {
-        "placeId": "ChIJw6vAHet7k1QRC3EkKG-D2JI",
-        "rating": 4.1,
-        "count": 867,
-        "url": "https://maps.google.com/?cid=10581351837945065739&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Hurricane Ron's"
-      },
-      "section": "food"
-    },
-    {
-      "id": "inferno",
-      "name": "Inferno Lounge",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Lounge · Waterfront",
-      "review": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!",
-      "status": "reviewed",
-      "lastVisited": "2026-10-03",
-      "posted": "2026-10-03",
-      "website": "https://www.facebook.com/Inferno-Lounge-1565865660367480/",
-      "google": {
-        "placeId": "ChIJaU3jikl7k1QRo-Mm7prshwY",
-        "rating": 4.5,
-        "count": 909,
-        "url": "https://maps.google.com/?cid=470604836248150947&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Inferno Lounge"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "josie-s-flip-n-the-kitchen",
-      "name": "Josie's Flip'n the Kitchen",
-      "sections": [
-        "food"
-      ],
-      "review": "It shouldn't be a surprise to find good Filipino food in Astoria. OK, maybe it should, but I'm not complaining. Check her socials because she'll announce specials, then within a few hours she's sold out. The locals really have responded well and for good reason. Josie makes delicious food.",
-      "status": "reviewed",
-      "lastVisited": "2026-07-19",
-      "posted": "2026-07-19",
-      "website": "https://www.facebook.com/p/Josies-Flipn-the-Kitchn-61584454755642/",
-      "google": {
-        "placeId": "ChIJdfMhSwBlk1QRrYUwxS02UDc",
-        "rating": 4.8,
-        "count": 17,
-        "url": "https://maps.google.com/?cid=3985745240432608685&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Josie's Flip'n the Kitch'n"
-      },
-      "section": "food"
-    },
-    {
-      "id": "labor-temple",
-      "name": "Labor Temple Diner & Bar",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Diner · Bar · Events",
-      "review": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
-      "status": "reviewed",
-      "lastVisited": "2026-11-29",
-      "posted": "2026-11-29",
-      "website": "https://labortemplebar.com/",
-      "google": {
-        "placeId": "ChIJg0KCr0t7k1QRN6cboxsqd_U",
-        "rating": 4.3,
-        "count": 783,
-        "url": "https://maps.google.com/?cid=17687652359709894455&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Labor Temple Diner & Bar"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "los-compas",
-      "name": "Taqueria Los Compas",
-      "sections": [
-        "food"
-      ],
-      "kind": "Food truck · Mexican",
-      "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give her a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?",
-      "status": "reviewed",
-      "lastVisited": "2026-12-12",
-      "posted": "2026-12-12",
-      "website": "https://www.facebook.com/taquerialoscompas22/",
-      "address": "432 W Marine Dr (Portway pod)",
-      "google": {
-        "placeId": "ChIJvXjm7i1lk1QRYaDi8WOorjA",
-        "rating": 4.6,
-        "count": 133,
-        "url": "https://maps.google.com/?cid=3507926306981584993&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Taqueria Los Compas LLC"
-      },
-      "section": "food"
-    },
-    {
-      "id": "maskerade",
-      "name": "Masquerade",
-      "sections": [
-        "food"
-      ],
-      "kind": "Dinner & entertainment",
-      "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
-      "status": "reviewed",
-      "lastVisited": "2025-04-11",
-      "posted": "2025-04-11",
-      "website": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
-      "google": {
-        "placeId": "ChIJiWqgRo57k1QRYAdOsazWuE8",
-        "rating": 4.8,
-        "count": 24,
-        "url": "https://maps.google.com/?cid=5744577361908467552&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Masquerade food and drink"
-      },
-      "section": "food"
-    },
-    {
-      "id": "merry-time",
-      "name": "Merry Time Bar and Grill",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Bar & grill · Arcade",
-      "review": "The largest cocktail bar in town with the broadest selection of food and drinks. Pool tables, multiple bars and an upstairs arcade all mean you have multiple options to hang out, enjoy a meal or a snack and get a drink. Their tater tots are exceptional.",
-      "status": "reviewed",
-      "lastVisited": "2025-02-17",
-      "posted": "2025-02-17",
-      "website": "http://www.merrytimebar.com/",
-      "google": {
-        "placeId": "ChIJSZRBLEp7k1QRgZPnUi4d9W0",
-        "rating": 4.3,
-        "count": 975,
-        "url": "https://maps.google.com/?cid=7923271204224865153&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Merry Time Bar and Grill"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "montealban-mexican-restaurant",
-      "name": "MonteAlban Mexican Restaurant",
-      "sections": [
-        "food"
-      ],
-      "review": "This one is a unique offering in Astoria. They're specifically Oaxacan - not just generic \"Mexican.\" So you'll find their Oaxacan touch added to the home-made tortillas and mole, among other things. Delicious food and they're open all day, so you can get breakfast, lunch or dinner here!",
-      "status": "reviewed",
-      "lastVisited": "2026-05-10",
-      "posted": "2026-05-10",
-      "website": "https://montealbanmexicanrestaurantor.com/",
-      "google": {
-        "placeId": "ChIJr6fVO-57k1QRmUhV_u5WmBs",
-        "rating": 4.5,
-        "count": 290,
-        "url": "https://maps.google.com/?cid=1988434819953281177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Montealban Mexican Restaurant"
-      },
-      "section": "food"
-    },
-    {
-      "id": "nisas",
-      "name": "Nisa's",
-      "sections": [
-        "food"
-      ],
-      "kind": "Thai · Warrenton",
-      "review": "Best Thai. In Warrenton, just across the bridge.",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://www.facebook.com/nisasthaifood/",
-      "google": {
-        "placeId": "ChIJ0ce5aj9kk1QR8C0-letNv90",
-        "rating": 4.7,
-        "count": 815,
-        "url": "https://maps.google.com/?cid=15978575677150342640&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Nisa's Thai Kitchen"
-      },
-      "section": "food"
-    },
-    {
-      "id": "obelisk",
-      "name": "Obelisk",
-      "sections": [
-        "beer"
-      ],
-      "kind": "Brewery",
-      "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
-      "status": "reviewed",
-      "lastVisited": "Regularly",
-      "posted": "2026-12-21",
-      "website": "https://obeliskbeer.com/landing/",
-      "photo": "/images/web/img-0522.jpg",
-      "google": {
-        "placeId": "ChIJgXkQ7VF7k1QRJfkLPr-EP4E",
-        "rating": 4.9,
-        "count": 113,
-        "url": "https://maps.google.com/?cid=9313308511340067109&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Obelisk Beer Co"
-      },
-      "section": "beer"
-    },
-    {
-      "id": "pacifick",
-      "name": "Pacifick Distillers",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Distillery · Bar",
-      "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
-      "status": "reviewed",
-      "lastVisited": "2026-08-20",
-      "posted": "2026-08-20",
-      "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/",
-      "google": {
-        "placeId": "ChIJDeH9EF97k1QR3JmRhKG_w0s",
-        "rating": 4.8,
-        "count": 29,
-        "url": "https://maps.google.com/?cid=5459417873737947612&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Pacifick Distillers"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "pho-mekha",
-      "name": "Pho Mekha",
-      "sections": [
-        "food"
-      ],
-      "kind": "Vietnamese",
-      "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
-      "status": "reviewed",
-      "lastVisited": "Regularly",
-      "posted": "2026-12-21",
-      "website": "https://www.mekharestaurants.com/",
-      "google": {
-        "placeId": "ChIJQY5Cs_17k1QRO3DLB1-saM8",
-        "rating": 4.4,
-        "count": 230,
-        "url": "https://maps.google.com/?cid=14945384887581634619&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Mekha Astoria"
-      },
-      "section": "food"
-    },
-    {
-      "id": "portway",
-      "name": "The Portway",
-      "sections": [
-        "food"
-      ],
-      "kind": "Tavern · Burgers",
-      "review": "Best burgers in town. Just celebrated its 100th birthday!",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://www.facebook.com/Astorias-Portway-48385185777/",
-      "google": {
-        "placeId": "ChIJdW4M1sdkk1QR3_GUxyyqA1w",
-        "rating": 4.4,
-        "count": 1130,
-        "url": "https://maps.google.com/?cid=6630330185723212255&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Portway Tavern",
-        "query": "Portway Tavern, Astoria, OR"
-      },
-      "section": "food"
-    },
-    {
-      "id": "riverwalk-restaurant",
-      "name": "Riverwalk Restaurant",
-      "sections": [
-        "food"
-      ],
-      "review": "Classic American breakfast. Eggs, toast, and breakfast fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while I come across something that makes me expand my mental list of \"classics.\" This is one of them. If you haven't tried breakfast fried rice, you don't know what you're missing.",
-      "status": "reviewed",
-      "lastVisited": "2026-10-04",
-      "posted": "2026-10-04",
-      "website": "https://www.yelp.com/biz/riverwalk-breakfast-astoria",
-      "google": {
-        "placeId": "ChIJDyxhigF7k1QR9sXgjDRas7g",
-        "rating": 4.3,
-        "count": 346,
-        "url": "https://maps.google.com/?cid=13309080505558287862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Riverwalk Restaurant"
-      },
-      "section": "food"
-    },
-    {
-      "id": "rusty-cup",
-      "name": "Rusty Cup",
-      "sections": [
-        "coffee"
-      ],
-      "kind": "Coffee",
-      "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
-      "status": "reviewed",
-      "lastVisited": "Regularly",
-      "posted": "2026-12-21",
-      "website": "https://www.rustycupastoria.com/",
-      "google": {
-        "placeId": "ChIJqz5wQ317k1QRDVCgYZGkuks",
-        "rating": 4.6,
-        "count": 251,
-        "url": "https://maps.google.com/?cid=5456854842827886605&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Rusty Cup"
-      },
-      "section": "coffee"
-    },
-    {
-      "id": "silver-salmon",
-      "name": "Silver Salmon Grille",
-      "sections": [
-        "food"
-      ],
-      "kind": "Seafood",
-      "status": "unreviewed",
-      "address": "1105 Commercial St",
-      "google": {
-        "placeId": "ChIJ-46vxUt7k1QR9MTbrzB_gYQ",
-        "rating": 4.4,
-        "count": 1945,
-        "url": "https://maps.google.com/?cid=9548052532087735540&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Silver Salmon Grille"
-      },
-      "section": "food"
-    },
-    {
-      "id": "sleeper",
-      "name": "Sleeper Coffee",
-      "sections": [
-        "coffee"
-      ],
-      "kind": "Coffee",
-      "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "http://www.sleeper.coffee/",
-      "address": "1 12th St",
-      "google": {
-        "placeId": "ChIJR4RudFB7k1QReuGZgzcmNNI",
-        "rating": 4.8,
-        "count": 418,
-        "url": "https://maps.google.com/?cid=15146773466626777466&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Sleeper Coffee"
-      },
-      "section": "coffee"
-    },
-    {
-      "id": "soon-yi",
-      "name": "Soon Yi Sushi",
-      "sections": [
-        "food"
-      ],
-      "kind": "Sushi",
-      "review": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!",
-      "status": "reviewed",
-      "lastVisited": "2026-12-19",
-      "posted": "2026-12-19",
-      "website": "https://www.soonyi.com/",
-      "google": {
-        "placeId": "ChIJa-vz15Zlk1QRl-cFEHiXWs0",
-        "rating": 4.7,
-        "count": 280,
-        "url": "https://maps.google.com/?cid=14797306067599878039&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Soon Yi Sushi"
-      },
-      "section": "food"
-    },
-    {
-      "id": "south-bay-wild",
-      "name": "South Bay Wild Fish House",
-      "sections": [
-        "food"
-      ],
-      "kind": "Seafood",
-      "review": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
-      "status": "reviewed",
-      "lastVisited": "2026-06-04",
-      "posted": "2026-06-04",
-      "website": "https://www.southbaywild.net/",
-      "google": {
-        "placeId": "ChIJk-u-ZIx7k1QRy_Ov9AMl6z4",
-        "rating": 4.6,
-        "count": 1191,
-        "url": "https://maps.google.com/?cid=4533758148798837707&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "South Bay Wild Fish House"
-      },
-      "section": "food"
-    },
-    {
-      "id": "stranded",
-      "name": "Stranded",
-      "sections": [
-        "food"
-      ],
-      "kind": "Breakfast · Brunch",
-      "review": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
-      "status": "reviewed",
-      "lastVisited": "2026-08-11",
-      "posted": "2026-08-11",
-      "website": "http://strandedinastoria.com/",
-      "address": "1410 Commercial St",
-      "google": {
-        "placeId": "ChIJVdQs9DF7k1QRKnQM_cTrG1w",
-        "rating": 4.6,
-        "count": 341,
-        "url": "https://maps.google.com/?cid=6637157707152127018&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Stranded"
-      },
-      "section": "food"
-    },
-    {
-      "id": "surf2soul",
-      "name": "Surf2Soul",
-      "sections": [
-        "food"
-      ],
-      "kind": "Food truck · Southern",
-      "review": "Another local food truck without a web presence, but you can find 'em on the socials. Great southern influenced belly-warmers like shrimp and grits or chicken and waffles (sooo good!). Truly the nicest truck in the area.",
-      "status": "reviewed",
-      "lastVisited": "2026-02-11",
-      "posted": "2026-02-11",
-      "website": "https://www.instagram.com/surf2souloregon/",
-      "google": {
-        "placeId": "ChIJ8VbEEyB7k1QRe0Y4SqOKDZQ",
-        "rating": 5,
-        "count": 506,
-        "url": "https://maps.google.com/?cid=10668335526240077435&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Surf 2 Soul"
-      },
-      "section": "food"
-    },
-    {
-      "id": "t-pauls",
-      "name": "T. Paul's Supper Club",
-      "sections": [
-        "food"
-      ],
-      "kind": "American · Supper club",
-      "status": "unreviewed",
-      "address": "360 12th St",
-      "google": {
-        "placeId": "ChIJEz_d4Et7k1QRKkra48f1MS4",
-        "rating": 4.5,
-        "count": 1014,
-        "url": "https://maps.google.com/?cid=3328711838473538090&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "T. Paul's Supper Club"
-      },
-      "section": "food"
-    },
-    {
-      "id": "tackle-box",
-      "name": "Tackle Box Burrito",
-      "sections": [
-        "food"
-      ],
-      "kind": "Food cart · Breakfast burritos",
-      "review": "What's better than a burrito for breakfast? If it's Mitty's burrito from Tackle Box, then the answer is, \"Not much!\" This is the tiniest little truck. Blink and you'll miss it. Don't miss it though because he cooks his burritos fresh and he sells out early almost every day. Burritos are served from 7am to whenever he sells out (or 1pm) from Wednesday through Saturday. Get there early!",
-      "status": "reviewed",
-      "lastVisited": "2026-12-04",
-      "posted": "2026-12-04",
-      "website": "http://tackleboxburrito.com/",
-      "address": "The Lot, 11th & Duane",
-      "google": {
-        "placeId": "ChIJUcemFX5lk1QRWzhNNI6ZlHo",
-        "rating": 5,
-        "count": 54,
-        "url": "https://maps.google.com/?cid=8832853605222266971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Tackle Box Burrito"
-      },
-      "section": "food"
-    },
-    {
-      "id": "the-desdemona-club",
-      "name": "The Desdemona Club",
-      "sections": [
-        "cocktails"
-      ],
-      "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!",
-      "status": "reviewed",
-      "lastVisited": "2026-12-15",
-      "posted": "2026-12-15",
-      "website": "https://www.yelp.com/biz/desdemona-club-astoria",
-      "google": {
-        "placeId": "ChIJpQ2ubEN7k1QRmuBYG1YgmLo",
-        "rating": 4.1,
-        "count": 233,
-        "url": "https://maps.google.com/?cid=13445532241712701594&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Desdemona Club"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "the-knot",
-      "name": "The Knot",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Hotel bar (Bowline)",
-      "status": "unreviewed",
-      "address": "1 9th St",
-      "google": {
-        "placeId": "ChIJtaLp7EF7k1QRlXGbg8NdiXA",
-        "rating": 4.2,
-        "count": 132,
-        "url": "https://maps.google.com/?cid=8109115698365297045&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "The Knot"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "the-triangle-tavern",
-      "name": "The Triangle Tavern",
-      "sections": [
-        "cocktails"
-      ],
-      "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
-      "status": "reviewed",
-      "lastVisited": "2026-09",
-      "posted": "2026-09",
-      "website": "https://www.facebook.com/triangletavernastoria/",
-      "google": {
-        "placeId": "ChIJ4S3bzstkk1QRvfLGmaKBUi8",
-        "rating": 4.2,
-        "count": 286,
-        "url": "https://maps.google.com/?cid=3409930403237524157&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Triangle Tavern"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "tres-bros",
-      "name": "Tres Bros",
-      "sections": [
-        "food"
-      ],
-      "kind": "Nicaraguan",
-      "review": "A long-time local food truck just opened a brick-and-mortar location with the same fresh, delicious Nicaraguan cuisine that you can now sit down and eat in a classic old building on Commercial Street in downtown.",
-      "status": "reviewed",
-      "lastVisited": "2026-10-07",
-      "posted": "2026-10-07",
-      "website": "https://www.tresbrosnica.com/",
-      "google": {
-        "placeId": "ChIJIa3Oup9lk1QRX6rB7Ht5YRU",
-        "rating": 4.9,
-        "count": 730,
-        "url": "https://maps.google.com/?cid=1540646120697473631&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Tres Bro's Nicaraguan Seafood Grill"
-      },
-      "section": "food"
-    },
-    {
-      "id": "vineside",
-      "name": "Vineside",
-      "sections": [
-        "wine"
-      ],
-      "kind": "Wine bar · Pier 39",
-      "review": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection.",
-      "status": "reviewed",
-      "lastVisited": "2025-11-11",
-      "posted": "2025-11-11",
-      "website": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
-      "google": {
-        "placeId": "ChIJmYNDNyuhlFQRIfWNfT08wlM",
-        "rating": 4.9,
-        "count": 64,
-        "url": "https://maps.google.com/?cid=6035452685427012897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Vineside Wine Bar"
-      },
-      "section": "wine"
-    },
-    {
-      "id": "winekraft",
-      "name": "WineKraft",
-      "sections": [
-        "wine"
-      ],
-      "kind": "Wine · Events",
-      "review": "This place has wine, but their real claim to fame is events. They typically host those \"paint while you drink\" evenings, which are apparently a lot of fun.",
-      "status": "reviewed",
-      "lastVisited": "2/29/2025",
-      "posted": "2026-12-21",
-      "website": "https://www.facebook.com/groups/202731363502392/",
-      "google": {
-        "placeId": "ChIJpX-VIUp7k1QRgV1zTBaYsyo",
-        "rating": 4.8,
-        "count": 169,
-        "url": "https://maps.google.com/?cid=3076970191963512193&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "WineKraft Wine Bar"
-      },
-      "section": "wine"
-    },
-    {
-      "id": "xanadu",
-      "name": "Xanadu",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Bar · Pinball",
-      "status": "unreviewed",
-      "address": "1104 Marine Dr",
-      "google": {
-        "placeId": "ChIJp8TG28J7k1QRmPGbIBsebzY",
-        "rating": 4.7,
-        "count": 264,
-        "url": "https://maps.google.com/?cid=3922386902323032472&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Xanadu Astoria"
-      },
-      "section": "cocktails"
-    },
-    {
-      "id": "yakimon",
-      "name": "Yakimon Izakaya",
-      "sections": [
-        "cocktails"
-      ],
-      "kind": "Japanese whisky · Bar within a bar",
-      "review": "If you've read this far, I'll let you in on a secret. There's a bar within a bar here. It's Inception-style weirdness, but it's also a treat. Yakimon Izakaya specializes in Japanese whisky. The bar is tucked away along the back wall, upstairs within Dead Man's Isle… and it's exceptional!",
-      "status": "reviewed",
-      "lastVisited": "2026-09-27",
-      "posted": "2026-09-27",
-      "website": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
-      "google": {
-        "placeId": "ChIJa83kGgB7k1QRGrw1vaEMZxs",
-        "rating": 5,
-        "count": 15,
-        "url": "https://maps.google.com/?cid=1974560850428935194&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Yakimon Izakaya"
-      },
-      "section": "cocktails"
-    }
-  ],
-  "shopping": [
-    {
-      "id": "gaetanos",
-      "name": "Gaetano's Market & Deli",
-      "sections": [
-        "food",
-        "shopping"
-      ],
-      "kind": "Italian Deli · Market",
-      "review": "This deli belongs in the list with my favorite restaurants in town. Gaetano's sandwiches are excellent and they have a great deli case with salads, cold cuts, cheeses and multiple options for noshing. Their dry goods include pasta, olive oil, and tons of Italian specialty foods. You should also know that the entire neighborhood around Gaetano's is packed with great choices for food and drink and you can always buy something from another spot and duck into Gaetano's to eat it out of the rain.",
-      "status": "reviewed",
-      "lastVisited": "2026-11-20",
-      "posted": "2026-11-20",
-      "website": "https://www.gaetanosmarketanddeli.com/",
-      "google": {
-        "placeId": "ChIJyZtfvlR7k1QRl86r6TOOZko",
-        "rating": 4.8,
-        "count": 232,
-        "url": "https://maps.google.com/?cid=5361128760045981335&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-        "asOf": "2026-12-21",
-        "matchedName": "Gaetano's Market & Deli"
-      },
-      "section": "food"
-    },
-    {
-      "id": "audrey-long-ceramics-astoria-visual-arts",
-      "name": "Audrey Long Ceramics & Astoria Visual Arts",
-      "sections": [
-        "shopping"
-      ],
-      "review": "Audrey Long Ceramics and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
-      "status": "initial",
-      "posted": "2026-12-21",
-      "website": "https://www.facebook.com/audreylongceramics/"
+      }
     },
     {
       "id": "gezellig-seafood-and-euro-asian-grocery",
@@ -1352,6 +701,125 @@
       "website": "https://booksgodfathers.wixsite.com/godfathers-books"
     },
     {
+      "id": "hanthorns",
+      "name": "Hanthorn's",
+      "sections": [
+        "beer"
+      ],
+      "kind": "Pier 39",
+      "status": "unreviewed",
+      "address": "100 39th St",
+      "google": {
+        "placeId": "ChIJ2ew-SOl7k1QRicJRCe9Ema8",
+        "rating": 4.1,
+        "count": 79,
+        "url": "https://maps.google.com/?cid=12653220421518344841&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Hanthorn’s Public House"
+      }
+    },
+    {
+      "id": "himani",
+      "name": "Himani Indian Cuisine",
+      "sections": [
+        "food"
+      ],
+      "kind": "Indian · Nepalese",
+      "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well.",
+      "status": "reviewed",
+      "lastVisited": "2024-11-29",
+      "posted": "2024-11-29",
+      "website": "https://www.facebook.com/himaniindian/",
+      "google": {
+        "placeId": "ChIJrSN3L0p7k1QR4grIyl0N3No",
+        "rating": 4.2,
+        "count": 640,
+        "url": "https://maps.google.com/?cid=15770494691629861602&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Himani Indian Cuisine"
+      }
+    },
+    {
+      "id": "hurricane-rons",
+      "name": "Hurricane Ron's",
+      "sections": [
+        "food"
+      ],
+      "kind": "Seafood · Bar & grill",
+      "status": "unreviewed",
+      "address": "1335 Marine Dr",
+      "google": {
+        "placeId": "ChIJw6vAHet7k1QRC3EkKG-D2JI",
+        "rating": 4.1,
+        "count": 867,
+        "url": "https://maps.google.com/?cid=10581351837945065739&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Hurricane Ron's"
+      }
+    },
+    {
+      "id": "inferno",
+      "name": "Inferno Lounge",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Lounge · Waterfront",
+      "review": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!",
+      "status": "reviewed",
+      "lastVisited": "2026-10-03",
+      "posted": "2026-10-03",
+      "website": "https://www.facebook.com/Inferno-Lounge-1565865660367480/",
+      "google": {
+        "placeId": "ChIJaU3jikl7k1QRo-Mm7prshwY",
+        "rating": 4.5,
+        "count": 909,
+        "url": "https://maps.google.com/?cid=470604836248150947&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Inferno Lounge"
+      }
+    },
+    {
+      "id": "josie-s-flip-n-the-kitchen",
+      "name": "Josie's Flip'n the Kitchen",
+      "sections": [
+        "food"
+      ],
+      "review": "It shouldn't be a surprise to find good Filipino food in Astoria. OK, maybe it should, but I'm not complaining. Check her socials because she'll announce specials, then within a few hours she's sold out. The locals really have responded well and for good reason. Josie makes delicious food.",
+      "status": "reviewed",
+      "lastVisited": "2026-07-19",
+      "posted": "2026-07-19",
+      "website": "https://www.facebook.com/p/Josies-Flipn-the-Kitchn-61584454755642/",
+      "google": {
+        "placeId": "ChIJdfMhSwBlk1QRrYUwxS02UDc",
+        "rating": 4.8,
+        "count": 17,
+        "url": "https://maps.google.com/?cid=3985745240432608685&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Josie's Flip'n the Kitch'n"
+      }
+    },
+    {
+      "id": "labor-temple",
+      "name": "Labor Temple Diner & Bar",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Diner · Bar · Events",
+      "review": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
+      "status": "reviewed",
+      "lastVisited": "2026-11-29",
+      "posted": "2026-11-29",
+      "website": "https://labortemplebar.com/",
+      "google": {
+        "placeId": "ChIJg0KCr0t7k1QRN6cboxsqd_U",
+        "rating": 4.3,
+        "count": 783,
+        "url": "https://maps.google.com/?cid=17687652359709894455&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Labor Temple Diner & Bar"
+      }
+    },
+    {
       "id": "lonely-crab-records",
       "name": "Lonely Crab Records",
       "sections": [
@@ -1362,6 +830,100 @@
       "status": "initial",
       "posted": "2026-12-21",
       "website": "https://www.lonelycrabrecords.com/"
+    },
+    {
+      "id": "los-compas",
+      "name": "Taqueria Los Compas",
+      "sections": [
+        "food"
+      ],
+      "kind": "Food truck · Mexican",
+      "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give her a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?",
+      "status": "reviewed",
+      "lastVisited": "2026-12-12",
+      "posted": "2026-12-12",
+      "website": "https://www.facebook.com/taquerialoscompas22/",
+      "address": "432 W Marine Dr (Portway pod)",
+      "google": {
+        "placeId": "ChIJvXjm7i1lk1QRYaDi8WOorjA",
+        "rating": 4.6,
+        "count": 133,
+        "url": "https://maps.google.com/?cid=3507926306981584993&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Taqueria Los Compas LLC"
+      }
+    },
+    {
+      "id": "maskerade",
+      "name": "Masquerade",
+      "sections": [
+        "food"
+      ],
+      "kind": "Dinner & entertainment",
+      "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
+      "status": "reviewed",
+      "lastVisited": "2025-04-11",
+      "posted": "2025-04-11",
+      "website": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
+      "google": {
+        "placeId": "ChIJiWqgRo57k1QRYAdOsazWuE8",
+        "rating": 4.8,
+        "count": 24,
+        "url": "https://maps.google.com/?cid=5744577361908467552&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Masquerade food and drink"
+      }
+    },
+    {
+      "id": "merry-time",
+      "name": "Merry Time Bar and Grill",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Bar & grill · Arcade",
+      "review": "The largest cocktail bar in town with the broadest selection of food and drinks. Pool tables, multiple bars and an upstairs arcade all mean you have multiple options to hang out, enjoy a meal or a snack and get a drink. Their tater tots are exceptional.",
+      "status": "reviewed",
+      "lastVisited": "2025-02-17",
+      "posted": "2025-02-17",
+      "website": "http://www.merrytimebar.com/",
+      "google": {
+        "placeId": "ChIJSZRBLEp7k1QRgZPnUi4d9W0",
+        "rating": 4.3,
+        "count": 975,
+        "url": "https://maps.google.com/?cid=7923271204224865153&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Merry Time Bar and Grill"
+      }
+    },
+    {
+      "id": "montealban-mexican-restaurant",
+      "name": "MonteAlban Mexican Restaurant",
+      "sections": [
+        "food"
+      ],
+      "review": "This one is a unique offering in Astoria. They're specifically Oaxacan - not just generic \"Mexican.\" So you'll find their Oaxacan touch added to the home-made tortillas and mole, among other things. Delicious food and they're open all day, so you can get breakfast, lunch or dinner here!",
+      "status": "reviewed",
+      "lastVisited": "2026-05-10",
+      "posted": "2026-05-10",
+      "website": "https://montealbanmexicanrestaurantor.com/",
+      "google": {
+        "placeId": "ChIJr6fVO-57k1QRmUhV_u5WmBs",
+        "rating": 4.5,
+        "count": 290,
+        "url": "https://maps.google.com/?cid=1988434819953281177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Montealban Mexican Restaurant"
+      }
+    },
+    {
+      "id": "mos-chowder",
+      "name": "Mo's Chowder",
+      "sections": [
+        "skip"
+      ],
+      "review": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot.",
+      "status": "initial",
+      "posted": "2026-12-21"
     },
     {
       "id": "munktiki",
@@ -1376,6 +938,69 @@
       "website": "https://www.munktiki.com/"
     },
     {
+      "id": "nisas",
+      "name": "Nisa's",
+      "sections": [
+        "food"
+      ],
+      "kind": "Thai · Warrenton",
+      "review": "Best Thai. In Warrenton, just across the bridge.",
+      "status": "initial",
+      "posted": "2026-12-21",
+      "website": "https://www.facebook.com/nisasthaifood/",
+      "google": {
+        "placeId": "ChIJ0ce5aj9kk1QR8C0-letNv90",
+        "rating": 4.7,
+        "count": 815,
+        "url": "https://maps.google.com/?cid=15978575677150342640&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Nisa's Thai Kitchen"
+      }
+    },
+    {
+      "id": "obelisk",
+      "name": "Obelisk",
+      "sections": [
+        "beer"
+      ],
+      "kind": "Brewery",
+      "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
+      "status": "reviewed",
+      "lastVisited": "Regularly",
+      "posted": "2026-12-21",
+      "website": "https://obeliskbeer.com/landing/",
+      "photo": "/images/web/img-0522.jpg",
+      "google": {
+        "placeId": "ChIJgXkQ7VF7k1QRJfkLPr-EP4E",
+        "rating": 4.9,
+        "count": 113,
+        "url": "https://maps.google.com/?cid=9313308511340067109&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Obelisk Beer Co"
+      }
+    },
+    {
+      "id": "pacifick",
+      "name": "Pacifick Distillers",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Distillery · Bar",
+      "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
+      "status": "reviewed",
+      "lastVisited": "2026-08-20",
+      "posted": "2026-08-20",
+      "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/",
+      "google": {
+        "placeId": "ChIJDeH9EF97k1QR3JmRhKG_w0s",
+        "rating": 4.8,
+        "count": 29,
+        "url": "https://maps.google.com/?cid=5459417873737947612&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Pacifick Distillers"
+      }
+    },
+    {
       "id": "pats-pantry",
       "name": "Pat's Pantry",
       "sections": [
@@ -1388,6 +1013,89 @@
       "website": "https://patspantryastoria.com/"
     },
     {
+      "id": "pho-mekha",
+      "name": "Pho Mekha",
+      "sections": [
+        "food"
+      ],
+      "kind": "Vietnamese",
+      "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
+      "status": "reviewed",
+      "lastVisited": "Regularly",
+      "posted": "2026-12-21",
+      "website": "https://www.mekharestaurants.com/",
+      "google": {
+        "placeId": "ChIJQY5Cs_17k1QRO3DLB1-saM8",
+        "rating": 4.4,
+        "count": 230,
+        "url": "https://maps.google.com/?cid=14945384887581634619&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Mekha Astoria"
+      }
+    },
+    {
+      "id": "portway",
+      "name": "The Portway",
+      "sections": [
+        "food"
+      ],
+      "kind": "Tavern · Burgers",
+      "review": "Best burgers in town. Just celebrated its 100th birthday!",
+      "status": "initial",
+      "posted": "2026-12-21",
+      "website": "https://www.facebook.com/Astorias-Portway-48385185777/",
+      "google": {
+        "placeId": "ChIJdW4M1sdkk1QR3_GUxyyqA1w",
+        "rating": 4.4,
+        "count": 1130,
+        "url": "https://maps.google.com/?cid=6630330185723212255&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Portway Tavern",
+        "query": "Portway Tavern, Astoria, OR"
+      }
+    },
+    {
+      "id": "riverwalk-restaurant",
+      "name": "Riverwalk Restaurant",
+      "sections": [
+        "food"
+      ],
+      "review": "Classic American breakfast. Eggs, toast, and breakfast fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while I come across something that makes me expand my mental list of \"classics.\" This is one of them. If you haven't tried breakfast fried rice, you don't know what you're missing.",
+      "status": "reviewed",
+      "lastVisited": "2026-10-04",
+      "posted": "2026-10-04",
+      "website": "https://www.yelp.com/biz/riverwalk-breakfast-astoria",
+      "google": {
+        "placeId": "ChIJDyxhigF7k1QR9sXgjDRas7g",
+        "rating": 4.3,
+        "count": 346,
+        "url": "https://maps.google.com/?cid=13309080505558287862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Riverwalk Restaurant"
+      }
+    },
+    {
+      "id": "rusty-cup",
+      "name": "Rusty Cup",
+      "sections": [
+        "coffee"
+      ],
+      "kind": "Coffee",
+      "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
+      "status": "reviewed",
+      "lastVisited": "Regularly",
+      "posted": "2026-12-21",
+      "website": "https://www.rustycupastoria.com/",
+      "google": {
+        "placeId": "ChIJqz5wQ317k1QRDVCgYZGkuks",
+        "rating": 4.6,
+        "count": 251,
+        "url": "https://maps.google.com/?cid=5456854842827886605&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Rusty Cup"
+      }
+    },
+    {
       "id": "shift-wheeler",
       "name": "Shift+Wheeler",
       "sections": [
@@ -1398,52 +1106,228 @@
       "status": "initial",
       "posted": "2026-12-21",
       "website": "https://shiftwheeler.com/"
-    }
-  ],
-  "intros": {
-    "coffee": [
-      "Is it possible to have more than one favorite? Ok, there are plenty of coffee spots in Astoria. Most of them aren’t listed here. I’ll just say that if the coffee spot is listed here, then it’s one of my favorites. Whether that’s for the spectacular view, the superlative coffee, the attention to detail that goes into roasting or just the chill vibe. They’re all my favorites."
-    ],
-    "stay": [
-      "There’s really no shortage of places to stay in town, so instead of making this a comprehensive list, I’ll just give you the places that are representative of the Astoria experience. You can find the Holiday Inn Express, Hampton Inn, or other big-name chain hotels via Google. The spots that follow are something different, each in its own way..."
-    ],
-    "shopping": [
-      "So many nifty options. Shop local, people!"
-    ],
-    "more": [
-      "There's always more to experience in and around Astoria. If I couldn't figure out where that other experience fit, it ended up here."
-    ]
-  },
-  "skip": [
-    {
-      "id": "akres-on-the-pier",
-      "name": "Akres on the Pier",
-      "sections": [
-        "skip"
-      ],
-      "review": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly.",
-      "status": "initial",
-      "posted": "2026-12-21"
     },
     {
-      "id": "every-chinese-restaurant-in-town",
-      "name": "Every Chinese restaurant in town",
+      "id": "silver-salmon",
+      "name": "Silver Salmon Grille",
       "sections": [
-        "skip"
+        "food"
       ],
-      "review": "They all have bars with cheap drinks, but that's about all I can say.",
-      "status": "initial",
-      "posted": "2026-12-21"
+      "kind": "Seafood",
+      "status": "unreviewed",
+      "address": "1105 Commercial St",
+      "google": {
+        "placeId": "ChIJ-46vxUt7k1QR9MTbrzB_gYQ",
+        "rating": 4.4,
+        "count": 1945,
+        "url": "https://maps.google.com/?cid=9548052532087735540&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Silver Salmon Grille"
+      }
     },
     {
-      "id": "mos-chowder",
-      "name": "Mo's Chowder",
+      "id": "sleeper",
+      "name": "Sleeper Coffee",
       "sections": [
-        "skip"
+        "coffee"
       ],
-      "review": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot.",
+      "kind": "Coffee",
+      "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
       "status": "initial",
-      "posted": "2026-12-21"
+      "posted": "2026-12-21",
+      "website": "http://www.sleeper.coffee/",
+      "address": "1 12th St",
+      "google": {
+        "placeId": "ChIJR4RudFB7k1QReuGZgzcmNNI",
+        "rating": 4.8,
+        "count": 418,
+        "url": "https://maps.google.com/?cid=15146773466626777466&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Sleeper Coffee"
+      }
+    },
+    {
+      "id": "soon-yi",
+      "name": "Soon Yi Sushi",
+      "sections": [
+        "food"
+      ],
+      "kind": "Sushi",
+      "review": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!",
+      "status": "reviewed",
+      "lastVisited": "2026-12-19",
+      "posted": "2026-12-19",
+      "website": "https://www.soonyi.com/",
+      "google": {
+        "placeId": "ChIJa-vz15Zlk1QRl-cFEHiXWs0",
+        "rating": 4.7,
+        "count": 280,
+        "url": "https://maps.google.com/?cid=14797306067599878039&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Soon Yi Sushi"
+      }
+    },
+    {
+      "id": "south-bay-wild",
+      "name": "South Bay Wild Fish House",
+      "sections": [
+        "food"
+      ],
+      "kind": "Seafood",
+      "review": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
+      "status": "reviewed",
+      "lastVisited": "2026-06-04",
+      "posted": "2026-06-04",
+      "website": "https://www.southbaywild.net/",
+      "google": {
+        "placeId": "ChIJk-u-ZIx7k1QRy_Ov9AMl6z4",
+        "rating": 4.6,
+        "count": 1191,
+        "url": "https://maps.google.com/?cid=4533758148798837707&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "South Bay Wild Fish House"
+      }
+    },
+    {
+      "id": "stranded",
+      "name": "Stranded",
+      "sections": [
+        "food"
+      ],
+      "kind": "Breakfast · Brunch",
+      "review": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
+      "status": "reviewed",
+      "lastVisited": "2026-08-11",
+      "posted": "2026-08-11",
+      "website": "http://strandedinastoria.com/",
+      "address": "1410 Commercial St",
+      "google": {
+        "placeId": "ChIJVdQs9DF7k1QRKnQM_cTrG1w",
+        "rating": 4.6,
+        "count": 341,
+        "url": "https://maps.google.com/?cid=6637157707152127018&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Stranded"
+      }
+    },
+    {
+      "id": "surf2soul",
+      "name": "Surf2Soul",
+      "sections": [
+        "food"
+      ],
+      "kind": "Food truck · Southern",
+      "review": "Another local food truck without a web presence, but you can find 'em on the socials. Great southern influenced belly-warmers like shrimp and grits or chicken and waffles (sooo good!). Truly the nicest truck in the area.",
+      "status": "reviewed",
+      "lastVisited": "2026-02-11",
+      "posted": "2026-02-11",
+      "website": "https://www.instagram.com/surf2souloregon/",
+      "google": {
+        "placeId": "ChIJ8VbEEyB7k1QRe0Y4SqOKDZQ",
+        "rating": 5,
+        "count": 506,
+        "url": "https://maps.google.com/?cid=10668335526240077435&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Surf 2 Soul"
+      }
+    },
+    {
+      "id": "t-pauls",
+      "name": "T. Paul's Supper Club",
+      "sections": [
+        "food"
+      ],
+      "kind": "American · Supper club",
+      "status": "unreviewed",
+      "address": "360 12th St",
+      "google": {
+        "placeId": "ChIJEz_d4Et7k1QRKkra48f1MS4",
+        "rating": 4.5,
+        "count": 1014,
+        "url": "https://maps.google.com/?cid=3328711838473538090&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "T. Paul's Supper Club"
+      }
+    },
+    {
+      "id": "tackle-box",
+      "name": "Tackle Box Burrito",
+      "sections": [
+        "food"
+      ],
+      "kind": "Food cart · Breakfast burritos",
+      "review": "What's better than a burrito for breakfast? If it's Mitty's burrito from Tackle Box, then the answer is, \"Not much!\" This is the tiniest little truck. Blink and you'll miss it. Don't miss it though because he cooks his burritos fresh and he sells out early almost every day. Burritos are served from 7am to whenever he sells out (or 1pm) from Wednesday through Saturday. Get there early!",
+      "status": "reviewed",
+      "lastVisited": "2026-12-04",
+      "posted": "2026-12-04",
+      "website": "http://tackleboxburrito.com/",
+      "address": "The Lot, 11th & Duane",
+      "google": {
+        "placeId": "ChIJUcemFX5lk1QRWzhNNI6ZlHo",
+        "rating": 5,
+        "count": 54,
+        "url": "https://maps.google.com/?cid=8832853605222266971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Tackle Box Burrito"
+      }
+    },
+    {
+      "id": "the-desdemona-club",
+      "name": "The Desdemona Club",
+      "sections": [
+        "cocktails"
+      ],
+      "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!",
+      "status": "reviewed",
+      "lastVisited": "2026-12-15",
+      "posted": "2026-12-15",
+      "website": "https://www.yelp.com/biz/desdemona-club-astoria",
+      "google": {
+        "placeId": "ChIJpQ2ubEN7k1QRmuBYG1YgmLo",
+        "rating": 4.1,
+        "count": 233,
+        "url": "https://maps.google.com/?cid=13445532241712701594&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Desdemona Club"
+      }
+    },
+    {
+      "id": "the-knot",
+      "name": "The Knot",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Hotel bar (Bowline)",
+      "status": "unreviewed",
+      "address": "1 9th St",
+      "google": {
+        "placeId": "ChIJtaLp7EF7k1QRlXGbg8NdiXA",
+        "rating": 4.2,
+        "count": 132,
+        "url": "https://maps.google.com/?cid=8109115698365297045&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "The Knot"
+      }
+    },
+    {
+      "id": "the-triangle-tavern",
+      "name": "The Triangle Tavern",
+      "sections": [
+        "cocktails"
+      ],
+      "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
+      "status": "reviewed",
+      "lastVisited": "2026-09",
+      "posted": "2026-09",
+      "website": "https://www.facebook.com/triangletavernastoria/",
+      "google": {
+        "placeId": "ChIJ4S3bzstkk1QRvfLGmaKBUi8",
+        "rating": 4.2,
+        "count": 286,
+        "url": "https://maps.google.com/?cid=3409930403237524157&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Triangle Tavern"
+      }
     },
     {
       "id": "toro-sushi",
@@ -1454,6 +1338,108 @@
       "review": "Why does every sushi roll have to come with \"sauce\"?",
       "status": "initial",
       "posted": "2026-12-21"
+    },
+    {
+      "id": "tres-bros",
+      "name": "Tres Bros",
+      "sections": [
+        "food"
+      ],
+      "kind": "Nicaraguan",
+      "review": "A long-time local food truck just opened a brick-and-mortar location with the same fresh, delicious Nicaraguan cuisine that you can now sit down and eat in a classic old building on Commercial Street in downtown.",
+      "status": "reviewed",
+      "lastVisited": "2026-10-07",
+      "posted": "2026-10-07",
+      "website": "https://www.tresbrosnica.com/",
+      "google": {
+        "placeId": "ChIJIa3Oup9lk1QRX6rB7Ht5YRU",
+        "rating": 4.9,
+        "count": 730,
+        "url": "https://maps.google.com/?cid=1540646120697473631&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Tres Bro's Nicaraguan Seafood Grill"
+      }
+    },
+    {
+      "id": "vineside",
+      "name": "Vineside",
+      "sections": [
+        "wine"
+      ],
+      "kind": "Wine bar · Pier 39",
+      "review": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection.",
+      "status": "reviewed",
+      "lastVisited": "2025-11-11",
+      "posted": "2025-11-11",
+      "website": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
+      "google": {
+        "placeId": "ChIJmYNDNyuhlFQRIfWNfT08wlM",
+        "rating": 4.9,
+        "count": 64,
+        "url": "https://maps.google.com/?cid=6035452685427012897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Vineside Wine Bar"
+      }
+    },
+    {
+      "id": "winekraft",
+      "name": "WineKraft",
+      "sections": [
+        "wine"
+      ],
+      "kind": "Wine · Events",
+      "review": "This place has wine, but their real claim to fame is events. They typically host those \"paint while you drink\" evenings, which are apparently a lot of fun.",
+      "status": "reviewed",
+      "lastVisited": "2/29/2025",
+      "posted": "2026-12-21",
+      "website": "https://www.facebook.com/groups/202731363502392/",
+      "google": {
+        "placeId": "ChIJpX-VIUp7k1QRgV1zTBaYsyo",
+        "rating": 4.8,
+        "count": 169,
+        "url": "https://maps.google.com/?cid=3076970191963512193&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "WineKraft Wine Bar"
+      }
+    },
+    {
+      "id": "xanadu",
+      "name": "Xanadu",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Bar · Pinball",
+      "status": "unreviewed",
+      "address": "1104 Marine Dr",
+      "google": {
+        "placeId": "ChIJp8TG28J7k1QRmPGbIBsebzY",
+        "rating": 4.7,
+        "count": 264,
+        "url": "https://maps.google.com/?cid=3922386902323032472&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Xanadu Astoria"
+      }
+    },
+    {
+      "id": "yakimon",
+      "name": "Yakimon Izakaya",
+      "sections": [
+        "cocktails"
+      ],
+      "kind": "Japanese whisky · Bar within a bar",
+      "review": "If you've read this far, I'll let you in on a secret. There's a bar within a bar here. It's Inception-style weirdness, but it's also a treat. Yakimon Izakaya specializes in Japanese whisky. The bar is tucked away along the back wall, upstairs within Dead Man's Isle… and it's exceptional!",
+      "status": "reviewed",
+      "lastVisited": "2026-09-27",
+      "posted": "2026-09-27",
+      "website": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
+      "google": {
+        "placeId": "ChIJa83kGgB7k1QRGrw1vaEMZxs",
+        "rating": 5,
+        "count": 15,
+        "url": "https://maps.google.com/?cid=1974560850428935194&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Yakimon Izakaya"
+      }
     }
   ],
   "about": [
@@ -1466,78 +1452,88 @@
     "Remember that it rains here. A lot. And because this is such an accommodating little town, you should know that if you pick up a meal from one of the many fine food trucks or from a deli like Gaetano's or a walk-up like Busu, you can take your meal with you to any of the bars or brew pubs and sit down out of the rain to eat.",
     "In other words, just because it's raining doesn't mean you should restrict your food choices to restaurants with indoor seating."
   ],
-  "more": [
-    {
-      "heading": "Things to do"
-    },
-    {
-      "heading": "Scenic",
-      "sub": true,
-      "paragraphs": [
-        "The view from the [Astoria Column](https://astoriacolumn.org/) is spectacular. That's probably the best way to either begin or end your visit to town. Start from anywhere and go uphill. At some point, you'll see painted \"column\" icons on the street with arrows pointing the way. You can't miss them. Once you get there, even if you decide not to climb to the top of the column itself, the view is still spectacular. You owe it to yourself to take a look around.",
-        "The gift shop at the column is the best spot I know to pick up Astoria memorabilia - from books to posters to hoodies/t-shirts to stickers to keychains. And if you plan to climb to the top, you'll want to pick up a balsa airplane in the gift shop first. It's such a treat to toss your plane from the top and see how far it goes.",
-        "If you're just looking for the best view, start at the Column, but be sure to take a trip down the [Astoria Riverwalk](http://www.traillink.com/trail/astoria-riverwalk.aspx). During the summer, you can hop on [Old 300](http://www.old300.org/) (the Astoria Riverfront Trolley) for a dollar. Two dollars buys you unlimited hop-on/hop-off privileges for the day. The trip down the Riverwalk takes you past (in order), Fort George's Beer Pier, Pacifick Distillers, Astoria Brewing, Fede, Frite & Scoop, Astoria Nordic Heritage Park, Columbia River Maritime Museum and all the various things at Pier 39, including Coffee Girl, Athena, Ole Bob's, the Hanthorn Cannery Museum and Hanthorn's (bar and restaurant). If you'd rather walk, the Riverwalk is eminently walkable. A stroll from the West mooring basin at the West end of town to Pier 39 at the East end usually takes about an hour and a half.",
-        "If you take the ride on Old 300 from downtown, the last stop is at 39th street, but the Riverwalk keeps going. The walking path continues along the railroad trestles that extend out over sections of the river, and parallels the charming Alderbrook neighborhood of Astoria. The Riverwalk ends at the East end of Alderbrook, where you can circle around through Alderbrook and reconnect to another section of the Riverwalk. As you approach the East end, you'll see a peninsula extending North into the river. That's [Tongue Point](https://www.nps.gov/places/tongue-point.htm).",
-        "You can't walk due East, but if you could, you would run into quite a bit of infrastructure on Tongue Point. There's the [Coast Guard Station](https://www.pacificarea.uscg.mil/Portals/8/District_13/lib/doc/factsheet/sector_columbia_river.pdf), [Job Corps Center](https://tonguepoint.jobcorps.gov/), and the old [Naval Air Station](https://en.wikipedia.org/wiki/Naval_Air_Station_Tongue_Point), a historic construction site for submarines and ships during WWI. After WWII, the base was used as a naval mothball site for the Pacific Reserve Fleet and training station.",
-        "If walking isn't your thing, rent a bike - by the hour or for the day! [Bikes and Beyond](http://www.bikesandbeyond.com/), the local bike shop, can help you with friendly, skilled service - whether you're renting one of their bikes or you need help with yours."
-      ]
-    },
-    {
-      "heading": "Cultural",
-      "sub": true,
-      "paragraphs": [
-        "If you like museums, we have some world-class options: the [Columbia River Maritime Museum](http://www.crmm.org/) is truly exceptional. There's also the [Oregon Film Museum](https://astoriamuseums.org/explore/oregon-film-museum/), [Flavel House](https://astoriamuseums.org/explore/flavel-house-museum/), [Clatsop Heritage Museum](https://astoriamuseums.org/explore/heritage-museum/), [Hanthorn Cannery Museum](http://www.canneryworker.org/), and [Uppertown Firefighter's Museum](https://astoriamuseums.org/explore/uppertown-firefighters-museum/).",
-        "The [Garden of Surging Waves](http://www.astoriachineseheritage.org/) isn't a museum; it's a memorial to the Chinese people who made up such an amazing part of Astoria's history. Astoria's international cultural ties run deep. If you take the time, you can learn the history of Astorian [Sikhs](https://oregonencyclopedia.org/articles/east_indians_of_oregon_and_the_ghadar_party/), [Finns](https://oregonhistoryproject.org/articles/historical-records/finnish-socialist-club-picnic-astoria-1922/), [Swedes](https://astoriascanfest.com/history/), [Norwegians](https://astorianordicpark.org/heritage.html), and of course, the [Native American people](https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast) who were here long before this place was called Astoria. There's also a cute little [Nordic Heritage Park](https://astorianordicpark.org/index.html) on the waterfront.",
-        "The links above are only starting points. If you're interested in the various people who came together in this place that we call Astoria, be sure to visit the [Clatsop Heritage Museum](https://astoriamuseums.org/explore/heritage-museum/) or do a little Googling of your own. There are tons of surprises scattered all over town - memorials to cultures, individuals, and events.",
-        "Art galleries… Just typing that out makes me sweat a little, because there are so many great art galleries in Astoria that I just don't have time to write them all up. Sorry. One day I will get around to adding a comprehensive list of galleries here, but for now I'll just add this link to a [solid set](https://www.google.com/search?q=astoria+oregon+art+galleries) of Google search results. If you happen to be in town on the second Saturday of any given month, we have [Art Walk](https://www.astoriadowntown.com/art-walk), where all of the galleries in town host special shows and are open to everyone. It includes a map!",
-        "Finally, no discussion of culture in Astoria would be complete without a mention of the [Liberty Theater](https://libertyastoria.org/), a Renaissance-style theater built in the 1920s, following the [Great Fire of 1922](https://www.opb.org/article/2022/12/08/astoria-oregon-fire-1922-history-anniversary/). The Liberty was the symbol of Astoria's rebirth after the fire, but it fell into disrepair in later years, to be reborn yet again as the result of a major restoration effort in the mid-2000s. These days, the Liberty hosts everything from music to dance to comedy to dramatic events. There's always something going on there."
-      ]
-    },
-    {
-      "heading": "For the Kids",
-      "sub": true,
-      "paragraphs": [
-        "In general, Seaside is geared much more toward kids' entertainment than Astoria. All of the local scenic spots and museums are kid-friendly, but there are a couple of spots in town that are geared toward the younger crowd.",
-        "[Galactix](https://thegalactix.com/) and [Gizmo's](http://gizmosarcade.com/) are both classic arcades with a broad selection of classic video and pinball games. Both offer food and adult beverages."
-      ]
-    },
-    {
-      "heading": "More in the area",
-      "paragraphs": [
-        "Outside of town, there's more. I'm going to limit the options to within 30 minutes' drive. We have spectacular beaches, [Fort Clatsop](https://www.nps.gov/lewi/planyourvisit/fortclatsop.htm) (an old Lewis and Clark-era fort), [Fort Stevens State Park](https://oregonstateparks.org/index.cfm?do=parkPage.dsp_parkPage&parkId=129) (a decommissioned WWII artillery base) and [Fort Columbia](https://parks.state.wa.us/506/Fort-Columbia) at [Cape Disappointment State Park](https://parks.state.wa.us/486/Cape-Disappointment). While you're visiting Fort Stevens, you can also see the [wreck of the Peter Iredale](https://www.youtube.com/watch?v=jGdjPvFwY64).",
-        "If you like to hike, we have plenty of options in the area. There's the [Fort to Sea Trail](https://www.nps.gov/lewi/planyourvisit/forttosea.htm) that starts at Fort Clatsop and leads you - as you'd expect - to the sea (the ocean, actually). Then there's the iconic [Saddle Mountain](http://www.nwhiker.com/SaddleMtHikes.html) trail, one of the highest in the area; a 1603' gain in 5.5 miles. A little further south, there's a spectacular view from the trail up [Neahkahnie Mountain](https://www.oregonhikers.org/field_guide/Neahkahnie_Mountain_Loop_Hike). If you check the two hikes, you'll see that the gain is a little higher for Neahkahnie, but that's because the hike starts at the beach. Saddle Mountain's peak is higher, but your trek begins in the foothills.",
-        "Finally, there's a local outfit called [High Life Adventures](https://highlife-adventures.com/) that has a dozen ziplines through the trees just outside of town. They have another location at the South end of Seaside that features space for larger events along with a complex zipline course.",
-        "Plenty to do and see!"
-      ]
-    },
-    {
-      "heading": "Astorian Events",
-      "paragraphs": [
-        "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own [Astor Street Opry Company](https://astorstreetopry.org/)'s [*Shanghaied in Astoria*](https://en.wikipedia.org/wiki/Shanghaied_in_Astoria). Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
-        "Astoria hosts a few unique and interesting events throughout the year."
-      ],
-      "items": [
-        "[Astoria International Film Festival](https://astoriainternationalfilmfestival.com/) (Fall)",
-        "[Astoria Scandinavian Midsummer Festival](https://astoriascanfest.com/) (typically the middle of June)",
-        "[Astoria Crab, Seafood and Wine Festival](https://astoriacrabfest.com/) (April/May)",
-        "[Astoria Sunday Market](http://astoriasundaymarket.com/) (Sundays from Mother's Day to mid-October)",
-        "[Festival of Dark Arts](https://fortgeorgebrewery.com/festival-of-dark-arts/) (February)",
-        "[Lupulin Ecstasy](https://fortgeorgebrewery.com/visit/events/lupulinecstasy/) (June)",
-        "[Fisher Poets Gathering](http://www.fisherpoets.org/) (February)"
-      ]
-    },
-    {
-      "heading": "Astoria in the media",
-      "items": [
-        "The [local paper](https://www.dailyastorian.com/)",
-        "A really cool [video](https://www.youtube.com/watch?v=vBrsqawGojI)",
-        "A [podcast](https://soundcloud.com/smalltownamerica/astoria-new-york-invests-in-the-west)",
-        "A [short history of Astoria.](https://www.beachconnection.net/news/astoria_history_timeline.php)",
-        "Astoria, the book. The [new one](https://www.harpercollins.com/9780062218315/astoria/) (by Peter Stark) and the [old one](https://oregonencyclopedia.org/articles/astoria_washington_irvings_book/) (by Washington Irving).",
-        "Astoria voted one of the [Best Small Towns in America](https://familydestinationsguide.com/best-small-towns-in-america/)",
-        "TV shows from Oregon Public Broadcasting: [Astoria](https://watch.opb.org/video/oregon-experience-astoria/) and [Columbia River Bar Pilots](https://watch.opb.org/video/oregon-field-guide-columbia-river-bar-pilots/)",
-        "A unique local [radio show](https://shipreport.net/)."
-      ]
-    }
-  ]
+  "more": {
+    "heading": "More",
+    "publish": true,
+    "intro": [
+      "There's always more to experience in and around Astoria. If I couldn't figure out where that other experience fit, it ended up here."
+    ],
+    "pages": [
+      {
+        "heading": "Things to do",
+        "publish": true,
+        "sub": [
+          {
+            "heading": "Scenic",
+            "paragraphs": [
+              "The view from the [Astoria Column](https://astoriacolumn.org/) is spectacular. That's probably the best way to either begin or end your visit to town. Start from anywhere and go uphill. At some point, you'll see painted \"column\" icons on the street with arrows pointing the way. You can't miss them. Once you get there, even if you decide not to climb to the top of the column itself, the view is still spectacular. You owe it to yourself to take a look around.",
+              "The gift shop at the column is the best spot I know to pick up Astoria memorabilia - from books to posters to hoodies/t-shirts to stickers to keychains. And if you plan to climb to the top, you'll want to pick up a balsa airplane in the gift shop first. It's such a treat to toss your plane from the top and see how far it goes.",
+              "If you're just looking for the best view, start at the Column, but be sure to take a trip down the [Astoria Riverwalk](http://www.traillink.com/trail/astoria-riverwalk.aspx). During the summer, you can hop on [Old 300](http://www.old300.org/) (the Astoria Riverfront Trolley) for a dollar. Two dollars buys you unlimited hop-on/hop-off privileges for the day. The trip down the Riverwalk takes you past (in order), Fort George's Beer Pier, Pacifick Distillers, Astoria Brewing, Fede, Frite & Scoop, Astoria Nordic Heritage Park, Columbia River Maritime Museum and all the various things at Pier 39, including Coffee Girl, Athena, Ole Bob's, the Hanthorn Cannery Museum and Hanthorn's (bar and restaurant). If you'd rather walk, the Riverwalk is eminently walkable. A stroll from the West mooring basin at the West end of town to Pier 39 at the East end usually takes about an hour and a half.",
+              "If you take the ride on Old 300 from downtown, the last stop is at 39th street, but the Riverwalk keeps going. The walking path continues along the railroad trestles that extend out over sections of the river, and parallels the charming Alderbrook neighborhood of Astoria. The Riverwalk ends at the East end of Alderbrook, where you can circle around through Alderbrook and reconnect to another section of the Riverwalk. As you approach the East end, you'll see a peninsula extending North into the river. That's [Tongue Point](https://www.nps.gov/places/tongue-point.htm).",
+              "You can't walk due East, but if you could, you would run into quite a bit of infrastructure on Tongue Point. There's the [Coast Guard Station](https://www.pacificarea.uscg.mil/Portals/8/District_13/lib/doc/factsheet/sector_columbia_river.pdf), [Job Corps Center](https://tonguepoint.jobcorps.gov/), and the old [Naval Air Station](https://en.wikipedia.org/wiki/Naval_Air_Station_Tongue_Point), a historic construction site for submarines and ships during WWI. After WWII, the base was used as a naval mothball site for the Pacific Reserve Fleet and training station.",
+              "If walking isn't your thing, rent a bike - by the hour or for the day! [Bikes and Beyond](http://www.bikesandbeyond.com/), the local bike shop, can help you with friendly, skilled service - whether you're renting one of their bikes or you need help with yours."
+            ]
+          },
+          {
+            "heading": "Cultural",
+            "paragraphs": [
+              "If you like museums, we have some world-class options: the [Columbia River Maritime Museum](http://www.crmm.org/) is truly exceptional. There's also the [Oregon Film Museum](https://astoriamuseums.org/explore/oregon-film-museum/), [Flavel House](https://astoriamuseums.org/explore/flavel-house-museum/), [Clatsop Heritage Museum](https://astoriamuseums.org/explore/heritage-museum/), [Hanthorn Cannery Museum](http://www.canneryworker.org/), and [Uppertown Firefighter's Museum](https://astoriamuseums.org/explore/uppertown-firefighters-museum/).",
+              "The [Garden of Surging Waves](http://www.astoriachineseheritage.org/) isn't a museum; it's a memorial to the Chinese people who made up such an amazing part of Astoria's history. Astoria's international cultural ties run deep. If you take the time, you can learn the history of Astorian [Sikhs](https://oregonencyclopedia.org/articles/east_indians_of_oregon_and_the_ghadar_party/), [Finns](https://oregonhistoryproject.org/articles/historical-records/finnish-socialist-club-picnic-astoria-1922/), [Swedes](https://astoriascanfest.com/history/), [Norwegians](https://astorianordicpark.org/heritage.html), and of course, the [Native American people](https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast) who were here long before this place was called Astoria. There's also a cute little [Nordic Heritage Park](https://astorianordicpark.org/index.html) on the waterfront.",
+              "The links above are only starting points. If you're interested in the various people who came together in this place that we call Astoria, be sure to visit the [Clatsop Heritage Museum](https://astoriamuseums.org/explore/heritage-museum/) or do a little Googling of your own. There are tons of surprises scattered all over town - memorials to cultures, individuals, and events.",
+              "Art galleries… Just typing that out makes me sweat a little, because there are so many great art galleries in Astoria that I just don't have time to write them all up. Sorry. One day I will get around to adding a comprehensive list of galleries here, but for now I'll just add this link to a [solid set](https://www.google.com/search?q=astoria+oregon+art+galleries) of Google search results. If you happen to be in town on the second Saturday of any given month, we have [Art Walk](https://www.astoriadowntown.com/art-walk), where all of the galleries in town host special shows and are open to everyone. It includes a map!",
+              "Finally, no discussion of culture in Astoria would be complete without a mention of the [Liberty Theater](https://libertyastoria.org/), a Renaissance-style theater built in the 1920s, following the [Great Fire of 1922](https://www.opb.org/article/2022/12/08/astoria-oregon-fire-1922-history-anniversary/). The Liberty was the symbol of Astoria's rebirth after the fire, but it fell into disrepair in later years, to be reborn yet again as the result of a major restoration effort in the mid-2000s. These days, the Liberty hosts everything from music to dance to comedy to dramatic events. There's always something going on there."
+            ]
+          },
+          {
+            "heading": "For the Kids",
+            "paragraphs": [
+              "In general, Seaside is geared much more toward kids' entertainment than Astoria. All of the local scenic spots and museums are kid-friendly, but there are a couple of spots in town that are geared toward the younger crowd.",
+              "[Galactix](https://thegalactix.com/) and [Gizmo's](http://gizmosarcade.com/) are both classic arcades with a broad selection of classic video and pinball games. Both offer food and adult beverages."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "More in the area",
+        "paragraphs": [
+          "Outside of town, there's more. I'm going to limit the options to within 30 minutes' drive. We have spectacular beaches, [Fort Clatsop](https://www.nps.gov/lewi/planyourvisit/fortclatsop.htm) (an old Lewis and Clark-era fort), [Fort Stevens State Park](https://oregonstateparks.org/index.cfm?do=parkPage.dsp_parkPage&parkId=129) (a decommissioned WWII artillery base) and [Fort Columbia](https://parks.state.wa.us/506/Fort-Columbia) at [Cape Disappointment State Park](https://parks.state.wa.us/486/Cape-Disappointment). While you're visiting Fort Stevens, you can also see the [wreck of the Peter Iredale](https://www.youtube.com/watch?v=jGdjPvFwY64).",
+          "If you like to hike, we have plenty of options in the area. There's the [Fort to Sea Trail](https://www.nps.gov/lewi/planyourvisit/forttosea.htm) that starts at Fort Clatsop and leads you - as you'd expect - to the sea (the ocean, actually). Then there's the iconic [Saddle Mountain](http://www.nwhiker.com/SaddleMtHikes.html) trail, one of the highest in the area; a 1603' gain in 5.5 miles. A little further south, there's a spectacular view from the trail up [Neahkahnie Mountain](https://www.oregonhikers.org/field_guide/Neahkahnie_Mountain_Loop_Hike). If you check the two hikes, you'll see that the gain is a little higher for Neahkahnie, but that's because the hike starts at the beach. Saddle Mountain's peak is higher, but your trek begins in the foothills.",
+          "Finally, there's a local outfit called [High Life Adventures](https://highlife-adventures.com/) that has a dozen ziplines through the trees just outside of town. They have another location at the South end of Seaside that features space for larger events along with a complex zipline course.",
+          "Plenty to do and see!"
+        ],
+        "publish": true
+      },
+      {
+        "heading": "Astorian Events",
+        "paragraphs": [
+          "For the historical-minded folks who just want to learn a little about local history with a dash of entertainment, you can learn more about [crimping](https://en.wikipedia.org/wiki/Shanghaiing) (aka [Shanghaiing](https://en.wikipedia.org/wiki/Shanghaiing)) in a couple of fun ways while you're here. First, one of the longest-running plays in North America is our very own [Astor Street Opry Company](https://astorstreetopry.org/)'s [*Shanghaied in Astoria*](https://en.wikipedia.org/wiki/Shanghaied_in_Astoria). Second is an up close and personal tour of the [Astoria Underground](https://www.oldastoria.com/underground.php).",
+          "Astoria hosts a few unique and interesting events throughout the year."
+        ],
+        "items": [
+          "[Astoria International Film Festival](https://astoriainternationalfilmfestival.com/) (Fall)",
+          "[Astoria Scandinavian Midsummer Festival](https://astoriascanfest.com/) (typically the middle of June)",
+          "[Astoria Crab, Seafood and Wine Festival](https://astoriacrabfest.com/) (April/May)",
+          "[Astoria Sunday Market](http://astoriasundaymarket.com/) (Sundays from Mother's Day to mid-October)",
+          "[Festival of Dark Arts](https://fortgeorgebrewery.com/festival-of-dark-arts/) (February)",
+          "[Lupulin Ecstasy](https://fortgeorgebrewery.com/visit/events/lupulinecstasy/) (June)",
+          "[Fisher Poets Gathering](http://www.fisherpoets.org/) (February)"
+        ],
+        "publish": true
+      },
+      {
+        "heading": "Astoria in the media",
+        "items": [
+          "The [local paper](https://www.dailyastorian.com/)",
+          "A really cool [video](https://www.youtube.com/watch?v=vBrsqawGojI)",
+          "A [podcast](https://soundcloud.com/smalltownamerica/astoria-new-york-invests-in-the-west)",
+          "A [short history of Astoria.](https://www.beachconnection.net/news/astoria_history_timeline.php)",
+          "Astoria, the book. The [new one](https://www.harpercollins.com/9780062218315/astoria/) (by Peter Stark) and the [old one](https://oregonencyclopedia.org/articles/astoria_washington_irvings_book/) (by Washington Irving).",
+          "Astoria voted one of the [Best Small Towns in America](https://familydestinationsguide.com/best-small-towns-in-america/)",
+          "TV shows from Oregon Public Broadcasting: [Astoria](https://watch.opb.org/video/oregon-experience-astoria/) and [Columbia River Bar Pilots](https://watch.opb.org/video/oregon-field-guide-columbia-river-bar-pilots/)",
+          "A unique local [radio show](https://shipreport.net/)."
+        ],
+        "publish": true
+      }
+    ]
+  }
 }
