@@ -154,9 +154,9 @@
   // 3) Christmas also gets snow, a wreath on the Column and lights on the bridge.
   list.forEach(h => document.body.classList.add('holiday-' + h.id));
 
-  // 4) Tell visitors what's being celebrated.
+  // 4) Only when previewing (?holiday=…): say which holiday is shown. Visitors see names by hovering the icons.
   const line = document.getElementById('holidayLine');
-  if (line) {
+  if (line && forced) {
     const names = list.map(h => h.name);
     const joined = names.length < 3 ? names.join(' and ') : names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
     line.textContent = forced ? `Previewing decorations: ${joined}` : `Today's decorations: ${joined}`;
