@@ -1,6 +1,8 @@
 {
   "name": "The Knot",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Hotel bar (Bowline)",
   "website": "",
   "address": "1 9th St",

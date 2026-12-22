@@ -1,6 +1,8 @@
 {
   "name": "Surf2Soul",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Food truck · Southern",
   "website": "https://www.instagram.com/surf2souloregon/",
   "address": "",

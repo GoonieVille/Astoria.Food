@@ -1,6 +1,8 @@
 {
   "name": "The Chart Room",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Dive bar",
   "website": "https://www.facebook.com/profile.php/?id=100063738214692",
   "address": "1196 Marine Dr",

@@ -1,6 +1,8 @@
 {
   "name": "Blue Scorcher Bakery",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Bakery · Co-op café",
   "website": "http://www.bluescorcher.coop/",
   "last_visited": "2026-11-14",

@@ -1,6 +1,8 @@
 {
   "name": "WineKraft",
-  "section": "wine",
+  "sections": [
+    "wine"
+  ],
   "kind": "Wine · Events",
   "website": "https://www.facebook.com/groups/202731363502392/",
   "address": "",

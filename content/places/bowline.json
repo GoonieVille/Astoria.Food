@@ -1,6 +1,8 @@
 {
   "name": "Bowline Hotel",
-  "section": "stay",
+  "sections": [
+    "stay"
+  ],
   "kind": "Boutique hotel",
   "website": "https://bowlinehotel.com/",
   "address": "",

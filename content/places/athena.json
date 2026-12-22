@@ -1,6 +1,8 @@
 {
   "name": "Athena Mediterranean Kitchen",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Mediterranean",
   "website": "https://www.facebook.com/p/Athena-Mediterranean-Kitchen-61556890634429/",
   "address": "",

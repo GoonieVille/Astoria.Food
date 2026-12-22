@@ -1,6 +1,8 @@
 {
   "name": "Brut Wine Bar",
-  "section": "wine",
+  "sections": [
+    "wine"
+  ],
   "kind": "Wine bar",
   "website": "https://www.brutwineastoria.com/",
   "address": "",

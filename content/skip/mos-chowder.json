@@ -1,5 +1,8 @@
 {
   "name": "Mo's Chowder",
+  "sections": [
+    "skip"
+  ],
   "last_updated": "2026-12-21",
   "featured": false,
   "visits": [

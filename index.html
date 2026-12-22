@@ -234,7 +234,7 @@ const PREVIEW = false;
     const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId?`&destination_place_id=${g.placeId}`:''}`;
     const mapChip = `<a class="maplink" href="${esc(mapUrl)}" target="_blank" rel="noopener" title="Directions to ${esc(l.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>`;
     let ratings = mineChip + mapChip + ratingLink('google','Google',l.google,l);
-    if(l.section==='stay') ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
+    if((l.sections||[l.section]).includes('stay')) ratings += ratingLink('travelocity','Travelocity',l.travelocity,l);
     const photo = l.photo ? `<div class="photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}" loading="lazy" decoding="async"></div>` : '';
     return `<article class="card ${reviewed?'':'unreviewed'}">
       ${photo}<div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badge}</h3></div>
@@ -266,7 +266,7 @@ const PREVIEW = false;
     const about = document.getElementById('about');
     document.body.insertBefore(about, document.querySelector('footer'));   // keep About at the bottom
     const targets = [
-      ...data.sections.filter(s=>data.listings.some(l=>l.section===s.id && l.published!==false)).map(s=>[s.id,s.name]),
+      ...data.sections.filter(s=>data.listings.some(l=>(l.sections||[l.section]).includes(s.id) && l.published!==false)).map(s=>[s.id,s.name]),
       ...((data.skip||[]).length ? [['skip-list','Things to skip']] : []),
       ...((data.shopping||[]).length ? [['shopping','Shopping']] : []),
       ...((data.more||[]).length ? [['more','More']] : []),
@@ -279,7 +279,7 @@ const PREVIEW = false;
   function render(){
     const ql=q.toLowerCase();
     main.innerHTML = data.sections.map(s=>{
-      let items = data.listings.filter(l=>l.section===s.id && l.published!==false)
+      let items = data.listings.filter(l=>(l.sections||[l.section]).includes(s.id) && l.published!==false)
         .filter(l=> filter==='all' || (filter==='unreviewed' ? l.status==='unreviewed' : l.status!=='unreviewed'))
         .filter(l=> !ql || [l.name,l.kind,l.review,l.address].join(' ').toLowerCase().includes(ql));
       items.sort((a,b)=> (a.status==='unreviewed')-(b.status==='unreviewed') || (b.featured?1:0)-(a.featured?1:0) || a.name.localeCompare(b.name));

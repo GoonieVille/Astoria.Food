@@ -1,6 +1,8 @@
 {
   "name": "Fede Trattoria",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Italian",
   "website": "https://www.fedeastoria.com/",
   "address": "",

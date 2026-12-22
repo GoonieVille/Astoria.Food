@@ -1,6 +1,8 @@
 {
   "name": "Taqueria Los Compas",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Food truck · Mexican",
   "website": "https://www.facebook.com/taquerialoscompas22/",
   "address": "432 W Marine Dr (Portway pod)",

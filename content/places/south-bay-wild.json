@@ -1,6 +1,8 @@
 {
   "name": "South Bay Wild Fish House",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Seafood",
   "website": "https://www.southbaywild.net/",
   "address": "",

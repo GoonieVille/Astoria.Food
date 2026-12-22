@@ -1,6 +1,8 @@
 {
   "name": "Gaetano's",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Italian Deli · Market",
   "website": "https://www.gaetanosmarketanddeli.com/",
   "last_visited": "2026-11-20",

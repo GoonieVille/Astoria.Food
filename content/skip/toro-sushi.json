@@ -1,5 +1,8 @@
 {
   "name": "Toro Sushi",
+  "sections": [
+    "skip"
+  ],
   "kind": "",
   "website": "",
   "address": "",

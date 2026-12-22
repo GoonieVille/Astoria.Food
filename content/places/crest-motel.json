@@ -1,6 +1,8 @@
 {
   "name": "The Herondale Hotel",
-  "section": "stay",
+  "sections": [
+    "stay"
+  ],
   "kind": "Hotel (formerly the Crest Motel)",
   "website": "https://www.herondalehotel.com/",
   "last_updated": "2026-12-21",

@@ -1,6 +1,8 @@
 {
   "name": "Vineside",
-  "section": "wine",
+  "sections": [
+    "wine"
+  ],
   "kind": "Wine bar · Pier 39",
   "website": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
   "address": "",

@@ -1,6 +1,8 @@
 {
   "name": "Pacifick Distillers",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Distillery · Bar",
   "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/",
   "address": "",

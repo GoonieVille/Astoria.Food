@@ -1,6 +1,8 @@
 {
   "name": "Cannery Pier Hotel and Spa",
-  "section": "stay",
+  "sections": [
+    "stay"
+  ],
   "kind": "Hotel · Over the water",
   "website": "https://www.cannerypierhotel.com/",
   "address": "",

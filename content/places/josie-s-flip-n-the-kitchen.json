@@ -1,6 +1,8 @@
 {
   "name": "Josie's Flip'n the Kitchen",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "",
   "website": "https://www.facebook.com/p/Josies-Flipn-the-Kitchn-61584454755642/",
   "address": "",

@@ -1,6 +1,8 @@
 {
   "name": "Bucket Bites Pasties",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Food truck · Pasties",
   "website": "",
   "address": "490 W Marine Dr",

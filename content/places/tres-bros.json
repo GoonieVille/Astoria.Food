@@ -1,6 +1,8 @@
 {
   "name": "Tres Bros",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Nicaraguan",
   "website": "https://www.tresbrosnica.com/",
   "address": "",

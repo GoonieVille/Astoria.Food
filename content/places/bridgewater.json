@@ -1,6 +1,8 @@
 {
   "name": "Bridgewater Bistro",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Northwest · Waterfront",
   "website": "https://bridgewaterbistro.com/",
   "address": "",

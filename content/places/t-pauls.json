@@ -1,6 +1,8 @@
 {
   "name": "T. Paul's Supper Club",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "American · Supper club",
   "website": "",
   "address": "360 12th St",

@@ -1,6 +1,8 @@
 {
   "name": "Breakside",
-  "section": "beer",
+  "sections": [
+    "beer"
+  ],
   "kind": "",
   "website": "https://www.breakside.com/",
   "address": "",

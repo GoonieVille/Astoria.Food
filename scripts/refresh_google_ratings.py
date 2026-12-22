@@ -50,7 +50,7 @@ def main():
     data = json.loads(DATA.read_text()) if DATA.exists() else {}
     store = data.setdefault("places", {})
     changed = 0
-    paths = sorted((ROOT / "content" / "places").glob("*.json")) + sorted((ROOT / "content" / "shopping").glob("*.json"))
+    paths = [x for folder in ("places", "shopping", "skip") for x in sorted((ROOT / "content" / folder).glob("*.json"))]
     for path in paths:
         pid = path.stem
         l = json.loads(path.read_text())

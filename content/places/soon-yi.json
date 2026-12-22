@@ -1,6 +1,8 @@
 {
   "name": "Soon Yi Sushi",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Sushi",
   "website": "https://www.soonyi.com/",
   "address": "",

@@ -1,6 +1,8 @@
 {
   "name": "The Triangle Tavern",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "",
   "website": "https://www.facebook.com/triangletavernastoria/",
   "address": "",

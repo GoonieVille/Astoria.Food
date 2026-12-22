@@ -1,6 +1,8 @@
 {
   "name": "The Desdemona Club",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "",
   "website": "https://www.yelp.com/biz/desdemona-club-astoria",
   "address": "",

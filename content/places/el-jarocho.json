@@ -1,6 +1,8 @@
 {
   "name": "El Jarocho",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Mexican",
   "website": "https://m.facebook.com/eljarocho175/",
   "address": "",

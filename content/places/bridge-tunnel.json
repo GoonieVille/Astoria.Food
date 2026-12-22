@@ -1,6 +1,8 @@
 {
   "name": "Bridge & Tunnel Bottleshop",
-  "section": "beer",
+  "sections": [
+    "beer"
+  ],
   "kind": "Bottle shop · Taproom",
   "website": "https://www.facebook.com/beers4all/",
   "last_visited": "Regularly",

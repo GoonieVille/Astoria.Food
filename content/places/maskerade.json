@@ -1,6 +1,8 @@
 {
   "name": "Masquerade",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Dinner & entertainment",
   "website": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
   "address": "",

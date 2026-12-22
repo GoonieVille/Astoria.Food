@@ -1,6 +1,8 @@
 {
   "name": "Hurricane Ron's",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Seafood · Bar & grill",
   "website": "",
   "address": "1335 Marine Dr",

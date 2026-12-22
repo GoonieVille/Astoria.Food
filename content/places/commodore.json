@@ -1,6 +1,8 @@
 {
   "name": "Commodore Hotel",
-  "section": "stay",
+  "sections": [
+    "stay"
+  ],
   "kind": "Downtown hotel",
   "website": "https://commodorehotelastoria.com/",
   "address": "",

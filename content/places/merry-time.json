@@ -1,6 +1,8 @@
 {
   "name": "Merry Time Bar and Grill",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Bar & grill · Arcade",
   "website": "http://www.merrytimebar.com/",
   "address": "",

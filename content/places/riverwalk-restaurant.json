@@ -1,6 +1,8 @@
 {
   "name": "Riverwalk Restaurant",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "",
   "website": "https://www.yelp.com/biz/riverwalk-breakfast-astoria",
   "address": "",

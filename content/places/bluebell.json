@@ -1,6 +1,8 @@
 {
   "name": "Bluebell Bakeshop",
-  "section": "coffee",
+  "sections": [
+    "coffee"
+  ],
   "kind": "Bakery",
   "website": "",
   "address": "1184 Commercial St",

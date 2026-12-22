@@ -1,6 +1,8 @@
 {
   "name": "Norblad Hotel",
-  "section": "stay",
+  "sections": [
+    "stay"
+  ],
   "kind": "Budget hotel · Hostel-style",
   "website": "https://www.norbladhotel.com/",
   "address": "",

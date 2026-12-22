@@ -1,6 +1,8 @@
 {
   "name": "The Portway",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Tavern · Burgers",
   "website": "https://www.facebook.com/Astorias-Portway-48385185777/",
   "address": "",

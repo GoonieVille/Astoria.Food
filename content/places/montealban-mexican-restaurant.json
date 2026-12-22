@@ -1,6 +1,8 @@
 {
   "name": "MonteAlban Mexican Restaurant",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "",
   "website": "https://montealbanmexicanrestaurantor.com/",
   "address": "",

@@ -1,6 +1,8 @@
 {
   "name": "Sleeper Coffee",
-  "section": "coffee",
+  "sections": [
+    "coffee"
+  ],
   "kind": "Coffee",
   "website": "http://www.sleeper.coffee/",
   "address": "1 12th St",

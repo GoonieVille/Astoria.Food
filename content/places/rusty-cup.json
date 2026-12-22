@@ -1,6 +1,8 @@
 {
   "name": "Rusty Cup",
-  "section": "coffee",
+  "sections": [
+    "coffee"
+  ],
   "kind": "Coffee",
   "website": "https://www.rustycupastoria.com/",
   "address": "",

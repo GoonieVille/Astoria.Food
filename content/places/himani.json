@@ -1,6 +1,8 @@
 {
   "name": "Himani Indian Cuisine",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Indian · Nepalese",
   "website": "https://www.facebook.com/himaniindian/",
   "address": "",

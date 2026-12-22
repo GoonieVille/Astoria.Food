@@ -1,6 +1,8 @@
 {
   "name": "The Bowpicker",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Fish & chips · Walk-up",
   "website": "https://bowpicker.com/",
   "last_visited": "2026-03-11",

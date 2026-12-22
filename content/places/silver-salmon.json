@@ -1,6 +1,8 @@
 {
   "name": "Silver Salmon Grille",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Seafood",
   "website": "",
   "address": "1105 Commercial St",

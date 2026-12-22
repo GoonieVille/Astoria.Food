@@ -1,6 +1,8 @@
 {
   "name": "Labor Temple Diner & Bar",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Diner · Bar · Events",
   "website": "https://labortemplebar.com/",
   "address": "",

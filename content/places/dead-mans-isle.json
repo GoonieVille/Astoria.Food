@@ -1,6 +1,8 @@
 {
   "name": "Dead Man's Isle",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Tiki bar",
   "website": "https://www.deadmansisle.com/",
   "address": "",

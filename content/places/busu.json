@@ -1,6 +1,8 @@
 {
   "name": "Busu",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Japanese",
   "website": "https://www.instagram.com/busu_astoria/?hl=en",
   "address": "",

@@ -1,6 +1,8 @@
 {
   "name": "Yakimon Izakaya",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Japanese whisky · Bar within a bar",
   "website": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
   "last_visited": "2026-09-27",

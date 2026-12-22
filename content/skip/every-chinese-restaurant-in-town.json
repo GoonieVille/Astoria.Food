@@ -1,5 +1,8 @@
 {
   "name": "Every Chinese restaurant in town",
+  "sections": [
+    "skip"
+  ],
   "kind": "",
   "website": "",
   "address": "",

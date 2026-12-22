@@ -1,6 +1,8 @@
 {
   "name": "Astoria Brewing Company",
-  "section": "beer",
+  "sections": [
+    "beer"
+  ],
   "kind": "Brewpub",
   "website": "https://www.facebook.com/astoriabrewingco/",
   "address": "144 11th St",

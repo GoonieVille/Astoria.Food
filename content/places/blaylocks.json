@@ -1,6 +1,8 @@
 {
   "name": "Blaylock's Whiskey Bar",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Whiskey · Small plates",
   "website": "https://www.facebook.com/Blaylockswhiskeybar/",
   "address": "",

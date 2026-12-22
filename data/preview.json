@@ -34,6 +34,9 @@
     {
       "id": "almas",
       "name": "Alma's Mexican Cuisine",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Food truck · Mexican",
       "review": "A tiny truck with a lot of heart, Alma's is a family operation that manages to bring us better Mexican food than any of the dozen other trucks or sit-down restaurants in town. In typical truck fashion, it's walk-up with no seating. Just wander over and pick something from the pictorial menu on the side of the truck. You won't be disappointed.",
@@ -60,6 +63,9 @@
     {
       "id": "astoria-brewing",
       "name": "Astoria Brewing Company",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "kind": "Brewpub",
       "review": "The OG Astoria brewery. These guys have been around for ages. They have a great riverfront location and good food. The beer menu changes regularly, but some of the classics stick around.",
@@ -80,6 +86,9 @@
     {
       "id": "astoria-coffee-co",
       "name": "Astoria Coffee Company",
+      "sections": [
+        "coffee"
+      ],
       "section": "coffee",
       "kind": "Coffee roaster",
       "review": "These folks roast their beans in-house. Until recently, that was all done on a massive steampunk roaster in the middle of the building. I don't know if it's going to come back to life, but right now they're roasting a few blocks away in an even bigger roaster! Even if you're not into coffee, this is the best place in town for tea and for a lot of Astoria memorabilia. If you're into the Goonies, this place was featured in the movie and it's only a few blocks from the Goonies house.",
@@ -100,6 +109,9 @@
     {
       "id": "astoria-coffee-house",
       "name": "Astoria Coffee House & Bistro",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Bistro · Coffee",
       "status": "unreviewed",
@@ -116,6 +128,9 @@
     {
       "id": "athena",
       "name": "Athena Mediterranean Kitchen",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Mediterranean",
       "review": "Originally a food truck, these folks did such a great job it was inevitable they'd find a location where folks could sit down and enjoy a bigger meal. They're now inside of Pier 39. The menu includes Middle Eastern classics like shawarma, falafel, hummus, dolmas and of course baklava.",
@@ -135,6 +150,9 @@
     {
       "id": "blaylocks",
       "name": "Blaylock's Whiskey Bar",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Whiskey · Small plates",
       "review": "While they have a proper whiskey selection, they also do great craft cocktails and have a very nice menu of small plates; cheese and charcuterie of course, but also smoked salmon, roasted veggies, and other tasty bites. Hours are unpredictable, so check before you head over… Fortunately, there are plenty of other options within stumbling distance.",
@@ -154,6 +172,9 @@
     {
       "id": "blue-scorcher",
       "name": "Blue Scorcher Bakery",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Bakery · Co-op café",
       "review": "More than just a business, the Scorcher is a co-op. In other words, the workers are owners and everyone plays a part in running the show. The bread is baked fresh daily with love, so be sure to come by early or risk missing something delicious that might have sold out. Worth noting: they only do bagels on Mondays.",
@@ -173,6 +194,9 @@
     {
       "id": "bluebell",
       "name": "Bluebell Bakeshop",
+      "sections": [
+        "coffee"
+      ],
       "section": "coffee",
       "kind": "Bakery",
       "status": "unreviewed",
@@ -189,6 +213,9 @@
     {
       "id": "bowline",
       "name": "Bowline Hotel",
+      "sections": [
+        "stay"
+      ],
       "section": "stay",
       "kind": "Boutique hotel",
       "review": "It's pronounced \"bo lin\" like proper mariners would pronounce the name of the knot. A contender for the new high end boutique hotel in town. They also have a very nice bar called - of course - The Knot.",
@@ -207,6 +234,9 @@
     {
       "id": "bowpicker",
       "name": "The Bowpicker",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Fish & chips · Walk-up",
       "review": "An iconic local fish and chips spot. They make only two things: fish… and chips - from an old boat. In summertime, the line for fish and chips will extend a city block or more. The fish is albacore tuna, and it's cooked perfectly. It's very different from classic English fish and chips (cod or haddock), but it's sooo good.",
@@ -226,6 +256,9 @@
     {
       "id": "breakside",
       "name": "Breakside",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "review": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar.",
       "status": "reviewed",
@@ -244,6 +277,9 @@
     {
       "id": "bridge-tunnel",
       "name": "Bridge & Tunnel Bottleshop",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "kind": "Bottle shop · Taproom",
       "review": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
@@ -273,6 +309,9 @@
     {
       "id": "bridgewater",
       "name": "Bridgewater Bistro",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Northwest · Waterfront",
       "review": "Not only do they have great food, but the view is spectacular. It's one of the few options not right in the center of town, but everything in Astoria is in walking distance, so don't sweat it!",
@@ -292,6 +331,9 @@
     {
       "id": "brut",
       "name": "Brut Wine Bar",
+      "sections": [
+        "wine"
+      ],
       "section": "wine",
       "kind": "Wine bar",
       "review": "For such a tiny spot, this place manages to cram in a great selection of really good wine. Obviously tradeoffs must be made in order to fit such a small space, but the owner does a wonderful job of not only keeping the selections fresh, but offering something for all tastes. Brut also offers a rotating selection of interesting food accompaniments for your tasting. You'll often find that local restaurants partner with Brut to create unique pairings to go with their menu.",
@@ -311,6 +353,9 @@
     {
       "id": "bucket-bites",
       "name": "Bucket Bites Pasties",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Food truck · Pasties",
       "status": "unreviewed",
@@ -327,6 +372,9 @@
     {
       "id": "buoy",
       "name": "Buoy Beer",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "kind": "Brewery",
       "review": "These folks make beer in classic German/Czech style. Normally I would recommend you visit them in the brewery where 8th street hits the river, but their riverfront building collapsed into the river, so they have a new presence at 13th and Duane.",
@@ -346,6 +394,9 @@
     {
       "id": "busu",
       "name": "Busu",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Japanese",
       "review": "A literal hole in the wall, Busu started out as walk-up Japanese food. These days, chef Kenzo has started alternating between sit-down dinners (reservations recommended) and the occasional pop-up that harkens back to Busu's walk-up origins. Kenzo focuses on locally-sourced food, often foraging his own mushrooms or seafood. Highly recommended.",
@@ -365,6 +416,9 @@
     {
       "id": "cannery-pier",
       "name": "Cannery Pier Hotel and Spa",
+      "sections": [
+        "stay"
+      ],
       "section": "stay",
       "kind": "Hotel · Over the water",
       "review": "At the top of the list, the Cannery Pier is an experience. It sits out over the water and all of the rooms have epic views with spa tubs. It's also the most expensive spot in town, but that's because there's nothing else like it.",
@@ -383,6 +437,9 @@
     {
       "id": "chart-room",
       "name": "The Chart Room",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Dive bar",
       "review": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars.",
@@ -403,6 +460,9 @@
     {
       "id": "coffee-girl",
       "name": "Coffee Girl",
+      "sections": [
+        "coffee"
+      ],
       "section": "coffee",
       "kind": "Coffee · Pier 39",
       "review": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast.",
@@ -422,6 +482,9 @@
     {
       "id": "commodore",
       "name": "Commodore Hotel",
+      "sections": [
+        "stay"
+      ],
       "section": "stay",
       "kind": "Downtown hotel",
       "review": "A cute spot in the heart of downtown. It's actually the same building as Stranded (see above).",
@@ -440,6 +503,9 @@
     {
       "id": "crest-motel",
       "name": "The Herondale Hotel",
+      "sections": [
+        "stay"
+      ],
       "section": "stay",
       "kind": "Hotel (formerly the Crest Motel)",
       "review": "This *was* a classic American roadside motel with epic views. The views haven't changed, but the hotel sure has! The new owners spent a lot of time (and assuredly money too) modernizing it. I haven't stayed there, but I've been through the property and it looks great!",
@@ -458,6 +524,9 @@
     {
       "id": "daphne",
       "name": "Restaurant Daphne",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Farm to table",
       "review": "This place is - hands down - the best restaurant in town. The farm to table trend finally caught up with Astoria in the most spectacular way. Everything is fresh, local, and delicious. The menu changes regularly to incorporate the latest fresh local ingredients. It's always a treat! Check out their Instagram for drool-worthy content. Reservations recommended.",
@@ -479,6 +548,9 @@
     {
       "id": "dead-mans-isle",
       "name": "Dead Man's Isle",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Tiki bar",
       "review": "You'll swear you stepped through a portal from the Pacific Northwest to the South Pacific. They have a great selection of signature Tiki cocktails, each served in its own special Tiki mug. And the food is definitely better than your average bar fare.",
@@ -498,6 +570,9 @@
     {
       "id": "el-jarocho",
       "name": "El Jarocho",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Mexican",
       "review": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi.",
@@ -517,6 +592,9 @@
     {
       "id": "fede",
       "name": "Fede Trattoria",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Italian",
       "review": "Traditional Italian cuisine. They focus on the essentials of classic Italian recipes and they do it very well. Prices are a little higher than average in town, but I can't complain at all about the value.",
@@ -536,6 +614,9 @@
     {
       "id": "fort-george",
       "name": "Fort George",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "kind": "Brewery · Pizza",
       "review": "Three different bars with multiple taps in each. The upstairs has a wood-fired pizza oven and the best view. The main pub is cozy, but always crowded: it'll definitely be packed on the weekend. The food and beer choices are different at each bar, so if you don't find what you like when you walk in, try wandering around! They're also family-friendly and they have music on Sunday nights.",
@@ -555,6 +636,9 @@
     {
       "id": "frite-scoop",
       "name": "Frite & Scoop",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Belgian fries · Ice cream",
       "review": "French fries (Belgian, actually) and ice cream are a surprisingly good combo. They're both good, but if I had to pick just one, it'd be the ice cream. Bonus points for the fact that it's all made on site! You'll find new flavors all the time.",
@@ -574,6 +658,9 @@
     {
       "id": "gaetanos",
       "name": "Gaetano's",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Italian Deli · Market",
       "review": "This deli belongs in the list with my favorite restaurants in town. In fact, this is a good time to point out that the entire neighborhood around Gaetano's is packed with great choices for food and drink. The sandwiches here are excellent and they have a nice deli case with salads, cold cuts, cheeses and multiple options for noshing.",
@@ -593,6 +680,9 @@
     {
       "id": "hanthorns",
       "name": "Hanthorn's",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "kind": "Pier 39",
       "status": "unreviewed",
@@ -609,6 +699,9 @@
     {
       "id": "himani",
       "name": "Himani Indian Cuisine",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Indian · Nepalese",
       "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well.",
@@ -628,6 +721,9 @@
     {
       "id": "hotel-elliott",
       "name": "Hotel Elliott",
+      "sections": [
+        "stay"
+      ],
       "section": "stay",
       "kind": "Historic hotel",
       "review": "The Elliott was renovated not long ago and they did a lovely job. The rooms are nicely appointed and packed with modern features like heated floors, in-room fireplaces, and great beds.",
@@ -646,6 +742,9 @@
     {
       "id": "hurricane-rons",
       "name": "Hurricane Ron's",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Seafood · Bar & grill",
       "status": "unreviewed",
@@ -662,6 +761,9 @@
     {
       "id": "inferno",
       "name": "Inferno Lounge",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Lounge · Waterfront",
       "review": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!",
@@ -681,6 +783,9 @@
     {
       "id": "josie-s-flip-n-the-kitchen",
       "name": "Josie's Flip'n the Kitchen",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "review": "It shouldn't be a surprise to find good Filipino food in Astoria. OK, maybe it should, but I'm not complaining. Check her socials because she'll announce specials, then within a few hours she's sold out. The locals really have responded well and for good reason. Josie makes delicious food.",
       "status": "reviewed",
@@ -699,6 +804,9 @@
     {
       "id": "labor-temple",
       "name": "Labor Temple Diner & Bar",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Diner · Bar · Events",
       "review": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
@@ -718,6 +826,9 @@
     {
       "id": "los-compas",
       "name": "Taqueria Los Compas",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Food truck · Mexican",
       "review": "Remember when I said that Alma's beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give her a run for that title. I'd say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?",
@@ -738,6 +849,9 @@
     {
       "id": "maskerade",
       "name": "Masquerade",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Dinner & entertainment",
       "review": "Masquerade is a cozy spot for dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see a review of something delicious (or not) at Masquerade, just be aware that you might have to pick something else when you visit.",
@@ -757,6 +871,9 @@
     {
       "id": "merry-time",
       "name": "Merry Time Bar and Grill",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Bar & grill · Arcade",
       "review": "The largest cocktail bar in town with the broadest selection of food and drinks. Pool tables, multiple bars and an upstairs arcade all mean you have multiple options to hang out, enjoy a meal or a snack and get a drink. Their tater tots are exceptional.",
@@ -776,6 +893,9 @@
     {
       "id": "montealban-mexican-restaurant",
       "name": "MonteAlban Mexican Restaurant",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "review": "This one is a unique offering in Astoria. They're specifically Oaxacan - not just generic \"Mexican.\" So you'll find their Oaxacan touch added to the home-made tortillas and mole, among other things. Delicious food and they're open all day, so you can get breakfast, lunch or dinner here!",
       "status": "reviewed",
@@ -794,6 +914,9 @@
     {
       "id": "nisas",
       "name": "Nisa's",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Thai · Warrenton",
       "review": "Best Thai. In Warrenton, just across the bridge.",
@@ -812,6 +935,9 @@
     {
       "id": "norblad",
       "name": "Norblad Hotel",
+      "sections": [
+        "stay"
+      ],
       "section": "stay",
       "kind": "Budget hotel · Hostel-style",
       "review": "If you'd like to save a few pennies, but still stay in the heart of town, the Norblad is your spot. It's closer to a hostel than a hotel, so expect to see cyclists, backpackers, and other folks on a budget. It's a fun spot, but be sure to check your expectations first because you might have to share a bathroom.",
@@ -830,6 +956,9 @@
     {
       "id": "obelisk",
       "name": "Obelisk",
+      "sections": [
+        "beer"
+      ],
       "section": "beer",
       "kind": "Brewery",
       "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
@@ -860,6 +989,9 @@
     {
       "id": "pacifick",
       "name": "Pacifick Distillers",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Distillery · Bar",
       "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
@@ -879,6 +1011,9 @@
     {
       "id": "pho-mekha",
       "name": "Pho Mekha",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Vietnamese",
       "review": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
@@ -898,6 +1033,9 @@
     {
       "id": "portway",
       "name": "The Portway",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Tavern · Burgers",
       "review": "Best burgers in town. Just celebrated its 100th birthday!",
@@ -917,6 +1055,9 @@
     {
       "id": "riverwalk-restaurant",
       "name": "Riverwalk Restaurant",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "review": "Classic American breakfast. Eggs, toast, and breakfast fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while I come across something that makes me expand my mental list of \"classics.\" This is one of them. If you haven't tried breakfast fried rice, you don't know what you're missing.",
       "status": "reviewed",
@@ -935,6 +1076,9 @@
     {
       "id": "rusty-cup",
       "name": "Rusty Cup",
+      "sections": [
+        "coffee"
+      ],
       "section": "coffee",
       "kind": "Coffee",
       "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
@@ -954,6 +1098,9 @@
     {
       "id": "silver-salmon",
       "name": "Silver Salmon Grille",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Seafood",
       "status": "unreviewed",
@@ -970,6 +1117,9 @@
     {
       "id": "sleeper",
       "name": "Sleeper Coffee",
+      "sections": [
+        "coffee"
+      ],
       "section": "coffee",
       "kind": "Coffee",
       "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
@@ -999,6 +1149,9 @@
     {
       "id": "soon-yi",
       "name": "Soon Yi Sushi",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Sushi",
       "review": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!",
@@ -1018,6 +1171,9 @@
     {
       "id": "south-bay-wild",
       "name": "South Bay Wild Fish House",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Seafood",
       "review": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
@@ -1037,6 +1193,9 @@
     {
       "id": "stranded",
       "name": "Stranded",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Breakfast · Brunch",
       "review": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
@@ -1057,6 +1216,9 @@
     {
       "id": "surf2soul",
       "name": "Surf2Soul",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Food truck · Southern",
       "review": "Another local food truck without a web presence, but you can find 'em on the socials. Great southern influenced belly-warmers like shrimp and grits or chicken and waffles (sooo good!). Truly the nicest truck in the area.",
@@ -1076,6 +1238,9 @@
     {
       "id": "t-pauls",
       "name": "T. Paul's Supper Club",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "American · Supper club",
       "status": "unreviewed",
@@ -1092,6 +1257,9 @@
     {
       "id": "tackle-box",
       "name": "Tackle Box Burrito",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Food cart · Breakfast burritos",
       "review": "What's better than a burrito for breakfast? If it's Mitty's burrito from Tackle Box, then the answer is, \"Not much!\" This is the tiniest little truck. Blink and you'll miss it. Don't miss it though because he cooks his burritos fresh and he sells out early almost every day. Burritos are served from 7am to whenever he sells out (or 1pm) from Wednesday through Saturday. Get there early!",
@@ -1112,6 +1280,9 @@
     {
       "id": "the-desdemona-club",
       "name": "The Desdemona Club",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "review": "Known to locals as \"The Dirty D,\" the Desdemona Club is another Astoria fixture. They have pool tables, shuffleboard, and a unique and super-tasty taco Tuesday. Oh, and the drinks are great too!",
       "status": "reviewed",
@@ -1130,6 +1301,9 @@
     {
       "id": "the-knot",
       "name": "The Knot",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Hotel bar (Bowline)",
       "status": "unreviewed",
@@ -1146,6 +1320,9 @@
     {
       "id": "the-triangle-tavern",
       "name": "The Triangle Tavern",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "review": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
       "status": "reviewed",
@@ -1164,6 +1341,9 @@
     {
       "id": "tres-bros",
       "name": "Tres Bros",
+      "sections": [
+        "food"
+      ],
       "section": "food",
       "kind": "Nicaraguan",
       "review": "A long-time local food truck just opened a brick-and-mortar location with the same fresh, delicious Nicaraguan cuisine that you can now sit down and eat in a classic old building on Commercial Street in downtown.",
@@ -1183,6 +1363,9 @@
     {
       "id": "vineside",
       "name": "Vineside",
+      "sections": [
+        "wine"
+      ],
       "section": "wine",
       "kind": "Wine bar · Pier 39",
       "review": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection.",
@@ -1202,6 +1385,9 @@
     {
       "id": "winekraft",
       "name": "WineKraft",
+      "sections": [
+        "wine"
+      ],
       "section": "wine",
       "kind": "Wine · Events",
       "review": "This place has wine, but their real claim to fame is events. They typically host those \"paint while you drink\" evenings, which are apparently a lot of fun.",
@@ -1221,6 +1407,9 @@
     {
       "id": "xanadu",
       "name": "Xanadu",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Bar · Pinball",
       "status": "unreviewed",
@@ -1237,6 +1426,9 @@
     {
       "id": "yakimon",
       "name": "Yakimon Izakaya",
+      "sections": [
+        "cocktails"
+      ],
       "section": "cocktails",
       "kind": "Japanese whisky · Bar within a bar",
       "review": "If you've read this far, I'll let you in on a secret. There's a bar within a bar here. It's Inception-style weirdness, but it's also a treat. Yakimon Izakaya specializes in Japanese whisky. The bar is tucked away along the back wall, upstairs within Dead Man's Isle… and it's exceptional!",
@@ -1258,63 +1450,108 @@
     {
       "id": "audrey-long-ceramics-astoria-visual-arts",
       "name": "Audrey Long Ceramics & Astoria Visual Arts",
+      "sections": [
+        "shopping"
+      ],
       "review": "Audrey Long Ceramics and the [Astoria Visual Arts](https://www.astoriavisualarts.org/) gallery share a space at the West end of town - the best place to start your tour of shopping and art in Astoria.",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://www.facebook.com/audreylongceramics/"
     },
     {
       "id": "gaetanos-market-deli",
       "name": "Gaetano's Market & Deli",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Italian Deli",
       "review": "Gaetano's Market & Deli opened during quarantine, a gutsy move, but it turns out to have been such a blessing. They have great sandwiches, plenty of options for deli takeout and a serious charcuterie and pasta selection.",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://www.gaetanosmarketanddeli.com/"
     },
     {
       "id": "gezellig-seafood-and-euro-asian-grocery",
       "name": "Gezellig Seafood and Euro-Asian Grocery",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Market · International",
       "review": "Gezellig Seafood and Euro-Asian Grocery is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://www.instagram.com/gezelligseafoods/"
     },
     {
       "id": "gimres-shoes",
       "name": "Gimre's Shoes",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Shoes",
       "review": "Gimre's Shoes is over 125 years old and has been run by the same family that entire time. It's an incredible slice of history as well as a great little shoe store!",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "http://www.gimresshoesastoria.com/"
     },
     {
       "id": "godfathers-books-lucys-books",
       "name": "Godfather's Books & Lucy's Books",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Books",
       "review": "Godfather's Books and [Lucy's Books](http://www.lucys-books.com/) are both uniquely Astorian book stores. How many towns these days can say they have two locally-owned book stores that are still thriving?",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://booksgodfathers.wixsite.com/godfathers-books"
     },
     {
       "id": "lonely-crab-records",
       "name": "Lonely Crab Records",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Record Store · Vinyl",
       "review": "Vinyl is back, baby! Astoria has a great little shop where you can buy/sell/trade vinyl because every collector knows they could always use just one or two (…or three or four) more records.",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://www.lonelycrabrecords.com/"
     },
     {
       "id": "munktiki",
       "name": "Munktiki",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Ceramics",
       "review": "It was inevitable that a couple of guys making hand-crafted Tiki mugs would end up in Astoria. And now they've opened a Tiki bar next door (see Dead Man's Isle above)!",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://www.munktiki.com/"
     },
     {
       "id": "pats-pantry",
       "name": "Pat's Pantry",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Spices · Tea",
       "review": "Spices galore, teas, mixers and more. The new owners are always adding to the portfolio, expanding what you'd think is possible in a spice shop.",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://patspantryastoria.com/"
     },
     {
       "id": "shift-wheeler",
       "name": "Shift+Wheeler",
+      "sections": [
+        "shopping"
+      ],
       "kind": "Clothing · Bags",
       "review": "Shift+Wheeler makes body-positive clothes and gear. If you find something that's *almost* what you want, Becky and Nick will customize it for you. Go visit them!",
+      "status": "initial",
+      "posted": "2026-12-21",
       "website": "https://shiftwheeler.com/"
     }
   ],
@@ -1325,22 +1562,42 @@
     {
       "id": "akres-on-the-pier",
       "name": "Akres on the Pier",
-      "review": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly."
+      "sections": [
+        "skip"
+      ],
+      "review": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly.",
+      "status": "initial",
+      "posted": "2026-12-21"
     },
     {
       "id": "every-chinese-restaurant-in-town",
       "name": "Every Chinese restaurant in town",
-      "review": "They all have bars with cheap drinks, but that's about all I can say."
+      "sections": [
+        "skip"
+      ],
+      "review": "They all have bars with cheap drinks, but that's about all I can say.",
+      "status": "initial",
+      "posted": "2026-12-21"
     },
     {
       "id": "mos-chowder",
       "name": "Mo's Chowder",
-      "review": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot."
+      "sections": [
+        "skip"
+      ],
+      "review": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot.",
+      "status": "initial",
+      "posted": "2026-12-21"
     },
     {
       "id": "toro-sushi",
       "name": "Toro Sushi",
-      "review": "Why does every sushi roll have to come with \"sauce\"?"
+      "sections": [
+        "skip"
+      ],
+      "review": "Why does every sushi roll have to come with \"sauce\"?",
+      "status": "initial",
+      "posted": "2026-12-21"
     }
   ],
   "about": [

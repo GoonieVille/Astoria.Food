@@ -1,5 +1,8 @@
 {
   "name": "Gimre's Shoes",
+  "sections": [
+    "shopping"
+  ],
   "kind": "Shoes",
   "website": "http://www.gimresshoesastoria.com/",
   "last_updated": "2026-12-21",

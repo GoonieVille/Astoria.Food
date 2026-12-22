@@ -1,6 +1,8 @@
 {
   "name": "Frite & Scoop",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Belgian fries · Ice cream",
   "website": "https://www.friteandscoop.com/",
   "address": "",

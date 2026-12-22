@@ -1,6 +1,8 @@
 {
   "name": "Alma's Mexican Cuisine",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Food truck · Mexican",
   "website": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
   "featured": false,

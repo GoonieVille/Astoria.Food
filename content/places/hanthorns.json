@@ -1,6 +1,8 @@
 {
   "name": "Hanthorn's",
-  "section": "beer",
+  "sections": [
+    "beer"
+  ],
   "kind": "Pier 39",
   "website": "",
   "address": "100 39th St",

@@ -1,6 +1,8 @@
 {
   "name": "Restaurant Daphne",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Farm to table",
   "website": "https://www.instagram.com/restaurant.daphne",
   "address": "125 9th St",

@@ -1,6 +1,8 @@
 {
   "name": "Hotel Elliott",
-  "section": "stay",
+  "sections": [
+    "stay"
+  ],
   "kind": "Historic hotel",
   "website": "https://hotelelliott.com/",
   "address": "",

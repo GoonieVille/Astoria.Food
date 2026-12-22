@@ -1,6 +1,8 @@
 {
   "name": "Fort George",
-  "section": "beer",
+  "sections": [
+    "beer"
+  ],
   "kind": "Brewery · Pizza",
   "website": "http://www.fortgeorgebrewery.com/",
   "address": "",

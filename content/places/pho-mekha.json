@@ -1,6 +1,8 @@
 {
   "name": "Pho Mekha",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Vietnamese",
   "website": "https://www.mekharestaurants.com/",
   "address": "",

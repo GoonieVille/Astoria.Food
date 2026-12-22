@@ -1,6 +1,8 @@
 {
   "name": "Stranded",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Breakfast · Brunch",
   "website": "http://strandedinastoria.com/",
   "address": "1410 Commercial St",

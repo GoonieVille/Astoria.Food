@@ -92,7 +92,7 @@ content:
   view:
     fields:
     - name
-    - section
+    - sections
     - last_visited
     - last_updated
     primary: name
@@ -113,11 +113,14 @@ content:
     label: Name
     type: string
     required: true
-  - name: section
-    label: Section
+  - name: sections
+    label: Sections
     type: select
     required: true
+    description: Where this entry shows on the site. Pick one or more, e.g. Food + Shopping.
     options: &id002
+      multiple: true
+      min: 1
       values:
       - label: Food
         value: food
@@ -131,6 +134,10 @@ content:
         value: cocktails
       - label: Places to Stay
         value: stay
+      - label: Shopping
+        value: shopping
+      - label: Things to skip
+        value: skip
   - &id003
     name: kind
     label: Kind
@@ -173,8 +180,9 @@ content:
     description: Featured places sort to the top of their section.
   - name: visits
     label: Visits
-    description: One entry per visit. The site shows the one you added most recently. A place with no visits shows as "Not
-      yet reviewed".
+    description: One entry per visit. The site shows the one you added most recently. In Food, Coffee, Beer, Wine, Cocktails
+      and Places to Stay an entry shows in full; in Shopping it shows the photo, description, Directions and Google; in Things
+      to skip only the name, kind, photo and review.
     type: object
     list: &id011
       collapsible: true
@@ -262,6 +270,7 @@ content:
   view:
     fields:
     - name
+    - sections
     - last_updated
     primary: name
     sort:
@@ -275,12 +284,12 @@ content:
       order: asc
   fields:
   - *id001
-  - name: section
-    label: Section
+  - name: sections
+    label: Sections
     type: select
-    required: false
+    required: true
+    description: Where this entry shows on the site. Pick one or more, e.g. Food + Shopping.
     options: *id002
-    description: Optional.
   - *id003
   - *id004
   - *id005
@@ -291,8 +300,9 @@ content:
   - *id010
   - name: visits
     label: Visits
-    description: 'Tracked like Places. Only the name, kind, photo and the newest visit''s Review show on the site for now;
-      dates, ratings, address, Google and directions are kept but not shown. Links in the Review: [link text](https://example.com).'
+    description: One entry per visit. The site shows the one you added most recently. In Food, Coffee, Beer, Wine, Cocktails
+      and Places to Stay an entry shows in full; in Shopping it shows the photo, description, Directions and Google; in Things
+      to skip only the name, kind, photo and review.
     type: object
     list: *id011
     fields: *id012
@@ -306,6 +316,7 @@ content:
   view:
     fields:
     - name
+    - sections
     - last_updated
     primary: name
     sort:
@@ -319,12 +330,12 @@ content:
       order: asc
   fields:
   - *id001
-  - name: section
-    label: Section
+  - name: sections
+    label: Sections
     type: select
-    required: false
+    required: true
+    description: Where this entry shows on the site. Pick one or more, e.g. Food + Shopping.
     options: *id002
-    description: Optional.
   - *id003
   - *id004
   - *id005
@@ -335,8 +346,9 @@ content:
   - *id010
   - name: visits
     label: Visits
-    description: 'Tracked like Places. On the site, shops show the name, kind, photo, the newest visit''s Review, Directions
-      and Google rating; dates and your ratings are kept but not shown. Links in the Review: [link text](https://example.com).'
+    description: One entry per visit. The site shows the one you added most recently. In Food, Coffee, Beer, Wine, Cocktails
+      and Places to Stay an entry shows in full; in Shopping it shows the photo, description, Directions and Google; in Things
+      to skip only the name, kind, photo and review.
     type: object
     list: *id011
     fields: *id012

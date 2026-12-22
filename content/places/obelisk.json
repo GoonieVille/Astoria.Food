@@ -1,6 +1,8 @@
 {
   "name": "Obelisk",
-  "section": "beer",
+  "sections": [
+    "beer"
+  ],
   "kind": "Brewery",
   "website": "https://obeliskbeer.com/landing/",
   "photo": "/images/places/img-0522.jpeg",

@@ -1,6 +1,8 @@
 {
   "name": "Tackle Box Burrito",
-  "section": "food",
+  "sections": [
+    "food"
+  ],
   "kind": "Food cart · Breakfast burritos",
   "website": "http://tackleboxburrito.com/",
   "address": "The Lot, 11th & Duane",

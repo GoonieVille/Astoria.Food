@@ -1,6 +1,8 @@
 {
   "name": "Coffee Girl",
-  "section": "coffee",
+  "sections": [
+    "coffee"
+  ],
   "kind": "Coffee · Pier 39",
   "website": "http://www.thecoffeegirl.com/",
   "address": "",

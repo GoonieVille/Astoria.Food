@@ -1,6 +1,8 @@
 {
   "name": "Inferno Lounge",
-  "section": "cocktails",
+  "sections": [
+    "cocktails"
+  ],
   "kind": "Lounge · Waterfront",
   "website": "https://www.facebook.com/Inferno-Lounge-1565865660367480/",
   "address": "",
