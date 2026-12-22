@@ -43,8 +43,8 @@ content:
   fields:
   - name: sections
     label: Sections
-    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open its settings. Renaming
-      a section updates the Sections picker on every listing within a minute or two.
+    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open its settings. Renaming a section updates
+      the Sections picker on every listing within a minute or two.
     type: object
     list:
       collapsible:
@@ -189,8 +189,8 @@ content:
     description: Featured places sort to the top of their section.
   - name: visits
     label: Visits
-    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set per section on the
-      "Sections on the site" page.
+    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set per section on the "Sections on the site"
+      page.
     type: object
     list:
       collapsible:
@@ -344,11 +344,12 @@ content:
   - name: enabled
     label: Show holiday decorations
     type: boolean
-    description: Master switch. Off = no decorations on any day. See every holiday with its next dates and a preview link at https://astoria.food/holidays.html
+    description: Master switch. Off = no decorations on any day. **[Preview any holiday](https://astoria.food/holidays.html)** — every holiday with its next dates
+      and a one-click preview.
   - name: holidays
     label: Holidays
     type: object
-    description: Click one to edit; add a new one at the bottom. Which date fields matter depends on "Date rule".
+    description: '**[Preview any holiday](https://astoria.food/holidays.html)** — opens a list of every holiday with a Preview button for each.'
     list:
       collapsible:
         collapsed: true
@@ -358,16 +359,10 @@ content:
       label: Name
       type: string
       required: true
-      description: 'Shown to visitors in "Today''s decorations: …"'
+      description: 'Shown to visitors in "Today''s decorations: …" [Preview any holiday](https://astoria.food/holidays.html) (opens in a new tab).'
     - name: show
       label: Decorate for this holiday
       type: boolean
-    - name: preview
-      label: Preview link
-      type: string
-      readonly: true
-      description: 'Filled in automatically a minute or two after you save. Open it to see this holiday''s decorations on the home page today.
-        All holidays: https://astoria.food/holidays.html'
     - name: when
       label: Date rule
       type: select
