@@ -274,7 +274,25 @@ def block(b):
     return out
 
 
+def holiday_links():
+    """Give each holiday in content/holidays.json a preview link (shown read-only in Pages CMS)."""
+    path = p("content/holidays.json")
+    cfg = load(path)
+    if not cfg:
+        return False
+    changed = False
+    for h in cfg.get("holidays") or []:
+        s = re.sub(r"[^a-z0-9]+", "-", re.sub(r"['’]", "", (h.get("name") or "").lower().replace("&", "and"))).strip("-")
+        url = f"https://astoria.food/?holiday={s}" if s else ""
+        if h.get("preview") != url:
+            h["preview"] = url
+            changed = True
+    return dump(path, cfg) if changed else False
+
+
 def main():
+    if holiday_links():
+        print("updated holiday preview links")
     header = load(p("content/header.json"), {}) or {}
     google = (load(p("data/google.json"), {}) or {}).get("places", {})
     secs = load_sections()

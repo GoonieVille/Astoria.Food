@@ -344,7 +344,7 @@ content:
   - name: enabled
     label: Show holiday decorations
     type: boolean
-    description: Master switch. Off = no decorations on any day.
+    description: Master switch. Off = no decorations on any day. See every holiday with its next dates and a preview link at https://astoria.food/holidays.html
   - name: holidays
     label: Holidays
     type: object
@@ -362,6 +362,12 @@ content:
     - name: show
       label: Decorate for this holiday
       type: boolean
+    - name: preview
+      label: Preview link
+      type: string
+      readonly: true
+      description: 'Filled in automatically a minute or two after you save. Open it to see this holiday''s decorations on the home page today.
+        All holidays: https://astoria.food/holidays.html'
     - name: when
       label: Date rule
       type: select

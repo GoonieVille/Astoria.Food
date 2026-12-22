@@ -12,7 +12,8 @@
         "#c9a227"
       ],
       "month": 1,
-      "day": 1
+      "day": 1,
+      "preview": "https://astoria.food/?holiday=new-years-day"
     },
     {
       "name": "Martin Luther King Jr. Day",
@@ -23,7 +24,8 @@
       "month": 1,
       "weekday": "mon",
       "nth": "3",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=martin-luther-king-jr-day"
     },
     {
       "name": "Lunar New Year",
@@ -44,7 +46,8 @@
         "2033-01-31",
         "2034-02-19",
         "2035-02-08"
-      ]
+      ],
+      "preview": "https://astoria.food/?holiday=lunar-new-year"
     },
     {
       "name": "Valentine's Day",
@@ -57,7 +60,8 @@
         "#f2f7f6"
       ],
       "month": 2,
-      "day": 14
+      "day": 14,
+      "preview": "https://astoria.food/?holiday=valentines-day"
     },
     {
       "name": "Presidents' Day",
@@ -72,7 +76,8 @@
       "month": 2,
       "weekday": "mon",
       "nth": "3",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=presidents-day"
     },
     {
       "name": "Mardi Gras",
@@ -86,7 +91,8 @@
       ],
       "offset": -47,
       "days_before": 3,
-      "days_after": 1
+      "days_after": 1,
+      "preview": "https://astoria.food/?holiday=mardi-gras"
     },
     {
       "name": "Ramadan",
@@ -105,7 +111,8 @@
         "2030-12-26",
         "2031-12-15"
       ],
-      "length": 30
+      "length": 30,
+      "preview": "https://astoria.food/?holiday=ramadan"
     },
     {
       "name": "St. Patrick's Day",
@@ -118,7 +125,8 @@
         "#f2c230"
       ],
       "month": 3,
-      "day": 17
+      "day": 17,
+      "preview": "https://astoria.food/?holiday=st-patricks-day"
     },
     {
       "name": "First day of spring (equinox)",
@@ -129,7 +137,8 @@
         "#f6c1d0",
         "#c8f0c0"
       ],
-      "season": "spring"
+      "season": "spring",
+      "preview": "https://astoria.food/?holiday=first-day-of-spring-equinox"
     },
     {
       "name": "Holi",
@@ -150,7 +159,8 @@
         "2030-03-20",
         "2031-03-09",
         "2032-03-27"
-      ]
+      ],
+      "preview": "https://astoria.food/?holiday=holi"
     },
     {
       "name": "Easter",
@@ -165,7 +175,8 @@
       ],
       "offset": 0,
       "days_before": 3,
-      "days_after": 1
+      "days_after": 1,
+      "preview": "https://astoria.food/?holiday=easter"
     },
     {
       "name": "National Pet Day",
@@ -177,7 +188,8 @@
         "#d9822b"
       ],
       "month": 4,
-      "day": 11
+      "day": 11,
+      "preview": "https://astoria.food/?holiday=national-pet-day"
     },
     {
       "name": "Arbor Day",
@@ -191,7 +203,8 @@
       "month": 4,
       "weekday": "fri",
       "nth": "last",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=arbor-day"
     },
     {
       "name": "May Day",
@@ -205,7 +218,8 @@
         "#b5e3f5"
       ],
       "month": 5,
-      "day": 1
+      "day": 1,
+      "preview": "https://astoria.food/?holiday=may-day"
     },
     {
       "name": "Mother's Day",
@@ -220,7 +234,8 @@
       "month": 5,
       "weekday": "sun",
       "nth": "2",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=mothers-day"
     },
     {
       "name": "Memorial Day",
@@ -231,7 +246,8 @@
       "month": 5,
       "weekday": "mon",
       "nth": "last",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=memorial-day"
     },
     {
       "name": "Father's Day",
@@ -246,7 +262,8 @@
       "month": 6,
       "weekday": "sun",
       "nth": "3",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=fathers-day"
     },
     {
       "name": "Juneteenth",
@@ -259,7 +276,8 @@
         "#4a7fdf"
       ],
       "month": 6,
-      "day": 19
+      "day": 19,
+      "preview": "https://astoria.food/?holiday=juneteenth"
     },
     {
       "name": "First day of summer (solstice)",
@@ -270,7 +288,8 @@
         "#f2c230",
         "#ff9800"
       ],
-      "season": "summer"
+      "season": "summer",
+      "preview": "https://astoria.food/?holiday=first-day-of-summer-solstice"
     },
     {
       "name": "Independence Day",
@@ -283,7 +302,8 @@
         "#4a7fdf"
       ],
       "month": 7,
-      "day": 4
+      "day": 4,
+      "preview": "https://astoria.food/?holiday=independence-day"
     },
     {
       "name": "Bastille Day",
@@ -296,7 +316,8 @@
         "#e23b3b"
       ],
       "month": 7,
-      "day": 14
+      "day": 14,
+      "preview": "https://astoria.food/?holiday=bastille-day"
     },
     {
       "name": "Labor Day",
@@ -310,7 +331,8 @@
       "month": 9,
       "weekday": "mon",
       "nth": "1",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=labor-day"
     },
     {
       "name": "Grandparents' Day",
@@ -324,7 +346,8 @@
       "month": 9,
       "weekday": "mon",
       "nth": "1",
-      "offset": 6
+      "offset": 6,
+      "preview": "https://astoria.food/?holiday=grandparents-day"
     },
     {
       "name": "September 11 (Patriot Day)",
@@ -333,7 +356,8 @@
       "icon": "halfstaff",
       "colors": [],
       "month": 9,
-      "day": 11
+      "day": 11,
+      "preview": "https://astoria.food/?holiday=september-11-patriot-day"
     },
     {
       "name": "Talk Like a Pirate Day",
@@ -345,7 +369,8 @@
         "#f2f7f6"
       ],
       "month": 9,
-      "day": 19
+      "day": 19,
+      "preview": "https://astoria.food/?holiday=talk-like-a-pirate-day"
     },
     {
       "name": "First day of fall (equinox)",
@@ -357,7 +382,8 @@
         "#a0522d",
         "#f2c230"
       ],
-      "season": "fall"
+      "season": "fall",
+      "preview": "https://astoria.food/?holiday=first-day-of-fall-equinox"
     },
     {
       "name": "Yom Kippur",
@@ -371,7 +397,8 @@
         "2029-09-19",
         "2030-10-07",
         "2031-09-27"
-      ]
+      ],
+      "preview": "https://astoria.food/?holiday=yom-kippur"
     },
     {
       "name": "Columbus Day / Indigenous Peoples' Day",
@@ -382,7 +409,8 @@
       "month": 10,
       "weekday": "mon",
       "nth": "2",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=columbus-day-indigenous-peoples-day"
     },
     {
       "name": "Global Cat Day",
@@ -394,7 +422,8 @@
         "#2c3e50"
       ],
       "month": 10,
-      "day": 16
+      "day": 16,
+      "preview": "https://astoria.food/?holiday=global-cat-day"
     },
     {
       "name": "Diwali",
@@ -416,7 +445,8 @@
         "2033-10-22",
         "2034-11-10",
         "2035-10-30"
-      ]
+      ],
+      "preview": "https://astoria.food/?holiday=diwali"
     },
     {
       "name": "Halloween",
@@ -431,7 +461,8 @@
       "month": 10,
       "day": 31,
       "days_before": 3,
-      "days_after": 1
+      "days_after": 1,
+      "preview": "https://astoria.food/?holiday=halloween"
     },
     {
       "name": "All Saints' Day",
@@ -440,7 +471,8 @@
       "icon": "candle",
       "colors": [],
       "month": 11,
-      "day": 1
+      "day": 1,
+      "preview": "https://astoria.food/?holiday=all-saints-day"
     },
     {
       "name": "Movember",
@@ -448,7 +480,8 @@
       "when": "month",
       "icon": "mustache",
       "colors": [],
-      "month": 11
+      "month": 11,
+      "preview": "https://astoria.food/?holiday=movember"
     },
     {
       "name": "All Souls' Day",
@@ -457,7 +490,8 @@
       "icon": "candle",
       "colors": [],
       "month": 11,
-      "day": 2
+      "day": 2,
+      "preview": "https://astoria.food/?holiday=all-souls-day"
     },
     {
       "name": "Guy Fawkes Night",
@@ -469,7 +503,8 @@
         "#f2c230"
       ],
       "month": 11,
-      "day": 5
+      "day": 5,
+      "preview": "https://astoria.food/?holiday=guy-fawkes-night"
     },
     {
       "name": "Veterans Day",
@@ -478,7 +513,8 @@
       "icon": "flag",
       "colors": [],
       "month": 11,
-      "day": 11
+      "day": 11,
+      "preview": "https://astoria.food/?holiday=veterans-day"
     },
     {
       "name": "Thanksgiving",
@@ -495,7 +531,8 @@
       "nth": "4",
       "offset": 0,
       "days_before": 3,
-      "days_after": 1
+      "days_after": 1,
+      "preview": "https://astoria.food/?holiday=thanksgiving"
     },
     {
       "name": "Buy Nothing Day",
@@ -506,7 +543,8 @@
       "month": 11,
       "weekday": "thu",
       "nth": "4",
-      "offset": 1
+      "offset": 1,
+      "preview": "https://astoria.food/?holiday=buy-nothing-day"
     },
     {
       "name": "Pearl Harbor Remembrance Day",
@@ -515,7 +553,8 @@
       "icon": "halfstaff",
       "colors": [],
       "month": 12,
-      "day": 7
+      "day": 7,
+      "preview": "https://astoria.food/?holiday=pearl-harbor-remembrance-day"
     },
     {
       "name": "Ugly Christmas Sweater Day",
@@ -530,7 +569,8 @@
       "month": 12,
       "weekday": "fri",
       "nth": "3",
-      "offset": 0
+      "offset": 0,
+      "preview": "https://astoria.food/?holiday=ugly-christmas-sweater-day"
     },
     {
       "name": "First day of winter (solstice)",
@@ -541,7 +581,8 @@
         "#b5e3f5",
         "#f2f7f6"
       ],
-      "season": "winter"
+      "season": "winter",
+      "preview": "https://astoria.food/?holiday=first-day-of-winter-solstice"
     },
     {
       "name": "Christmas",
@@ -558,7 +599,8 @@
       "day": 25,
       "days_before": 3,
       "days_after": 1,
-      "extras": "christmas"
+      "extras": "christmas",
+      "preview": "https://astoria.food/?holiday=christmas"
     }
   ]
 }

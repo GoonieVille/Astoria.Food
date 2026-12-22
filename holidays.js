@@ -110,14 +110,20 @@
   };
 
   // ---------- render ----------
+  const slug = name => String(name || '').toLowerCase().replace(/['’]/g, '').replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  // For the holidays overview page (holidays.html).
+  window.astoriaHolidays = { rangesFor, icons: () => ICONS, slug, iso, pacificToday };
+  if (document.body && document.body.dataset.page === 'holidays') return;
+
   const params = new URLSearchParams(location.search);
-  if (params.get('holiday') === 'off') return;
+  const forced = params.get('holiday');          // ?holiday=<name> previews one holiday on any day; ?holiday=off hides all
+  if (forced === 'off') return;
   fetch('content/holidays.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(cfg => {
-    if (!cfg || cfg.enabled === false) return;
+    if (!cfg || (cfg.enabled === false && !forced)) return;
     const today = params.get('date') && /^\d{4}-\d\d-\d\d$/.test(params.get('date')) ? params.get('date') : pacificToday();
     const year = +today.slice(0, 4);
-    const list = (cfg.holidays || []).filter(h => h.show !== false && h.name)
-      .filter(h => [year - 1, year, year + 1].some(y => rangesFor(h, y).some(([s, e]) => iso(s) <= today && today <= iso(e))))
+    const list = (cfg.holidays || []).filter(h => h.name && (forced ? slug(h.name) === forced : h.show !== false))
+      .filter(h => forced || [year - 1, year, year + 1].some(y => rangesFor(h, y).some(([s, e]) => iso(s) <= today && today <= iso(e))))
       .map((h, i) => ({ id: (h.extras && h.extras !== 'none' ? h.extras : 'h' + i), name: h.name, icon: h.icon, colors: (h.colors || []).filter(c => /^#?[0-9a-f]{3,8}$/i.test(String(c).trim())).map(c => (c.trim()[0] === '#' ? '' : '#') + c.trim()) }))
       .map(h => ({ ...h, colors: h.colors.length ? h.colors : null }));
     if (list.length) decorate(list);
@@ -153,7 +159,7 @@
   if (line) {
     const names = list.map(h => h.name);
     const joined = names.length < 3 ? names.join(' and ') : names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
-    line.textContent = `Today's decorations: ${joined}`;
+    line.textContent = forced ? `Previewing decorations: ${joined}` : `Today's decorations: ${joined}`;
     line.hidden = false;
   }
   }

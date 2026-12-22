@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday decorations — Astoria.food</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#0c1f24);--ink:light-dark(#13262b,#e9f1ef);--muted:light-dark(#55676b,#9fb3b1);--line:light-dark(#d5dfdd,#24414a);--card:light-dark(#fff,#122b31);--river:#0f5560;--buoy:#f2c230}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Work Sans",system-ui,sans-serif}
+  header{background:var(--river);color:#f2f7f6;padding:28px 20px}
+  h1{font:800 2.6rem/1 "Big Shoulders Display","Arial Narrow",sans-serif;margin:0}
+  header p{margin:8px 0 0;color:#d6e7e5;max-width:70ch}
+  header a{color:#fff}
+  main{max-width:1000px;margin:0 auto;padding:20px}
+  .status{margin:0 0 16px;font-weight:600}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+  th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  tr:last-child td{border-bottom:0}
+  .ico{width:44px;height:44px;background:var(--river);border-radius:10px;display:block}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:3px;border:1px solid rgba(0,0,0,.2);vertical-align:middle}
+  .off{color:var(--muted)}
+  .pill{font-size:.75rem;padding:2px 8px;border-radius:999px;background:var(--line)}
+  .now{background:var(--buoy);color:#13262b}
+  a.go{font-weight:600;color:light-dark(var(--river),#8fd3dc);white-space:nowrap}
+  @media(max-width:700px){ th:nth-child(4),td:nth-child(4){display:none} }
+</style>
+<script src="holidays.js" defer></script>
+</head>
+<body data-page="holidays">
+<header>
+  <h1>Holiday decorations</h1>
+  <p>Every holiday in Pages CMS → Holidays, with its next dates. "Preview" opens the home page wearing that holiday's decorations, whatever today's date is. <a href="/">Back to astoria.food</a></p>
+</header>
+<main>
+  <p class="status" id="status">Loading…</p>
+  <table><thead><tr><th></th><th>Holiday</th><th>Next decorations</th><th>Lights</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<script>
+addEventListener('DOMContentLoaded', async () => {
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const H = window.astoriaHolidays;
+  let cfg;
+  try { cfg = await (await fetch('content/holidays.json', {cache:'no-cache'})).json(); }
+  catch(e){ document.getElementById('status').textContent = "The holiday list didn't load. Try again."; return; }
+  const today = H.pacificToday(), y = +today.slice(0,4), icons = H.icons();
+  const fmt = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'});
+  document.getElementById('status').textContent = cfg.enabled === false
+    ? 'Decorations are switched OFF for the whole site (Holidays → "Show holiday decorations").'
+    : 'Decorations are switched on for the site.';
+  const rows = (cfg.holidays || []).filter(h => h.name).map(h => {
+    const ranges = [y-1, y, y+1, y+2].flatMap(yy => H.rangesFor(h, yy)).map(([s,e]) => [H.iso(s), H.iso(e)]).filter(([,e]) => e >= today).sort();
+    const next = ranges[0];
+    const when = !next ? '<span class="off">No upcoming dates — add more in Pages CMS</span>'
+      : (next[0] <= today ? '<span class="pill now">Up now</span> ' : '') + (next[0] === next[1] ? fmt(next[0]) : `${fmt(next[0])} – ${fmt(next[1])}`);
+    const colors = (h.colors || []).map(c => `<span class="sw" style="background:${esc(c)}"></span>`).join('') || '<span class="off">none (quiet day)</span>';
+    const icon = `<svg class="ico" viewBox="-20 -20 40 40" aria-hidden="true">${icons[h.icon] || ''}</svg>`;
+    return [next ? next[0] : '9999', `<tr class="${h.show === false ? 'off' : ''}"><td>${icon}</td><td><b>${esc(h.name)}</b>${h.show === false ? ' <span class="pill">off</span>' : ''}</td><td>${when}</td><td>${colors}</td><td><a class="go" href="/?holiday=${H.slug(h.name)}">Preview →</a></td></tr>`];
+  }).sort((a,b) => a[0] < b[0] ? -1 : 1).map(r => r[1]);
+  document.getElementById('rows').innerHTML = rows.join('');
+});
+</script>
+</body>
+</html>
