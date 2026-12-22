@@ -1121,12 +1121,14 @@
     {
       "id": "gezellig-seafood-and-euro-asian-grocery",
       "name": "Gezellig Seafood and Euro-Asian Grocery",
+      "kind": "Grocery",
       "review": "Gezellig Seafood and Euro-Asian Grocery is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
       "website": "https://www.instagram.com/gezelligseafoods/"
     },
     {
       "id": "gimres-shoes",
       "name": "Gimre's Shoes",
+      "kind": "Shoe Store",
       "review": "Gimre's Shoes is over 125 years old and has been run by the same family that entire time. It's an incredible slice of history as well as a great little shoe store!",
       "website": "http://www.gimresshoesastoria.com/"
     },
