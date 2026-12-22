@@ -1,16 +1,11 @@
 {
   "name": "Mo's Chowder",
-  "kind": "",
-  "website": "",
-  "address": "",
+  "last_updated": "2026-12-21",
   "featured": false,
   "visits": [
     {
-      "visited": "",
-      "review": "If you want chowder made by at industrial scale and a broad selection of deep-fried things, this is the spot.",
+      "review": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot.",
       "posted": "2026-12-21"
     }
-  ],
-  "last_visited": "",
-  "last_updated": "2026-12-21"
+  ]
 }
