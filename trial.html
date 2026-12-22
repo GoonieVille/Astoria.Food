@@ -31,11 +31,12 @@
   @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero p{margin-bottom:8px}}
   .stick{position:sticky;top:0;z-index:5}
   nav.sections{background:var(--deep);color:#f2f7f6}
-  .subnav{position:absolute;left:0;right:0;top:100%;background:var(--river);color:#f2f7f6;border-top:1px solid rgba(255,255,255,.12);box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  .subnav{position:absolute;left:0;right:0;top:100%;z-index:1;background:var(--river);color:#f2f7f6;border-top:1px solid rgba(255,255,255,.12);box-shadow:0 2px 6px rgba(0,0,0,.15)}
   .subnav .wrap{display:flex;align-items:center;gap:6px;padding:6px 20px}
   .sublinks{display:flex;gap:2px;overflow-x:auto;flex:1}
   .sublinks a{flex:none;white-space:nowrap;text-decoration:none;padding:6px 12px;border-radius:999px;font-size:.88rem;font-weight:500;color:#f2f7f6}
-  .sublinks a:hover,.sublinks a:focus-visible,.sublinks a.on{background:var(--buoy);color:#13262b;outline:none}
+  .sublinks a.on,.sublinks a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
+  @media (hover:hover){ .sublinks a:hover{background:rgba(242,194,48,.35)} }
   .menuup{display:none;flex:none;align-items:center;gap:4px;background:rgba(255,255,255,.12);color:#f2f7f6;border:0;border-radius:999px;padding:6px 10px;font:inherit;font-size:.8rem;cursor:pointer}
   .menuup svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
   @media(max-width:760px){
@@ -45,7 +46,8 @@
   }
   nav.sections .wrap{display:flex;gap:2px;overflow-x:auto;padding:8px 20px}
   nav.sections a{flex:none;white-space:nowrap;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.92rem;font-weight:500}
-  nav.sections a:hover,nav.sections a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
+  nav.sections a.on,nav.sections a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
+  @media (hover:hover){ nav.sections a:hover{background:var(--buoy);color:#13262b} }
   .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:24px 20px 0}
   .tools input{flex:1 1 240px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
   .seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
@@ -303,12 +305,14 @@ const PREVIEW = true;
   const stick = document.getElementById('stick'), subnav = document.getElementById('subnav');
   const moreSec = document.getElementById('more'), subLinks = document.getElementById('subLinks'), menuUp = document.getElementById('menuUp');
   subLinks.innerHTML = (more.pages||[]).map(b=>`<a href="#${slug(b.heading)}">${esc(b.heading)}</a>`).join('');
+  subLinks.addEventListener('click', e => { const a = e.target.closest('a'); if(a) setTimeout(()=>a.blur(), 0); });
   subnav.setAttribute('aria-label', `${more.heading||'More'} sections`);
   menuUp.onclick = () => { const open = document.body.classList.toggle('menu-open'); menuUp.setAttribute('aria-expanded', open); stickyMore(); };
   document.getElementById('nav').addEventListener('click', e => { if(e.target.closest('a')){ document.body.classList.remove('menu-open'); menuUp.setAttribute('aria-expanded', false); } });
   function stickyMore(){
-    if(!(more.pages||[]).length){ subnav.hidden = true; return; }
     const navH = document.querySelector('nav.sections').offsetHeight || 0;
+    spyMain(navH);
+    if(!(more.pages||[]).length){ subnav.hidden = true; return; }
     const r = moreSec.getBoundingClientRect();
     const inMore = r.top <= navH + 48 && r.bottom > navH + 80;
     subnav.hidden = !inMore;
@@ -323,11 +327,25 @@ const PREVIEW = true;
       subLinks.querySelectorAll('a').forEach(a=>a.classList.toggle('on', a.getAttribute('href')==='#'+cur));
     }
   }
+  // Main menu: highlight the section the reader is in.
+  function spyMain(navH){
+    const links = [...document.querySelectorAll('#nav a')];
+    const line = navH + 60;
+    let cur = null;
+    links.forEach(a=>{ const el = document.getElementById(a.getAttribute('href').slice(1)); if(el && el.getBoundingClientRect().top <= line) cur = a; });
+    // At the very bottom, the last section (About) counts once it fills the top half of the screen.
+    const last = links[links.length-1], lastEl = last && document.getElementById(last.getAttribute('href').slice(1));
+    if(lastEl && innerHeight + scrollY >= document.documentElement.scrollHeight - 4 && lastEl.getBoundingClientRect().top < innerHeight * 0.5) cur = last;
+    links.forEach(a=>a.classList.toggle('on', a===cur));
+    if(cur && document.body.classList.contains('menu-open') === false){ const nav = document.getElementById('nav'); const l = cur.offsetLeft - nav.offsetLeft; if(l < nav.scrollLeft || l + cur.offsetWidth > nav.scrollLeft + nav.clientWidth) nav.scrollLeft = l - 20; }
+  }
   let ticking = false;
   addEventListener('scroll', ()=>{ if(!ticking){ ticking = true; requestAnimationFrame(()=>{ ticking = false; stickyMore(); }); } }, {passive:true});
   stickyMore();
   render();
   buildNav();
+  stickyMore();
+  document.getElementById('nav').addEventListener('click', e => { const a = e.target.closest('a'); if(a) setTimeout(()=>a.blur(), 0); });
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitReviews);
 })();
 </script>
