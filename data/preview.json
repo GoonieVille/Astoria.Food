@@ -622,7 +622,8 @@
         "serviceNote": "At this point, the team that covers these monthly dinners works together like a well-oiled machine. Service was impeccable and I even got to request a bit more of a couple of dishes that I particularly enjoyed."
       },
       "website": "https://www.civilastoria.com/",
-      "address": "512 12th St."
+      "address": "512 12th St.",
+      "featured": true
     },
     {
       "id": "coffee-girl",
