@@ -1,11 +1,44 @@
 {
-  "food": true,
-  "coffee": true,
-  "beer": true,
-  "wine": true,
-  "cocktails": true,
-  "stay": false,
-  "skip": true,
-  "shopping": true,
-  "more": true
+  "food": {
+    "publish": true,
+    "intro": []
+  },
+  "coffee": {
+    "publish": true,
+    "intro": [
+      "Is it possible to have more than one favorite? Ok, there are plenty of coffee spots in Astoria. Most of them aren’t listed here. I’ll just say that if the coffee spot is listed here, then it’s one of my favorites. Whether that’s for the spectacular view, the superlative coffee, the attention to detail that goes into roasting or just the chill vibe. They’re all my favorites."
+    ]
+  },
+  "beer": {
+    "publish": true,
+    "intro": []
+  },
+  "wine": {
+    "publish": true,
+    "intro": []
+  },
+  "cocktails": {
+    "publish": true,
+    "intro": []
+  },
+  "stay": {
+    "publish": false,
+    "intro": [
+      "There’s really no shortage of places to stay in town, so instead of making this a comprehensive list, I’ll just give you the places that are representative of the Astoria experience. You can find the Holiday Inn Express, Hampton Inn, or other big-name chain hotels via Google. The spots that follow are something different, each in its own way..."
+    ]
+  },
+  "skip": {
+    "publish": true,
+    "intro": []
+  },
+  "shopping": {
+    "publish": true,
+    "intro": [
+      "So many nifty options. Shop local, people!"
+    ]
+  },
+  "more": {
+    "publish": true,
+    "intro": []
+  }
 }

@@ -4,8 +4,8 @@ Inputs (all edited in Pages CMS)
 - content/places/*.json    one file per place, with a list of visits
 - content/shopping/*.json  one file per shop (same fields)
 - content/skip/*.json      one file per place to skip (same fields)
-- content/header.json      tagline, intro, shopping intro, About text, show_ratings
-- content/sections.json    publish switches for each section of the site
+- content/header.json      tagline, intro, About text, show_ratings
+- content/sections.json    per section: publish switch and optional intro text
 - content/more/*.json      Things to do (with sub-sections), More in the area,
                            events, Astoria in the media
 - data/google.json       Google ratings by place id (kept up to date by the weekly job)
@@ -273,6 +273,7 @@ def more_blocks():
 
 def main():
     header = load(p("content/header.json"), {}) or {}
+    sections_cfg = load(p("content/sections.json"), {}) or {}
     google = (load(p("data/google.json"), {}) or {}).get("places", {})
     touched, seen = [], set()
     entries = []
@@ -292,7 +293,8 @@ def main():
         "sections": SECTIONS,
         "listings": listings,
         "shopping": shopping,
-        "shoppingIntro": clean(header.get("shopping_intro")),
+        "intros": {k: clean((sections_cfg.get(k) or {}).get("intro")) for k in ALL_SECTIONS + ("more",)
+                   if isinstance(sections_cfg.get(k), dict) and clean((sections_cfg.get(k) or {}).get("intro"))},
         "skip": skip,
         "about": clean(header.get("about")),
         "notes": clean(header.get("notes")),
@@ -300,8 +302,9 @@ def main():
     }
     live = copy.deepcopy(preview)
     # Section switches (content/sections.json): hidden on the live site, still in the preview.
-    pub = load(p("content/sections.json"), {}) or {}
-    on = lambda key: pub.get(key, True) is not False
+    def on(key):
+        v = sections_cfg.get(key, True)
+        return (v.get("publish", True) if isinstance(v, dict) else v) is not False
     live["sections"] = [s for s in live["sections"] if on(s["id"])]
     kept = []
     for e in copy.deepcopy(entries):
@@ -313,8 +316,6 @@ def main():
         if e["sections"]:
             kept.append(e)
     live["listings"], live["shopping"], live["skip"] = split(kept)
-    if not on("shopping"):
-        live["shoppingIntro"] = []
     if not on("more"):
         live["more"] = []
     if not header.get("show_ratings"):

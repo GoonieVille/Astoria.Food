@@ -54,7 +54,7 @@
   .b-initial{background:color-mix(in srgb,var(--river) 16%,transparent);color:light-dark(var(--river),#8fd3dc)}
   .b-unreviewed{background:color-mix(in srgb,var(--salmon) 16%,transparent);color:var(--salmon)}
   .review{margin:0}
-  .review.more{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+  .review.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
   .toggle{background:none;border:0;padding:0;color:inherit;font:inherit;font-size:.88rem;cursor:pointer;text-decoration:underline;align-self:flex-start}
   .note{font-style:italic;color:var(--muted);margin:0}
   .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:.88rem}
@@ -140,6 +140,7 @@
 
 <section class="skipsec" id="skip-list" hidden><div class="wrap">
     <h2>Things to skip</h2>
+    <div class="intro2" id="skipIntro"></div>
     <div class="grid" id="skipGrid"></div>
   </div></section>
 <section class="skipsec" id="shopping" hidden><div class="wrap">
@@ -171,9 +172,10 @@ const PREVIEW = false;
     return;
   }
   const md = t => esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).replace(/\*([^*]+)\*/g,'<em>$1</em>');
+  const introOf = key => ((data.intros||{})[key]||[]).map(p=>`<p>${md(p)}</p>`).join('') ? `<div class="intro2">${((data.intros||{})[key]||[]).map(p=>`<p>${md(p)}</p>`).join('')}</div>` : '';
   const slug = s => 'more-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const withBody = (data.more||[]).filter(b=>b.paragraphs||b.items);
-  document.getElementById('moreBody').innerHTML = (data.more||[]).length ? '<h2>More</h2>' +
+  document.getElementById('moreBody').innerHTML = (data.more||[]).length ? '<h2>More</h2>' + introOf('more') +
     `<nav class="morenav" aria-label="More sections">${withBody.map(b=>`<a href="#${slug(b.heading)}">${esc(b.heading)}</a>`).join('')}</nav>` +
     data.more.map(b=>
     (b.sub?`<h4 id="${slug(b.heading)}">${esc(b.heading)}</h4>`:`<h3 id="${slug(b.heading)}">${esc(b.heading)}</h3>`) + (b.paragraphs||[]).map(p=>`<p>${md(p)}</p>`).join('') +
@@ -222,7 +224,7 @@ const PREVIEW = false;
                : '<span class="badge b-unreviewed">Not yet reviewed</span>';
     const name = l.website ? `<a href="${esc(l.website)}" target="_blank" rel="noopener">${esc(l.name)}</a>` : esc(l.name);
     const body = reviewed
-      ? `<p class="review${l.review.length>420?' more':''}">${esc(l.review).replace(/\*([^*]+)\*/g,'<em>$1</em>')}</p>${l.review.length>420?'<button class="toggle">Read more</button>':''}`
+      ? `<p class="review${l.review.length>420?' clamp':''}">${esc(l.review).replace(/\*([^*]+)\*/g,'<em>$1</em>')}</p>${l.review.length>420?'<button class="toggle">Read more</button>':''}`
       : `<p class="note">I haven't reviewed this one yet. It's on my list — check back soon.${l.address?` (${esc(l.address)})`:''}</p>`;
     const visited = l.lastVisited
       ? `Last visited: <b>${/^\d{4}-\d\d(-\d\d)?$/.test(l.lastVisited) ? fmtMonth(l.lastVisited) : /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(l.lastVisited) ? (([m,dd,y])=>fmtMonth(`${y}-${m}-1`))(l.lastVisited.split('/')) : /^regularly$/i.test(l.lastVisited) ? `Regularly</b> (as of last site update in ${fmtMonth(data.site.updated)})<b>` : esc(l.lastVisited)}</b>`
@@ -244,7 +246,7 @@ const PREVIEW = false;
   }
   const photoOf = l => l.photo ? `<div class="photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}" loading="lazy" decoding="async"></div>` : '';
   const nameOf = l => l.website ? `<a href="${esc(l.website)}" target="_blank" rel="noopener">${esc(l.name)}</a>` : esc(l.name);
-  const textOf = t => t ? `<p class="review${t.length>420?' more':''}">${md(t)}</p>${t.length>420?'<button class="toggle">Read more</button>':''}` : '';
+  const textOf = t => t ? `<p class="review${t.length>420?' clamp':''}">${md(t)}</p>${t.length>420?'<button class="toggle">Read more</button>':''}` : '';
   function directions(l){
     const g = l.google||{};
     const url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId?`&destination_place_id=${g.placeId}`:''}`;
@@ -275,7 +277,8 @@ const PREVIEW = false;
     if (document.getElementById('aboutBody').textContent.trim()) targets.push(['about','About']);
     document.getElementById('nav').innerHTML = targets.map(([id,name])=>`<a href="#${id}">${esc(name)}</a>`).join('');
   }
-  document.getElementById('shopIntro').innerHTML = (data.shoppingIntro||[]).map(p=>`<p>${md(p)}</p>`).join('');
+  document.getElementById('shopIntro').innerHTML = introOf('shopping');
+  document.getElementById('skipIntro').innerHTML = introOf('skip');
   function render(){
     const ql=q.toLowerCase();
     main.innerHTML = data.sections.map(s=>{
@@ -284,12 +287,12 @@ const PREVIEW = false;
         .filter(l=> !ql || [l.name,l.kind,l.review,l.address].join(' ').toLowerCase().includes(ql));
       items.sort((a,b)=> (a.status==='unreviewed')-(b.status==='unreviewed') || (b.featured?1:0)-(a.featured?1:0) || a.name.localeCompare(b.name));
       if(!items.length) return '';
-      return `<section class="cat" id="${s.id}"><h2>${esc(s.name)} <small>${items.length} place${items.length>1?'s':''}</small></h2><div class="grid">${items.map(card).join('')}</div></section>`;
+      return `<section class="cat" id="${s.id}"><h2>${esc(s.name)} <small>${items.length} place${items.length>1?'s':''}</small></h2>${introOf(s.id)}<div class="grid">${items.map(card).join('')}</div></section>`;
     }).join('') || '<p class="empty" style="margin-top:40px">Nothing matches that search.</p>';
     renderExtra('skip-list','skipGrid',data.skip,skipCard,ql);
     renderExtra('shopping','shopGrid',data.shopping,shopCard,ql);
     document.querySelectorAll('.toggle').forEach(b=>b.onclick=()=>{
-      const p=b.previousElementSibling; const open=p.classList.toggle('more'); b.textContent=open?'Read more':'Show less';
+      const p=b.previousElementSibling; const open=p.classList.toggle('clamp'); b.textContent=open?'Read more':'Show less';
     });
   }
   document.getElementById('q').addEventListener('input',e=>{q=e.target.value;render()});

@@ -29,11 +29,6 @@ content:
     type: text
     list: true
     description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-  - name: shopping_intro
-    label: Intro above Shopping
-    type: text
-    list: true
-    description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
   - name: about
     label: Why this site exists (the About link)
     type: text
@@ -47,41 +42,131 @@ content:
   icon: ToggleOn
   fields:
   - name: food
-    label: Publish Food
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Food
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: coffee
-    label: Publish Coffee
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Coffee
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: beer
-    label: Publish Beer & Cider
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Beer & Cider
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: wine
-    label: Publish Wine
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Wine
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: cocktails
-    label: Publish Cocktails
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Cocktails
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: stay
-    label: Publish Places to Stay
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Places to Stay
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: skip
-    label: Publish Things to skip
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Things to skip
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: shopping
-    label: Publish Shopping
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: Shopping
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
   - name: more
-    label: Publish More
-    type: boolean
-    description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
+    label: More
+    type: object
+    fields:
+    - name: publish
+      label: Publish on the site
+      type: boolean
+      description: Off = hidden on astoria.food (still shown on astoria.food/trial.html).
+    - name: intro
+      label: Intro text
+      type: text
+      list: true
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
 - name: places
   label: Places
   type: collection
