@@ -29,7 +29,6 @@
   a.go{font-weight:600;color:light-dark(var(--river),#8fd3dc);white-space:nowrap}
   @media(max-width:700px){ th:nth-child(4),td:nth-child(4){display:none} }
 </style>
-<script src="holidays.js" defer></script>
 </head>
 <body data-page="holidays">
 <header>
@@ -41,7 +40,11 @@
   <table><thead><tr><th></th><th>Holiday</th><th>Next decorations</th><th>Lights</th><th></th></tr></thead><tbody id="rows"></tbody></table>
 </main>
 <script>
+// Always load the current holidays.js (never a copy the browser saved earlier).
+function loadScript(){ return new Promise((ok, bad) => { const s = document.createElement('script'); s.src = 'holidays.js?v=' + Date.now(); s.onload = ok; s.onerror = bad; document.head.appendChild(s); }); }
 addEventListener('DOMContentLoaded', async () => {
+  try { await loadScript(); } catch(e) {}
+  if (!window.astoriaHolidays) { document.getElementById('status').textContent = "The holiday list didn't load. Reload the page to try again."; return; }
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const H = window.astoriaHolidays;
   let cfg;
