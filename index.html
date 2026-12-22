@@ -80,7 +80,9 @@
   .about h2{font-size:2.6rem}.about h3{font-size:1.8rem;color:var(--buoy);margin:28px 0 8px}
   .about p{max-width:70ch}
   .skip{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
-  .skip li{background:var(--deep);border-radius:10px;padding:14px 16px}
+  .skip li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--salmon);border-radius:10px;padding:14px 16px}
+  .skipsec{padding:8px 20px 8px}
+  .skipsec h2{font-size:2.6rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin:48px 0 18px}
   footer{background:var(--deep);color:#b8cfcc;padding:24px 20px;font-size:.88rem}
   .empty{color:var(--muted);font-style:italic}
   .updatedline{font-size:.9rem;color:#d6e7e5;margin:-28px 0 40px}
@@ -134,12 +136,14 @@
 <div class="wrap intro" id="notes"></div>
 <main class="wrap" id="main"><p class="empty">Loading…</p></main>
 
+<section class="skipsec" id="skip-list"><div class="wrap">
+    <h2>Things to skip</h2>
+    <ul class="skip" id="skip"></ul>
+  </div></section>
 <section class="more" id="more"><div class="wrap" id="moreBody"></div></section>
 <section class="about" id="about"><div class="wrap">
     <h2>Why this site exists</h2>
     <div id="aboutBody"></div>
-    <h3>Things to skip</h3>
-    <ul class="skip" id="skip"></ul>
   </div></section>
 
 <footer><div class="wrap">
@@ -175,7 +179,7 @@ const PREVIEW = false;
   document.getElementById('updatedTop').textContent = 'Last updated ' + fmtDate(data.site.updated);
 
   const nav = document.getElementById('nav');
-  nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#more">More</a><a href="#about">About</a>';
+  nav.innerHTML = data.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('') + '<a href="#skip-list">Things to skip</a><a href="#more">More</a><a href="#about">About</a>';
 
   let filter='all', q='';
   const main = document.getElementById('main');
