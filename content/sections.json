@@ -1,7 +1,6 @@
 {
   "food": {
-    "publish": true,
-    "intro": []
+    "publish": true
   },
   "coffee": {
     "publish": true,
@@ -10,16 +9,13 @@
     ]
   },
   "beer": {
-    "publish": true,
-    "intro": []
+    "publish": true
   },
   "wine": {
-    "publish": true,
-    "intro": []
+    "publish": true
   },
   "cocktails": {
-    "publish": true,
-    "intro": []
+    "publish": true
   },
   "stay": {
     "publish": false,
@@ -28,8 +24,7 @@
     ]
   },
   "skip": {
-    "publish": true,
-    "intro": []
+    "publish": true
   },
   "shopping": {
     "publish": true,
@@ -39,6 +34,8 @@
   },
   "more": {
     "publish": true,
-    "intro": []
+    "intro": [
+      "There's always more to experience in and around Astoria. If I couldn't figure out where that other experience fit, it ended up here."
+    ]
   }
 }
