@@ -41,7 +41,7 @@ MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
 WEIGHTS = {"food": 0.4, "service": 0.4, "other": 0.2}
 SECTIONS = [
     {"id": "food", "name": "Food"},
-    {"id": "coffee", "name": "Coffee & Bakeries"},
+    {"id": "coffee", "name": "Coffee"},
     {"id": "beer", "name": "Beer & Cider"},
     {"id": "wine", "name": "Wine"},
     {"id": "cocktails", "name": "Cocktails & Bars"},

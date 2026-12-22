@@ -51,7 +51,7 @@ content:
     type: boolean
     description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
   - name: coffee
-    label: Publish Coffee & Bakeries
+    label: Publish Coffee
     type: boolean
     description: Off = hidden on astoria.food. Entries stay in the CMS; you can still see them on astoria.food/trial.html.
   - name: beer
@@ -121,7 +121,7 @@ content:
       values:
       - label: Food
         value: food
-      - label: Coffee & Bakeries
+      - label: Coffee
         value: coffee
       - label: Beer & Cider
         value: beer
