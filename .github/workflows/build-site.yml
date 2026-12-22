@@ -7,6 +7,8 @@ on:
       - "content/**"
       - "images/places/**"
       - "scripts/build_site.py"
+      - "scripts/seo.py"
+      - "place.html"
   workflow_run:
     workflows: ["Refresh Google ratings"]   # pick up new Google ratings too
     types: [completed]
@@ -31,14 +33,14 @@ jobs:
           python-version: "3.12"
       - name: Install Pillow and PyYAML
         run: pip install pillow pyyaml
-      - name: Build data/site.json and data/preview.json
+      - name: Build site data, pre-rendered home page, listing pages and sitemap
         run: python scripts/build_site.py
       - name: Commit if changed
         run: |
           git config user.name "cms-bot"
           git config user.email "cms-bot@users.noreply.github.com"
           mkdir -p images/web
-          git add data/site.json data/preview.json content/places content/sections.json content/holidays.json .pages.yml images/web
+          git add -A data/site.json data/preview.json data/page_addresses.json content/places content/sections.json content/holidays.json .pages.yml images/web index.html places sitemap.xml robots.txt
           git diff --cached --quiet && exit 0
           git commit -m "Rebuild site data from Pages CMS content"
           git pull --rebase origin main

@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /trial.html
+Disallow: /place.html
+Disallow: /holidays.html
+
+Sitemap: https://astoria.food/sitemap.xml

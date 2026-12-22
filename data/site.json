@@ -146,7 +146,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Alma's Mexican cuisine",
         "address": "433 13th St, Astoria"
-      }
+      },
+      "page": "almas-mexican-cuisine"
     },
     {
       "id": "astoria-brewing",
@@ -170,7 +171,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Astoria Brewing Company",
         "address": "144 11th St, Astoria"
-      }
+      },
+      "page": "astoria-brewing-company"
     },
     {
       "id": "astoria-coffee-co",
@@ -193,7 +195,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Astoria Coffee Company",
         "address": "304 37th St, Astoria"
-      }
+      },
+      "page": "astoria-coffee-company"
     },
     {
       "id": "astoria-coffee-house",
@@ -235,7 +238,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Athena Mediterranean Kitchen",
         "address": "100 39th St #22, Astoria"
-      }
+      },
+      "page": "athena-mediterranean-kitchen"
     },
     {
       "id": "audrey-long-ceramics-astoria-visual-arts",
@@ -256,7 +260,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Audrey Long Ceramics",
         "address": "1030 Duane St, Astoria"
-      }
+      },
+      "page": "audrey-long-ceramics"
     },
     {
       "id": "blaylocks",
@@ -279,7 +284,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Blaylock's Whiskey Bar",
         "address": "433 13th St, Astoria"
-      }
+      },
+      "page": "blaylocks-whiskey-bar"
     },
     {
       "id": "blue-scorcher",
@@ -302,7 +308,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Blue Scorcher Bakery & Cafe",
         "address": "1493 Duane St, Astoria"
-      }
+      },
+      "page": "blue-scorcher-bakery"
     },
     {
       "id": "bluebell",
@@ -344,7 +351,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Bowpicker Fish and Chips",
         "address": "1634 Duane St, Astoria"
-      }
+      },
+      "page": "bowpicker"
     },
     {
       "id": "breakside",
@@ -367,7 +375,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Breakside Brewery - Astoria",
         "address": "1355 Exchange St, Astoria"
-      }
+      },
+      "page": "breakside"
     },
     {
       "id": "bridge-tunnel",
@@ -390,7 +399,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Bridge & Tunnel Bottleshop & Taproom",
         "address": "1390 Duane St, Astoria"
-      }
+      },
+      "page": "bridge-and-tunnel-bottleshop"
     },
     {
       "id": "bridgewater",
@@ -413,7 +423,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Bridgewater Bistro",
         "address": "The Red Building, 20 Basin St Ste A, Astoria"
-      }
+      },
+      "page": "bridgewater-bistro"
     },
     {
       "id": "brut",
@@ -436,7 +447,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Brut Wine Bar and Bottle Shop",
         "address": "Occident Building, 240 10th St, Astoria"
-      }
+      },
+      "page": "brut-wine-bar"
     },
     {
       "id": "bucket-bites",
@@ -478,7 +490,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Buoy Beer Co. Taproom",
         "address": "1343 Duane St, Astoria"
-      }
+      },
+      "page": "buoy-beer"
     },
     {
       "id": "busu",
@@ -501,7 +514,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Būsu Eatery Astoria | Japanese",
         "address": "275 11th St, Astoria"
-      }
+      },
+      "page": "busu"
     },
     {
       "id": "chart-room",
@@ -524,7 +538,8 @@
         "asOf": "2026-12-22",
         "matchedName": "The Chart Room",
         "address": "1196 Marine Dr, Astoria"
-      }
+      },
+      "page": "chart-room"
     },
     {
       "id": "civil",
@@ -539,7 +554,8 @@
       "posted": "2026-12-22",
       "website": "https://www.civilastoria.com/",
       "address": "512 12th St.",
-      "featured": true
+      "featured": true,
+      "page": "civil"
     },
     {
       "id": "coffee-girl",
@@ -562,7 +578,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Coffee Girl",
         "address": "100 39th St, Astoria"
-      }
+      },
+      "page": "coffee-girl"
     },
     {
       "id": "daphne",
@@ -585,7 +602,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Daphne",
         "address": "125 9th St, Astoria"
-      }
+      },
+      "page": "restaurant-daphne"
     },
     {
       "id": "dead-mans-isle",
@@ -608,7 +626,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Dead Man’s Isle",
         "address": "1239 Duane St, Astoria"
-      }
+      },
+      "page": "dead-mans-isle"
     },
     {
       "id": "el-jarocho",
@@ -631,7 +650,8 @@
         "asOf": "2026-12-22",
         "matchedName": "El Jarocho Mexican Restaurant",
         "address": "175 14th St Ste 180, Astoria"
-      }
+      },
+      "page": "el-jarocho"
     },
     {
       "id": "every-chinese-restaurant-in-town",
@@ -665,7 +685,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Fede (no reservations)",
         "address": "1 12th St #2, Astoria"
-      }
+      },
+      "page": "fede-trattoria"
     },
     {
       "id": "fort-george",
@@ -688,7 +709,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Fort George Brewery",
         "address": "1483 Duane St, Astoria"
-      }
+      },
+      "page": "fort-george"
     },
     {
       "id": "frite-scoop",
@@ -712,7 +734,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Frite & Scoop",
         "address": "Frite & Scoop, 175 14th St, Astoria"
-      }
+      },
+      "page": "frite-and-scoop"
     },
     {
       "id": "gaetanos",
@@ -736,7 +759,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Gaetano's Market & Deli",
         "address": "1004 Commercial St, Astoria"
-      }
+      },
+      "page": "gaetanos-market-and-deli"
     },
     {
       "id": "gezellig-seafood-and-euro-asian-grocery",
@@ -759,7 +783,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Gezellig Seafoods and Euro-Asian Grocery",
         "address": "1271 Commercial St, Astoria"
-      }
+      },
+      "page": "gezellig-seafood-and-euro-asian-grocery"
     },
     {
       "id": "gimres-shoes",
@@ -781,7 +806,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Gimre's Shoe Store Astoria",
         "address": "239 14th St, Astoria"
-      }
+      },
+      "page": "gimres-shoes"
     },
     {
       "id": "godfathers-books-lucys-books",
@@ -803,7 +829,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Godfather's Books",
         "address": "1108 Commercial St, Astoria"
-      }
+      },
+      "page": "godfathers-books"
     },
     {
       "id": "hanthorns",
@@ -845,7 +872,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Himani Indian Cuisine",
         "address": "Sanborn Building, 1044 Marine Dr, Astoria"
-      }
+      },
+      "page": "himani-indian-cuisine"
     },
     {
       "id": "hurricane-rons",
@@ -887,7 +915,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Inferno Lounge",
         "address": "77 11th St Ste G, Astoria"
-      }
+      },
+      "page": "inferno-lounge"
     },
     {
       "id": "josie-s-flip-n-the-kitchen",
@@ -910,7 +939,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Josie's Flip'n the Kitch'n",
         "address": "432 W Marine Dr, Astoria"
-      }
+      },
+      "page": "josies-flipn-the-kitchn"
     },
     {
       "id": "labor-temple",
@@ -933,7 +963,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Labor Temple Diner & Bar",
         "address": "934 Duane St, Astoria"
-      }
+      },
+      "page": "labor-temple-diner-and-bar"
     },
     {
       "id": "lonely-crab-records",
@@ -955,7 +986,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Lonely Crab Records",
         "address": "905 Commercial St, Astoria"
-      }
+      },
+      "page": "lonely-crab-records"
     },
     {
       "id": "los-compas",
@@ -978,7 +1010,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Taqueria Los Compas LLC",
         "address": "432 W Marine Dr, Astoria"
-      }
+      },
+      "page": "taqueria-los-compas"
     },
     {
       "id": "lucy-s-books",
@@ -992,7 +1025,8 @@
       "lastVisited": "2026-04-09",
       "posted": "2026-12-22",
       "website": "https://www.facebook.com/LucysBooksAstoria/",
-      "address": "951 Commercial St."
+      "address": "951 Commercial St.",
+      "page": "lucys-books"
     },
     {
       "id": "maskerade",
@@ -1015,7 +1049,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Masquerade food and drink",
         "address": "1020 Commercial St, Astoria"
-      }
+      },
+      "page": "masquerade"
     },
     {
       "id": "merry-time",
@@ -1038,7 +1073,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Merry Time Bar and Grill",
         "address": "995 Marine Dr, Astoria"
-      }
+      },
+      "page": "merry-time-bar-and-grill"
     },
     {
       "id": "montealban-mexican-restaurant",
@@ -1061,7 +1097,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Montealban Mexican Restaurant",
         "address": "2975 Marine Dr, Astoria"
-      }
+      },
+      "page": "montealban-mexican-restaurant"
     },
     {
       "id": "mos-chowder",
@@ -1093,7 +1130,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Munktiki",
         "address": "1241 Duane St, Astoria"
-      }
+      },
+      "page": "munktiki"
     },
     {
       "id": "nisas",
@@ -1116,7 +1154,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Nisa's Thai Kitchen",
         "address": "575 E Harbor Dr, Warrenton"
-      }
+      },
+      "page": "nisas"
     },
     {
       "id": "obelisk",
@@ -1140,7 +1179,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Obelisk Beer Co",
         "address": "598 Bond St, Astoria"
-      }
+      },
+      "page": "obelisk"
     },
     {
       "id": "pacifick",
@@ -1163,7 +1203,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Pacifick Distillers",
         "address": "55 4th St, Astoria"
-      }
+      },
+      "page": "pacifick-distillers"
     },
     {
       "id": "pats-pantry",
@@ -1185,7 +1226,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Pat's Pantry",
         "address": "1153 Commercial St, Astoria"
-      }
+      },
+      "page": "pats-pantry"
     },
     {
       "id": "pho-mekha",
@@ -1208,7 +1250,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Mekha Astoria",
         "address": "1313 Marine Dr, Astoria"
-      }
+      },
+      "page": "pho-mekha"
     },
     {
       "id": "portway",
@@ -1231,7 +1274,8 @@
         "matchedName": "Portway Tavern",
         "address": "422 W Marine Dr, Astoria",
         "query": "Portway Tavern, Astoria, OR"
-      }
+      },
+      "page": "portway"
     },
     {
       "id": "riverwalk-restaurant",
@@ -1254,7 +1298,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Riverwalk Restaurant",
         "address": "77 11th St Ste c, Astoria"
-      }
+      },
+      "page": "riverwalk-restaurant"
     },
     {
       "id": "rusty-cup",
@@ -1277,7 +1322,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Rusty Cup",
         "address": "1213 Commercial St, Astoria"
-      }
+      },
+      "page": "rusty-cup"
     },
     {
       "id": "shift-wheeler",
@@ -1299,7 +1345,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Shift + Wheeler",
         "address": "Sanborn Building, 1062 Marine Dr, Astoria"
-      }
+      },
+      "page": "shift-wheeler"
     },
     {
       "id": "silver-salmon",
@@ -1341,7 +1388,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Sleeper Coffee",
         "address": "1 12th St Ste 101, Astoria"
-      }
+      },
+      "page": "sleeper-coffee"
     },
     {
       "id": "soon-yi",
@@ -1364,7 +1412,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Soon Yi Sushi",
         "address": "100 Columbia Ave, Astoria"
-      }
+      },
+      "page": "soon-yi-sushi"
     },
     {
       "id": "south-bay-wild",
@@ -1387,7 +1436,8 @@
         "asOf": "2026-12-22",
         "matchedName": "South Bay Wild Fish House",
         "address": "262 9th St, Astoria"
-      }
+      },
+      "page": "south-bay-wild-fish-house"
     },
     {
       "id": "stranded",
@@ -1410,7 +1460,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Stranded",
         "address": "1410 Commercial St, Astoria"
-      }
+      },
+      "page": "stranded"
     },
     {
       "id": "surf2soul",
@@ -1433,7 +1484,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Surf 2 Soul",
         "address": "395 11th St, Astoria"
-      }
+      },
+      "page": "surf2soul"
     },
     {
       "id": "t-pauls",
@@ -1475,7 +1527,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Tackle Box Burrito",
         "address": "395 11th St, Astoria"
-      }
+      },
+      "page": "tackle-box-burrito"
     },
     {
       "id": "the-desdemona-club",
@@ -1497,7 +1550,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Desdemona Club",
         "address": "2997 Marine Dr, Astoria"
-      }
+      },
+      "page": "desdemona-club"
     },
     {
       "id": "the-knot",
@@ -1538,7 +1592,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Triangle Tavern",
         "address": "222 W Marine Dr, Astoria"
-      }
+      },
+      "page": "triangle-tavern"
     },
     {
       "id": "toro-sushi",
@@ -1571,7 +1626,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Tres Bro's Nicaraguan Seafood Grill",
         "address": "915 Commercial St, Astoria"
-      }
+      },
+      "page": "tres-bros"
     },
     {
       "id": "vineside",
@@ -1594,7 +1650,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Vineside Wine Bar",
         "address": "100 39th St, Astoria"
-      }
+      },
+      "page": "vineside"
     },
     {
       "id": "winekraft",
@@ -1617,7 +1674,8 @@
         "asOf": "2026-12-22",
         "matchedName": "WineKraft Wine Bar",
         "address": "77 11th St, Astoria"
-      }
+      },
+      "page": "winekraft"
     },
     {
       "id": "xanadu",
@@ -1659,7 +1717,8 @@
         "asOf": "2026-12-22",
         "matchedName": "Yakimon Izakaya",
         "address": "1239 Duane St, Astoria"
-      }
+      },
+      "page": "yakimon-izakaya"
     }
   ],
   "faq": [

@@ -337,6 +337,12 @@ def main():
         for s in live["sections"]:
             s["show"]["my_rating"] = False
 
+    import seo
+    pages = seo.page_slugs(live)
+    for e in live["entries"]:
+        if e["id"] in pages:
+            e["page"] = pages[e["id"]]
+
     def content_only(d):
         d = copy.deepcopy(d)
         d["site"].pop("updated", None)
@@ -349,6 +355,9 @@ def main():
         if prev and "entries" in prev and content_only(prev) == content_only(data):
             data["site"]["updated"] = prev["site"].get("updated", TODAY)
         print(f"{'wrote' if dump(p('data', name), data) else 'unchanged'} data/{name}")
+    seo_changed = seo.build(live)
+    if seo_changed:
+        print("search-engine files:", ", ".join(seo_changed[:8]) + (f" and {len(seo_changed)-8} more" if len(seo_changed) > 8 else ""))
     if touched:
         print("updated listing files:", ", ".join(touched))
     if yml_changed:
