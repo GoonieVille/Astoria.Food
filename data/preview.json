@@ -79,23 +79,6 @@
       }
     },
     {
-      "id": "stay",
-      "name": "Places to Stay",
-      "publish": false,
-      "show": {
-        "status": true,
-        "last_visited": true,
-        "my_rating": true,
-        "google": true,
-        "directions": true,
-        "travelocity": true,
-        "count": true
-      },
-      "intro": [
-        "There’s really no shortage of places to stay in town, so instead of making this a comprehensive list, I’ll just give you the places that are representative of the Astoria experience. You can find the Holiday Inn Express, Hampton Inn, or other big-name chain hotels via Google. The spots that follow are something different, each in its own way..."
-      ]
-    },
-    {
       "id": "skip",
       "name": "Things to skip",
       "publish": true,
@@ -125,6 +108,23 @@
       },
       "intro": [
         "So many nifty options. Shop local, people!"
+      ]
+    },
+    {
+      "id": "stay",
+      "name": "Places to Stay",
+      "publish": false,
+      "show": {
+        "status": true,
+        "last_visited": true,
+        "my_rating": true,
+        "google": true,
+        "directions": true,
+        "travelocity": true,
+        "count": true
+      },
+      "intro": [
+        "There’s really no shortage of places to stay in town, so instead of making this a comprehensive list, I’ll just give you the places that are representative of the Astoria experience. You can find the Holiday Inn Express, Hampton Inn, or other big-name chain hotels via Google. The spots that follow are something different, each in its own way..."
       ]
     }
   ],

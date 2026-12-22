@@ -148,12 +148,12 @@ content:
         value: wine
       - label: Cocktails
         value: cocktails
-      - label: Places to Stay
-        value: stay
       - label: Things to skip
         value: skip
       - label: Shopping
         value: shopping
+      - label: Places to Stay
+        value: stay
   - name: kind
     label: Kind
     type: string
