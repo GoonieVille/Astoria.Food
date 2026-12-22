@@ -1,10 +1,9 @@
 {
   "sections": [
     {
-      "id": "food",
       "name": "Food",
+      "id": "food",
       "publish": true,
-      "intro": [],
       "show_status": true,
       "show_last_visited": true,
       "show_my_rating": true,
@@ -15,8 +14,8 @@
       "warning_style": false
     },
     {
-      "id": "coffee",
       "name": "Coffee",
+      "id": "coffee",
       "publish": true,
       "intro": [
         "Is it possible to have more than one favorite? Ok, there are plenty of coffee spots in Astoria. Most of them aren’t listed here. I’ll just say that if the coffee spot is listed here, then it’s one of my favorites. Whether that’s for the spectacular view, the superlative coffee, the attention to detail that goes into roasting or just the chill vibe. They’re all my favorites."
@@ -31,10 +30,9 @@
       "warning_style": false
     },
     {
+      "name": "Beer",
       "id": "beer",
-      "name": "Beer & Cider",
       "publish": true,
-      "intro": [],
       "show_status": true,
       "show_last_visited": true,
       "show_my_rating": true,
@@ -45,10 +43,9 @@
       "warning_style": false
     },
     {
-      "id": "wine",
       "name": "Wine",
+      "id": "wine",
       "publish": true,
-      "intro": [],
       "show_status": true,
       "show_last_visited": true,
       "show_my_rating": true,
@@ -59,10 +56,9 @@
       "warning_style": false
     },
     {
-      "id": "cocktails",
       "name": "Cocktails",
+      "id": "cocktails",
       "publish": true,
-      "intro": [],
       "show_status": true,
       "show_last_visited": true,
       "show_my_rating": true,
@@ -73,8 +69,8 @@
       "warning_style": false
     },
     {
-      "id": "stay",
       "name": "Places to Stay",
+      "id": "stay",
       "publish": false,
       "intro": [
         "There’s really no shortage of places to stay in town, so instead of making this a comprehensive list, I’ll just give you the places that are representative of the Astoria experience. You can find the Holiday Inn Express, Hampton Inn, or other big-name chain hotels via Google. The spots that follow are something different, each in its own way..."
@@ -89,10 +85,9 @@
       "warning_style": false
     },
     {
-      "id": "skip",
       "name": "Things to skip",
+      "id": "skip",
       "publish": true,
-      "intro": [],
       "show_status": false,
       "show_last_visited": false,
       "show_my_rating": false,
@@ -103,8 +98,8 @@
       "warning_style": true
     },
     {
-      "id": "shopping",
       "name": "Shopping",
+      "id": "shopping",
       "publish": true,
       "intro": [
         "So many nifty options. Shop local, people!"
