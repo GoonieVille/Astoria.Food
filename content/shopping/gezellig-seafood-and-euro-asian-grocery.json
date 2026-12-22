@@ -1,16 +1,13 @@
 {
   "name": "Gezellig Seafood and Euro-Asian Grocery",
-  "kind": "",
+  "kind": "Grocery",
   "website": "https://www.instagram.com/gezelligseafoods/",
-  "address": "",
+  "last_updated": "2026-12-21",
   "featured": false,
   "visits": [
     {
-      "visited": "",
       "review": "Gezellig Seafood and Euro-Asian Grocery is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
       "posted": "2026-12-21"
     }
-  ],
-  "last_visited": "",
-  "last_updated": "2026-12-21"
+  ]
 }
