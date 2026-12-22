@@ -469,7 +469,10 @@ def build(data):
                 shutil.rmtree(p("places", d))
                 changed.append(f"removed places/{d}/")
     urls = [(SITE + "/", data["site"]["updated"])]
-    urls += [(f"{SITE}/places/{l['page']}/", (l.get("posted") or data["site"]["updated"])[:10])
+    def lastmod(d):
+        d = (d or data["site"]["updated"])[:10]
+        return d + "-01" if re.match(r"^\d{4}-\d\d$", d) else d
+    urls += [(f"{SITE}/places/{l['page']}/", lastmod(l.get("posted")))
              for l in sorted(listings, key=lambda x: x["page"])]
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
