@@ -4,14 +4,19 @@
   "kind": "Coffee",
   "website": "http://www.sleeper.coffee/",
   "address": "1 12th St",
+  "last_updated": "2026-12-21",
   "featured": false,
   "visits": [
     {
-      "visited": "",
       "review": "If you go to coffee shops just to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
+      "food": "5",
+      "food_note": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans in on that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape. ",
+      "service": "5",
+      "service_note": "Just nice people.",
+      "other_label": "The view",
+      "other": "5",
+      "other_note": "If you're going to enjoy Astoria winter weather, you need to see it up close. Jutting out into the river, you're as close as you're going to get. On top of that, you get to watch the ships pass by.",
       "posted": "2026-12-21"
     }
-  ],
-  "last_visited": "",
-  "last_updated": "2026-12-21"
+  ]
 }
