@@ -5,5 +5,8 @@
   ],
   "kind": "Bakery",
   "address": "1184 Commercial St",
-  "featured": false
+  "featured": false,
+  "section_list": "Food",
+  "last_visited": "",
+  "last_updated": ""
 }

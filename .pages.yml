@@ -36,7 +36,8 @@ content:
       collapsible:
         collapsed: true
         summary: '{fields.question}'
-    description: Questions show on the site in this order, collapsed; visitors click + to open one answer at a time. Drag to reorder.
+    description: Questions show on the site in this order, collapsed; visitors click + to open one answer at a time. Drag
+      to reorder.
     fields:
     - name: question
       label: Question
@@ -55,8 +56,8 @@ content:
   fields:
   - name: sections
     label: Sections
-    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open its settings. Renaming a section updates
-      the Sections picker on every listing within a minute or two.
+    description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open
+      its settings. Renaming a section updates the Sections picker on every listing within a minute or two.
     type: object
     list:
       collapsible:
@@ -71,7 +72,8 @@ content:
       label: ID
       type: string
       readonly: true
-      description: Set automatically. Listings use it to know where they belong, so it stays the same when you rename the section.
+      description: Set automatically. Listings use it to know where they belong, so it stays the same when you rename the
+        section.
     - name: publish
       label: Publish on the site
       type: boolean
@@ -80,7 +82,8 @@ content:
       label: Intro text
       type: text
       list: true
-      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+      description: 'Optional. Shown under the section heading. One box per paragraph. Links: [link text](https://example.com).
+        Italics: *word*.'
     - name: show_status
       label: Show review badge
       type: boolean
@@ -119,12 +122,13 @@ content:
   view:
     fields:
     - name
-    - sections
+    - section_list
     - last_visited
     - last_updated
     primary: name
     sort:
     - name
+    - section_list
     - last_visited
     - last_updated
     search:
@@ -142,7 +146,8 @@ content:
     label: Sections
     type: select
     required: true
-    description: Where this listing shows on the site. Pick one or more. Rename or reorder sections on the "Sections on the site" page.
+    description: Where this listing shows on the site. Pick one or more. Rename or reorder sections on the "Sections on the
+      site" page.
     options:
       multiple: true
       min: 1
@@ -163,6 +168,11 @@ content:
         value: shopping
       - label: Places to Stay
         value: stay
+  - name: section_list
+    label: Section(s)
+    type: string
+    readonly: true
+    description: Filled in automatically from Sections when you save (used for sorting the list).
   - name: kind
     label: Kind
     type: string
@@ -201,8 +211,8 @@ content:
     description: Featured places sort to the top of their section.
   - name: visits
     label: Visits
-    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set per section on the "Sections on the site"
-      page.
+    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set
+      per section on the "Sections on the site" page.
     type: object
     list:
       collapsible:
@@ -356,12 +366,13 @@ content:
   - name: enabled
     label: Show holiday decorations
     type: boolean
-    description: Master switch. Off = no decorations on any day. **[Preview any holiday](https://astoria.food/holidays.html)** — every holiday with its next dates
-      and a one-click preview.
+    description: Master switch. Off = no decorations on any day. **[Preview any holiday](https://astoria.food/holidays.html)**
+      — every holiday with its next dates and a one-click preview.
   - name: holidays
     label: Holidays
     type: object
-    description: '**[Preview any holiday](https://astoria.food/holidays.html)** — opens a list of every holiday with a Preview button for each.'
+    description: '**[Preview any holiday](https://astoria.food/holidays.html)** — opens a list of every holiday with a Preview
+      button for each.'
     list:
       collapsible:
         collapsed: true
@@ -371,7 +382,8 @@ content:
       label: Name
       type: string
       required: true
-      description: 'Shown to visitors in "Today''s decorations: …" [Preview any holiday](https://astoria.food/holidays.html) (opens in a new tab).'
+      description: 'Shown to visitors in "Today''s decorations: …" [Preview any holiday](https://astoria.food/holidays.html)
+        (opens in a new tab).'
     - name: show
       label: Decorate for this holiday
       type: boolean
@@ -443,7 +455,8 @@ content:
     - name: offset
       label: Offset (days)
       type: number
-      description: 'Move the date: with "Days from Easter", -47 is Mardi Gras; with "Nth weekday", +1 after Thanksgiving is Buy Nothing Day.'
+      description: 'Move the date: with "Days from Easter", -47 is Mardi Gras; with "Nth weekday", +1 after Thanksgiving is
+        Buy Nothing Day.'
     - name: season
       label: Equinox / solstice
       type: select
@@ -462,7 +475,8 @@ content:
       label: Dates
       type: string
       list: true
-      description: 'For "A list of dates": one date per box, as YYYY-MM-DD (e.g. 2028-01-26). Add next years'' dates before they run out.'
+      description: 'For "A list of dates": one date per box, as YYYY-MM-DD (e.g. 2028-01-26). Add next years'' dates before
+        they run out.'
     - name: length
       label: Lasts (days)
       type: number
@@ -564,7 +578,8 @@ content:
       label: Light colors
       type: string
       list: true
-      description: 'Colors for the string of lights, as hex codes like #e23b3b. Leave empty for a quiet day of remembrance (icon only, no lights).'
+      description: 'Colors for the string of lights, as hex codes like #e23b3b. Leave empty for a quiet day of remembrance
+        (icon only, no lights).'
     - name: extras
       label: Extra skyline decorations
       type: select

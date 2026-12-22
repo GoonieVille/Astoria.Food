@@ -7,5 +7,8 @@
   "website": "",
   "address": "490 W Marine Dr",
   "featured": false,
-  "visits": []
+  "visits": [],
+  "section_list": "Food",
+  "last_visited": "",
+  "last_updated": ""
 }

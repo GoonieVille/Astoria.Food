@@ -6,5 +6,8 @@
   "kind": "Pier 39",
   "address": "100 39th St",
   "skip_google": false,
-  "featured": false
+  "featured": false,
+  "section_list": "Beer",
+  "last_visited": "",
+  "last_updated": ""
 }

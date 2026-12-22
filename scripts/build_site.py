@@ -18,7 +18,7 @@ Outputs
 Housekeeping it does in content/ and .pages.yml:
 - stamps a "posted" date (today, Pacific time) on any new visit, and today's date as the
   visit date if that was left blank
-- fills the read-only Last visited / Last updated columns and a missing address (from Google)
+- fills the read-only Section(s) / Last visited / Last updated columns and a missing address (from Google)
 - gives a new section an id, and keeps the Sections picker in .pages.yml in step with the
   section names and order in content/sections.json
 
@@ -197,6 +197,9 @@ def sync_pages_yml(secs):
 
 def build_entries(google, touched, valid_ids, first_id):
     out = []
+    secs = (load(p("content", "sections.json"), {}) or {}).get("sections") or []
+    sec_names = {x["id"]: (x.get("name") or x["id"]) for x in secs if x.get("id")}
+    sec_pos = {x["id"]: i for i, x in enumerate(secs) if x.get("id")}
     for path in sorted(glob.glob(p("content", "places", "*.json"))):
         pid = os.path.splitext(os.path.basename(path))[0]
         place = load(path)
@@ -224,6 +227,7 @@ def build_entries(google, touched, valid_ids, first_id):
         order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
         visits = [visits[i] for i in order]
         cols = {
+            "section_list": ", ".join(sec_names[t] for t in sorted(tags, key=sec_pos.get)),
             "last_visited": (stored_date(visits[0].get("visited")) if visits else "") or "",
             "last_updated": max((v.get("posted") or "" for v in visits), default=""),
         }
