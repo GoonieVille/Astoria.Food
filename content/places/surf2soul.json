@@ -6,14 +6,15 @@
   "kind": "Food truck · Southern",
   "website": "https://www.instagram.com/surf2souloregon/",
   "address": "395 11th St",
+  "skip_google": false,
+  "last_visited": "2026-02-11",
+  "last_updated": "2026-02-11",
   "featured": false,
   "visits": [
     {
       "visited": "2/11/2026",
-      "review": "Another local food truck without a web presence, but you can find 'em on the socials. Great southern influenced belly-warmers like shrimp and grits or chicken and waffles (sooo good!). Truly the nicest truck in the area.",
+      "review": "Southern influenced belly-warmers like shrimp and grits, po-boys, hush puppies or chicken and waffles (sooo good!). The portions are big too! I usually eat half and save the other half for later. Truly the nicest truck in the area.",
       "posted": "2026-02-11"
     }
-  ],
-  "last_visited": "2026-02-11",
-  "last_updated": "2026-02-11"
+  ]
 }
