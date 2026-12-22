@@ -65,6 +65,7 @@
 <main class="wrap" id="main"><p class="muted">Loading…</p></main>
 <footer><div class="wrap" id="foot">Ratings and review are mine, from my most recent visit.</div></footer>
 <script>
+const pinOK=(l,g)=>{const n=a=>((String(a||'').match(/\b\d+[A-Za-z]?\b/)||[''])[0]);return !l.address||!g.address||n(l.address)===n(g.address);};
 (async function(){
   const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const it = s => esc(s).replace(/\*([^*]+)\*/g,'<em>$1</em>').replace(/\n+/g,'<br>');
@@ -86,7 +87,7 @@
     if(/^regularly$/i.test(v)) return 'Regularly'; return v; };
   const m = l.mine;
   const mq = encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR');
-  const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${mq}${l.google&&l.google.placeId?`&destination_place_id=${l.google.placeId}`:''}`;
+  const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${mq}${l.google&&l.google.placeId&&pinOK(l,l.google)?`&destination_place_id=${l.google.placeId}`:''}`;
   head.innerHTML += `
     <div class="kind">${esc([l.kind, section].filter(Boolean).join(' · '))}</div>
     <h1>${esc(l.name)}</h1>

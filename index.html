@@ -187,6 +187,7 @@
 </div></footer>
 
 <script>
+const pinOK=(l,g)=>{const n=a=>((String(a||'').match(/\b\d+[A-Za-z]?\b/)||[''])[0]);return !l.address||!g.address||n(l.address)===n(g.address);};
 const PREVIEW = false;
 (async function(){
   let data;
@@ -222,7 +223,7 @@ const PREVIEW = false;
   }
   function directions(l){
     const g = l.google||{};
-    const url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId?`&destination_place_id=${g.placeId}`:''}`;
+    const url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(l.name+(l.address?', '+l.address:'')+', Astoria, OR')}${g.placeId&&pinOK(l,g)?`&destination_place_id=${g.placeId}`:''}`;
     return `<a class="maplink" href="${esc(url)}" target="_blank" rel="noopener" title="Directions to ${esc(l.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>`;
   }
   function visitedText(l){
