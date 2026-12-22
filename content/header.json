@@ -10,17 +10,11 @@
     {
       "question": "Why does this site exist?",
       "answer": [
-        "That's simple; I love this town and I want visitors to have the best possible experience while they're here."
+        "That's simple; I love this town and I want visitors to have the best possible experience while they're here.\nI started writing these reviews years ago for friends who were planning visits to Astoria. For a long time, everything was in a Google doc. It finally got so cumbersome to share and update the doc that I decided to put it all on the web. \nNow the entire internet can enjoy my opinions!"
       ]
     },
     {
-      "question": "Should I trust your opinions?",
-      "answer": [
-        "Sure! My mom does!"
-      ]
-    },
-    {
-      "question": "Where did you get your information about *XYZ*?",
+      "question": "Where did you get your information about......?",
       "answer": [
         "My reviews are based on my experiences. If I haven't visited somewhere, you won't find a review of it here. You may have had a different experience from mine or you may have something more to say and that's fine. If you find something wonderful that's missing from this site, I either haven't been there enough times to write up anything useful or maybe I haven't enjoyed it yet."
       ]
@@ -35,6 +29,18 @@
       "question": "Who are you?",
       "answer": [
         "I'm an Astorian who cares about how people experience the town I love. This site is about Astoria, it's not about me."
+      ]
+    },
+    {
+      "question": "Should I trust your opinions?",
+      "answer": [
+        "Sure! My mom does!"
+      ]
+    },
+    {
+      "question": "Are you affiliated with......?",
+      "answer": [
+        "No. I don't own a business in or around Astoria. I'm not employed by a business in or around Astoria. I don't take money from any businesses in or around Astoria.\n"
       ]
     }
   ]
