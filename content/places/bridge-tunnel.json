@@ -3,15 +3,21 @@
   "section": "beer",
   "kind": "Bottle shop · Taproom",
   "website": "https://www.facebook.com/beers4all/",
-  "address": "",
+  "last_visited": "Regularly",
+  "last_updated": "2026-12-21",
   "featured": false,
   "visits": [
     {
       "visited": "Regularly",
       "review": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
+      "food": "5",
+      "food_note": "Best beer selection in town. Most of the \"events\" that happen here are tap takeovers - where a brewery comes in to show off their beer, taking over a few of the taps so that customers can sample. B&T has quite a few of these, featuring brewers from all over the country, although most are based in the Pacific Northwest.\nAfter a few visits, you'll start to tune in to the unofficial events. There are D&D tournaments in the back room, bottle shares (customers bringing in epic bottles of beer to share with each other), and various other get-togethers.",
+      "service": "5",
+      "service_note": "95% of the time, you'll be served by Dwayne, the owner/proprietor. For the first handful of years, he came in seven days a week from 11am to 9pm and manned the taps. He's a machine. These days, he has a few trusted friends who watch over things once in a while. For example, his wife Pam will take over for a bit so he can go get lunch. But most of the time you get Dwayne. And if you have questions about beer - **any** questions about beer - just as Dwayne.",
+      "other_label": "Local flavor",
+      "other": "5",
+      "other_note": "B&T has gained a reputation with beer drinkers and brewers that goes well beyond Astoria. So while you may run into folks from around the world while you're here, it's more likely that you'll sit down next to a local who can tell you stories. Listen. ",
       "posted": "2026-12-21"
     }
-  ],
-  "last_visited": "Regularly",
-  "last_updated": "2026-12-21"
+  ]
 }
