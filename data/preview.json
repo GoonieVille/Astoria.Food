@@ -657,13 +657,14 @@
     },
     {
       "id": "gaetanos",
-      "name": "Gaetano's",
+      "name": "Gaetano's Market & Deli",
       "sections": [
-        "food"
+        "food",
+        "shopping"
       ],
       "section": "food",
       "kind": "Italian Deli · Market",
-      "review": "This deli belongs in the list with my favorite restaurants in town. In fact, this is a good time to point out that the entire neighborhood around Gaetano's is packed with great choices for food and drink. The sandwiches here are excellent and they have a nice deli case with salads, cold cuts, cheeses and multiple options for noshing.",
+      "review": "This deli belongs in the list with my favorite restaurants in town. Gaetano's sandwiches are excellent and they have a great deli case with salads, cold cuts, cheeses and multiple options for noshing. Their dry goods include pasta, olive oil, and tons of Italian specialty foods. You should also know that the entire neighborhood around Gaetano's is packed with great choices for food and drink and you can always buy something from another spot and duck into Gaetano's to eat it out of the rain.",
       "status": "reviewed",
       "lastVisited": "2026-11-20",
       "posted": "2026-11-20",
@@ -1447,6 +1448,29 @@
     }
   ],
   "shopping": [
+    {
+      "id": "gaetanos",
+      "name": "Gaetano's Market & Deli",
+      "sections": [
+        "food",
+        "shopping"
+      ],
+      "section": "food",
+      "kind": "Italian Deli · Market",
+      "review": "This deli belongs in the list with my favorite restaurants in town. Gaetano's sandwiches are excellent and they have a great deli case with salads, cold cuts, cheeses and multiple options for noshing. Their dry goods include pasta, olive oil, and tons of Italian specialty foods. You should also know that the entire neighborhood around Gaetano's is packed with great choices for food and drink and you can always buy something from another spot and duck into Gaetano's to eat it out of the rain.",
+      "status": "reviewed",
+      "lastVisited": "2026-11-20",
+      "posted": "2026-11-20",
+      "website": "https://www.gaetanosmarketanddeli.com/",
+      "google": {
+        "placeId": "ChIJyZtfvlR7k1QRl86r6TOOZko",
+        "rating": 4.8,
+        "count": 232,
+        "url": "https://maps.google.com/?cid=5361128760045981335&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "asOf": "2026-12-21",
+        "matchedName": "Gaetano's Market & Deli"
+      }
+    },
     {
       "id": "audrey-long-ceramics-astoria-visual-arts",
       "name": "Audrey Long Ceramics & Astoria Visual Arts",
