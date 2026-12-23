@@ -9,13 +9,12 @@
   "address": "1390 Duane St",
   "skip_google": false,
   "photo": "/images/places/img-0543.jpeg",
-  "last_visited": "Regularly",
-  "last_updated": "2026-12-21",
-  "featured": false,
+  "summary": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
+  "visited": "Regularly",
+  "featured": true,
   "visits": [
     {
       "visited": "Regularly",
-      "posted": "2026-12-21",
       "ratings": [
         {
           "what": "food",
@@ -33,9 +32,10 @@
           "note": "B&T has gained a reputation with beer drinkers and brewers that goes well beyond Astoria. So while you may run into folks from around the world while you're here, it's more likely that you'll sit down next to a local who can tell you stories. Listen. ",
           "label": "Local flavor"
         }
-      ]
+      ],
+      "posted": "2026-12-21"
     }
   ],
-  "summary": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
-  "visited": "Regularly"
+  "last_visited": "Regularly",
+  "last_updated": "2026-12-21"
 }
