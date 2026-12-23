@@ -147,7 +147,7 @@ const pinOK=(l,g)=>{const n=a=>((String(a||'').match(/\b\d+[A-Za-z]?\b/)||[''])[
   const top = (l.reports||[]).find(r=>r.mine&&r.mine.overall!=null);   // the report the overall rating comes from
   const report = r => {
     const m = r.mine||{}, photos = r.photos||[], cats = {food:'', service:'', other:''};
-    parts(m).forEach(({k,name,pct})=>{ cats[k] = `<div class="cat"><h2><span>${esc(name)}${pct&&r===top?` <span class="weight">(Counts ${pct} toward the Overall Rating above)</span>`:''}</span>${pct?pstars(m[k]):''}</h2>${m[k+'Note']?`<p>${it(m[k+'Note'])}</p>`:''}</div>`; });
+    parts(m).forEach(({k,name,pct})=>{ cats[k] = `<div class="cat"><h2><span>${esc(name)}${pct&&r===top?` <span class="weight">(Counts ${pct} toward My Overall Rating above)</span>`:''}</span>${pct?pstars(m[k]):''}</h2>${m[k+'Note']?`<p>${it(m[k+'Note'])}</p>`:''}</div>`; });
     const gallery = photos.length ? `<div class="report-photos">${photos.map((src,i)=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" loading="lazy" alt="${esc(l.name.trim())}, ${esc(r.heading)}: photo ${i+1} of ${photos.length}"></a>`).join('')}</div>` : '';
     return `<section class="review"><h2>${esc(r.heading)}</h2><div class="cats">${cats.food}${gallery}${cats.service}${cats.other}</div></section>`;   // photos go right below Food
   };

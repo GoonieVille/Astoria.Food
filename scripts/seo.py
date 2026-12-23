@@ -328,7 +328,7 @@ def render_report(l, report, sets_overall):
     """sets_overall: this is the report the overall rating at the top of the page comes from."""
     m = report.get("mine") or {}
     blocks = {k: f'<div class="cat"><h2><span>{esc(name)}'
-                 + (f' <span class="weight">(Counts {pct} toward the Overall Rating above)</span>' if pct and sets_overall else "")
+                 + (f' <span class="weight">(Counts {pct} toward My Overall Rating above)</span>' if pct and sets_overall else "")
                  + "</span>" + (pstars(m[k]) if pct else "") + "</h2>"
                  + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>"
               for k, name, pct in rating_parts(m)}
