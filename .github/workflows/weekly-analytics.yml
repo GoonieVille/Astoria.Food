@@ -1,0 +1,42 @@
+name: Weekly analytics
+
+# Every Saturday before the morning brief (about 3:15 am Pacific in winter, 4:15 am in summer).
+on:
+  schedule:
+    - cron: "15 11 * * 6"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Google auth library
+        run: pip install google-auth requests
+      - name: Collect GoatCounter, Google Search Console and Bing numbers
+        env:
+          GOATCOUNTER_API_KEY: ${{ secrets.GOATCOUNTER_API_KEY }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/analytics.py
+      - name: Commit the report
+        run: |
+          git config user.name "cms-bot"
+          git config user.email "cms-bot@users.noreply.github.com"
+          git add reports/analytics.json reports/analytics.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Weekly analytics report"
+          git pull --rebase origin main
+          git push
