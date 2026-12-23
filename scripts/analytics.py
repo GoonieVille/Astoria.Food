@@ -57,14 +57,22 @@ def goatcounter(key):
     h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
     (s, e), (ps, pe) = week(TODAY - datetime.timedelta(days=1))
 
+    problems = []
+
     def q(path, start, end, **extra):
-        params = {"start": start.isoformat(), "end": (end + datetime.timedelta(days=1)).isoformat(), **extra}
-        return get_json(f"{GOAT}{path}?{urllib.parse.urlencode(params)}", h)
+        params = {"start": start.isoformat() + "T00:00:00Z", "end": end.isoformat() + "T23:59:59Z", **extra}
+        try:
+            return get_json(f"{GOAT}{path}?{urllib.parse.urlencode(params)}", h)
+        except urllib.error.HTTPError as err:
+            problems.append(f"{path}: {err.code} {err.read().decode('utf-8', 'replace')[:120]}")
+            return {}
 
     tot = q("/stats/total", s, e)
     prev = q("/stats/total", ps, pe)
     hits = q("/stats/hits", s, e, limit=100).get("hits", [])
     refs = q("/stats/toprefs", s, e, limit=10).get("stats", [])
+    if len(problems) == 4:
+        raise RuntimeError("; ".join(problems))
     nm = names()
     pages, clicks = [], []
     for x in hits:
@@ -83,6 +91,7 @@ def goatcounter(key):
         "daily": daily,
         "top_pages": sorted(pages, key=lambda x: -x["count"])[:8],
         "top_clicks": sorted(clicks, key=lambda x: -x["count"])[:8],
+        "problems": problems,
         "top_referrers": sorted(({"name": r.get("name") or "(direct / unknown)", "count": r.get("count", 0)} for r in refs), key=lambda x: -x["count"])[:8],
     }
 
@@ -169,6 +178,8 @@ def summary(out):
             L.append("- Came from: " + "; ".join(f"{r['name']} ({r['count']})" for r in g["top_referrers"][:5]))
         if g["top_clicks"]:
             L.append("- Most-tapped buttons: " + "; ".join(f"{c['what']} for {c['place']} ({c['count']})" for c in g["top_clicks"][:5]))
+        if g.get("problems"):
+            L.append("- Some GoatCounter numbers failed: " + "; ".join(g["problems"]))
     else:
         L.append(f"- Not available: {g}")
     for key, title in (("google", "Google Search"), ("bing", "Bing")):
