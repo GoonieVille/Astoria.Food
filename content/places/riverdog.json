@@ -1,0 +1,17 @@
+{
+  "name": "Riverdog",
+  "sections": [
+    "shopping"
+  ],
+  "kind": "Pets · Shopping",
+  "website": "https://www.facebook.com/riverdogastoria/",
+  "address": "1389 Duane St.",
+  "skip_google": false,
+  "photo": "/images/places/img-0542.jpeg",
+  "featured": false,
+  "visits": [
+    {
+      "review": "Riverdog is our hometown pet store. Not only will you find a great selection of toys, treats and food for your four-legged companion, you can also visit with adoptable cats and dogs from the Clatsop County Animal Shelter. These folks work closely with our no-kill animal shelter to ensure that pets find good homes."
+    }
+  ]
+}
