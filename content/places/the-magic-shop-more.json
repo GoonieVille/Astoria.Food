@@ -1,0 +1,22 @@
+{
+  "name": "The Magic Shop & More",
+  "sections": [
+    "shopping"
+  ],
+  "kind": "Magic · Shopping",
+  "website": "https://www.themagicshopandmore.com/",
+  "address": "1125 Commercial St.",
+  "skip_google": false,
+  "photo": "/images/places/img-0533.jpeg",
+  "featured": false,
+  "visits": [
+    {
+      "review": "Curious about magic? Seth is an imposing ginger magician with a well-stocked shop and nimble fingers. He doesn't just *sell* magic, he also does shows all around town and at local festivals. I guarantee you'll be surprised - whether at how comprehensive his stock is or at whatever he has up his sleeve when you visit.",
+      "service": "5",
+      "service_note": "He'll find what you need - even if you don't know what it is. ",
+      "other_label": "Charm",
+      "other": "5",
+      "other_note": "Honestly, who expects to find a real magic shop in a little town on the Oregon coast? Like so many other Astorian oddities, it works because it's charming and very well done."
+    }
+  ]
+}
