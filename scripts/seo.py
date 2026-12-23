@@ -303,14 +303,35 @@ def it(s):
     return re.sub(r"\n+", "<br>", re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(s)))
 
 
-def report_photos(l):
-    photos = l.get("reportPhotos") or []
+def report_photos(l, report):
+    photos = report.get("photos") or []
     if not photos:
         return ""
     return '<div class="report-photos">' + "".join(
         f'<a href="{esc(src)}" target="_blank" rel="noopener"><img src="{esc(src)}" loading="lazy" '
-        f'alt="{esc(l["name"])}: photo {i} of {len(photos)} from this report"></a>'
+        f'alt="{esc(l["name"].strip())}, {esc(report["heading"])}: photo {i} of {len(photos)}"></a>'
         for i, src in enumerate(photos, 1)) + "</div>"
+
+
+WEIGHTS = {"food": .4, "service": .4, "other": .2}
+
+
+def rating_parts(m):
+    """[(kind, its name, its share of the overall rating, or "" without stars)] for what was reviewed."""
+    kinds = [k for k in WEIGHTS if m.get(k) is not None or m.get(k + "Note")]
+    total = sum(WEIGHTS[k] for k in kinds if m.get(k) is not None)
+    names = {"food": "Food", "service": "Service", "other": m.get("otherLabel") or "Other"}
+    return [(k, names[k], f"{round(WEIGHTS[k] / total * 100)}%" if m.get(k) is not None else "") for k in kinds]
+
+
+def render_report(l, report):
+    m = report.get("mine") or {}
+    blocks = {k: f'<div class="cat"><h2><span>{esc(name)}'
+                 + (f' <span class="weight">{pct}</span></span>{pstars(m[k])}</h2>' if pct else "</span></h2>")
+                 + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>"
+              for k, name, pct in rating_parts(m)}
+    inner = blocks.pop("food", "") + report_photos(l, report) + "".join(blocks.values())   # photos go right below Food
+    return f'<section class="review"><h2>{esc(report["heading"])}</h2><div class="cats">{inner}</div></section>'
 
 
 def place_css():
@@ -377,27 +398,15 @@ def place_page(l, data, css, fold):
         facts.append(f'<a href="{esc(g["url"])}" target="_blank" rel="noopener">Google{" " + js_num(g["rating"]) + "★" if g.get("rating") else ""}</a>')
     posted = f'<div class="posted">Review posted {esc(visited_label(l["posted"][:7]))}</div>' if l.get("posted") else ""
     overall = ""
-    blocks = {}
     foot = "Review is mine, from my most recent visit."
     if m:
         overall = (f'<div class="overall"><span class="big">{js_num(m["overall"])}</span><div>{pstars(m["overall"])}'
                    "<small>My overall rating</small></div></div>")
-        W = {"food": .4, "service": .4, "other": .2}
-        rated = [k for k in W if m.get(k) is not None]
-        total = sum(W[k] for k in rated) or 1
-        pct = lambda k: f"{round(W[k] / total * 100)}%"
-        label = {"food": "Food", "service": "Service", "other": m.get("otherLabel") or "Other"}
-        blocks = {k: (
-            f'<div class="cat"><h2><span>{esc(label[k])} <span class="weight">{pct(k)}</span></span>{pstars(m[k])}</h2>'
-            + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>") for k in rated}
-        if rated:
-            parts = [f"{(m.get('otherLabel') or 'Other').lower() if k == 'other' else k} {pct(k)}" for k in rated]
-            joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
-            foot = f"Ratings and review are mine, from my most recent visit. My overall rating weighs {joined}."
+        parts = [f"{name.lower()} {pct}" for _, name, pct in rating_parts(m) if pct]
+        joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+        foot = f"Ratings and reviews are mine. My overall rating is from the latest visit I gave stars and weighs {joined}."
     photo = (f'<div class="hero-photo"><img src="{esc(l["photo"])}" alt="{esc(l.get("photo_alt") or l["name"])}"></div>' if l.get("photo") else "")
-    visit = blocks.pop("food", "") + report_photos(l) + "".join(blocks.values())   # photos go right below Food
-    if visit:
-        visit = f'<section class="review"><h2>{esc(l["experience"])}</h2><div class="cats">{visit}</div></section>'
+    reports = "".join(render_report(l, x) for x in l.get("reports") or [])
     extra_css = ".others{margin-top:36px;font-size:.95rem}.others a{color:inherit}"
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -426,7 +435,7 @@ def place_page(l, data, css, fold):
     <div class="facts">{''.join(facts)}</div>
     {posted}
     {overall}</div></header>
-<main class="wrap">{photo}<section class="review"><h2>About {esc(l['name'].strip())}</h2><p id="summary">{it(l['review'])}</p></section>{visit}
+<main class="wrap">{photo}<section class="review"><h2>About {esc(l['name'].strip())}</h2><p id="summary">{it(l['review'])}</p></section>{reports}
 <p class="others"><a href="/#{esc(first)}">More {esc(section.lower() or 'places')} in Astoria →</a></p></main>
 {fold}
 <footer><div class="wrap">{esc(foot)} One local's opinions about eating and drinking in Astoria, Oregon — <a href="/">astoria.food</a>.</div></footer>
