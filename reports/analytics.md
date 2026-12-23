@@ -1,12 +1,19 @@
 # astoria.food — weekly analytics (2026-12-22)
 
 ## Visits (GoatCounter)
-- Not available: skipped — the GOATCOUNTER_API_KEY secret isn't set up yet
+- Not available: error 404: {"error":"not found"}
 
 ## Google Search
-- Not available: skipped — the GSC_SERVICE_ACCOUNT_JSON secret isn't set up yet
+- Not available: error 403: {
+  "error": {
+    "code": 403,
+    "message": "User does not have sufficient permission for site 'sc-domain:astoria.food'. See also: https://support.google.com/webmasters/answer/2451999.",
+    "errors": [
+      {
+        "message": "User does not have sufficient permission for site 'sc-domain:astor
 
 ## Bing
-- Not available: skipped — the BING_WEBMASTER_API_KEY secret isn't set up yet
+- 2026-12-15 to 2026-12-21: **0 clicks** from search, shown in results 0 times.
+- No search data yet (normal for the first few weeks).
 
 Google's numbers run about 3 days behind; Bing updates in weekly batches.
