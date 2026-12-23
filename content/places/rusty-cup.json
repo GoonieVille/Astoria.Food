@@ -3,9 +3,14 @@
   "sections": [
     "coffee"
   ],
+  "section_list": "Coffee",
   "kind": "Coffee",
   "website": "https://www.rustycupastoria.com/",
   "address": "1213 Commercial St",
+  "skip_google": false,
+  "photo": "/images/places/img-0536.jpeg",
+  "last_visited": "Regularly",
+  "last_updated": "2026-12-21",
   "featured": false,
   "visits": [
     {
@@ -13,8 +18,5 @@
       "review": "I have to be honest; I'm a coffee snob. I buy whole beans, grind them myself and usually have a pourover every morning. I'm not so picky that I can't enjoy coffee in a coffee shop, but I have favorites. They make drip and espresso and everything else, but I'll usually get a pourover or an Aeropress. It's worth the wait and they have solid beans as well.",
       "posted": "2026-12-21"
     }
-  ],
-  "last_visited": "Regularly",
-  "last_updated": "2026-12-21",
-  "section_list": "Coffee"
+  ]
 }
