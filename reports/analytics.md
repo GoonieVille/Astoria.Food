@@ -1,7 +1,7 @@
 # astoria.food — weekly analytics (2026-12-22)
 
 ## Visits (GoatCounter)
-- Not available: error 404: {"error":"not found"}
+- 2026-12-15 to 2026-12-21: **0 page views**; 0 button taps.
 
 ## Google Search
 - Not available: error 403: {
