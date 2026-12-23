@@ -324,10 +324,12 @@ def rating_parts(m):
     return [(k, names[k], f"{round(WEIGHTS[k] / total * 100)}%" if m.get(k) is not None else "") for k in kinds]
 
 
-def render_report(l, report):
+def render_report(l, report, sets_overall):
+    """sets_overall: this is the report the overall rating at the top of the page comes from."""
     m = report.get("mine") or {}
     blocks = {k: f'<div class="cat"><h2><span>{esc(name)}'
-                 + (f' <span class="weight">{pct}</span></span>{pstars(m[k])}</h2>' if pct else "</span></h2>")
+                 + (f' <span class="weight">(Counts {pct} toward the Overall Rating above)</span>' if pct and sets_overall else "")
+                 + "</span>" + (pstars(m[k]) if pct else "") + "</h2>"
                  + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>"
               for k, name, pct in rating_parts(m)}
     inner = blocks.pop("food", "") + report_photos(l, report) + "".join(blocks.values())   # photos go right below Food
@@ -406,7 +408,9 @@ def place_page(l, data, css, fold):
         joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
         foot = f"Ratings and reviews are mine. My overall rating is from the latest visit I gave stars and weighs {joined}."
     photo = (f'<div class="hero-photo"><img src="{esc(l["photo"])}" alt="{esc(l.get("photo_alt") or l["name"])}"></div>' if l.get("photo") else "")
-    reports = "".join(render_report(l, x) for x in l.get("reports") or [])
+    all_reports = l.get("reports") or []
+    top = next((x for x in all_reports if "overall" in (x.get("mine") or {})), None)
+    reports = "".join(render_report(l, x, x is top) for x in all_reports)
     extra_css = ".others{margin-top:36px;font-size:.95rem}.others a{color:inherit}"
     return f"""<!DOCTYPE html>
 <html lang="en">
