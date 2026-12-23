@@ -1,0 +1,20 @@
+{
+  "name": "Fulio's",
+  "sections": [
+    "food"
+  ],
+  "kind": "Italian",
+  "website": "https://www.facebook.com/Fulios/",
+  "address": "1149 Commercial St.",
+  "skip_google": false,
+  "featured": false,
+  "visits": [
+    {
+      "review": "Dropped in for dinner on a cold winter night when no one else was open. It was fine. We had the chicken piccata and rack of lamb. The asparagus that came with both dishes was cooked perfectly, as was the lamb. Unfortunately, that's where the good news ends. The lamb was disappointing simply because it was flavorless. The texture was perfect - both of the lamb and the sauce that clung to it. It just didn't have any flavor. The chicken was worse. Limp breading sloughed off of the chicken in a delicious butter, lemon and caper sauce. And the chicken was tough, although that may not have been the chef's fault. It seemed to have been cooked properly, but it was still tough and woody, which is a problem that crops up in industrial farmed chicken.",
+      "food": "2",
+      "food_note": "Between the bland lamb and just-palatable chicken, I can't give it more than a 2-star rating this time.",
+      "service": "5",
+      "service_note": "Service was prompt and attentive."
+    }
+  ]
+}
