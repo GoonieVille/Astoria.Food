@@ -3,9 +3,14 @@
   "sections": [
     "food"
   ],
+  "section_list": "Food",
   "kind": "Indian · Nepalese",
   "website": "https://www.facebook.com/himaniindian/",
   "address": "Sanborn Building, 1044 Marine Dr",
+  "skip_google": false,
+  "photo": "/images/places/img-0531.jpeg",
+  "last_visited": "2024-11-29",
+  "last_updated": "2024-11-29",
   "featured": false,
   "visits": [
     {
@@ -13,8 +18,5 @@
       "review": "Vegetarians and carnivores alike will find something to love here. They carry mostly Northern Indian cuisine, but a few Southern specials show up from time to time. The cook is from Nepal, so the occasional Nepalese influence sneaks in as well.",
       "posted": "2024-11-29"
     }
-  ],
-  "last_visited": "2024-11-29",
-  "last_updated": "2024-11-29",
-  "section_list": "Food"
+  ]
 }
