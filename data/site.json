@@ -1573,6 +1573,22 @@
       }
     },
     {
+      "id": "the-magic-shop-more",
+      "name": "The Magic Shop & More",
+      "sections": [
+        "shopping"
+      ],
+      "kind": "Magic · Shopping",
+      "review": "Curious about magic? Seth is an imposing ginger magician with a well-stocked shop and nimble fingers. He doesn't just *sell* magic, he also does shows all around town and at local festivals. I guarantee you'll be surprised - whether at how comprehensive his stock is or at whatever he has up his sleeve when you visit.",
+      "status": "reviewed",
+      "lastVisited": "2026-12-22",
+      "posted": "2026-12-22",
+      "website": "https://www.themagicshopandmore.com/",
+      "address": "1125 Commercial St.",
+      "photo": "/images/web/img-0533.jpg",
+      "page": "magic-shop-and-more"
+    },
+    {
       "id": "the-triangle-tavern",
       "name": "The Triangle Tavern",
       "sections": [
