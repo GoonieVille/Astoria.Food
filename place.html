@@ -147,7 +147,7 @@ const pinOK=(l,g)=>{const n=a=>((String(a||'').match(/\b\d+[A-Za-z]?\b/)||[''])[
   const cats = m ? `<div class="cats">${cat('food','Food',pct('food'))}${cat('service','Service',pct('service'))}${cat('other',m.otherLabel||'Other',pct('other'))}</div>` : '';
   main.innerHTML = (l.photo?`<div class="hero-photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}"></div>`:'')
     + (l.review?`<section class="review"><h2>About ${esc(l.name.trim())}</h2><p id="summary">${it(l.review)}</p></section>`:'')
-    + (cats||gallery?`<section class="review"><h2>My latest visit</h2>${cats}${gallery}</section>`:'');
+    + (cats||gallery?`<section class="review"><h2>${esc(l.experience)}</h2>${cats}${gallery}</section>`:'');
   foldSummary();
 })();
 </script>

@@ -95,6 +95,18 @@ def stored_date(v):
     return v or None
 
 
+def experience_heading(date):
+    """Heading for the meal review, from a stored_date(). Never says more than the date does."""
+    date = date or ""
+    m = re.fullmatch(r"\d\d(\d\d)-(\d\d)-(\d\d)", date)
+    if m:
+        return f"My experience on {m[2]}/{m[3]}/{m[1]}"
+    m = re.fullmatch(r"(\d{4})-(\d\d)", date)
+    if m:
+        return f"My experience in {datetime.date(int(m[1]), int(m[2]), 1):%B %Y}"
+    return "My experience as a regular" if date == "Regularly" else "My experience"
+
+
 def num(x):
     try:
         n = float(x)
@@ -261,6 +273,7 @@ def build_entries(google, touched, valid_ids, first_id):
             lv = stored_date(latest.get("visited"))
             if lv:
                 L["lastVisited"] = lv
+            L["experience"] = experience_heading(lv)
             if latest.get("posted"):
                 L["posted"] = latest["posted"]
             m = mine(latest)

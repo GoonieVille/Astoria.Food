@@ -397,7 +397,7 @@ def place_page(l, data, css, fold):
     photo = (f'<div class="hero-photo"><img src="{esc(l["photo"])}" alt="{esc(l.get("photo_alt") or l["name"])}"></div>' if l.get("photo") else "")
     visit = cats + report_photos(l)
     if visit:
-        visit = f'<section class="review"><h2>My latest visit</h2>{visit}</section>'
+        visit = f'<section class="review"><h2>{esc(l["experience"])}</h2>{visit}</section>'
     extra_css = ".others{margin-top:36px;font-size:.95rem}.others a{color:inherit}"
     return f"""<!DOCTYPE html>
 <html lang="en">
