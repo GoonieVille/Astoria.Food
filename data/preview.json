@@ -1153,6 +1153,29 @@
       "address": "951 Commercial St."
     },
     {
+      "id": "luminari-arts",
+      "name": "Luminari Arts",
+      "sections": [
+        "shopping"
+      ],
+      "kind": "Shopping · Crafts",
+      "review": "Their website describes them as a \"gift and specialty shop\" which I really think is selling them short. Astoria is home to a surprising number of artists and creatives of all kinds. Luminari Arts is the retail outlet for a lot of that creative energy. Whether it's fiber, paper, jewelry or other arts, you'll find wild, weird and wonderful things in this hidden gem of a store.",
+      "status": "reviewed",
+      "lastVisited": "2026-12-22",
+      "posted": "2026-12-22",
+      "mine": {
+        "overall": 3.7,
+        "service": 3.0,
+        "serviceNote": "Sadly, the folks who staff the store often embody that Astoria creative spirit so much that they lose track of the realities of retail. In other words, sometimes the service here is \"challenged.\"",
+        "other": 5.0,
+        "otherNote": "If you were to take the creative spirit that permeates Astoria and distill it into a thing, it would look a lot like Luminari Arts.",
+        "otherLabel": "Local flavor"
+      },
+      "website": "https://www.luminariartsastoria.com/",
+      "address": "1296 Duane St.",
+      "photo": "/images/web/img-0539.jpg"
+    },
+    {
       "id": "maskerade",
       "name": "Masquerade",
       "sections": [
