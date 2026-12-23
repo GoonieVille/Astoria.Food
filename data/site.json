@@ -1279,6 +1279,22 @@
       "page": "portway"
     },
     {
+      "id": "riverdog",
+      "name": "Riverdog",
+      "sections": [
+        "shopping"
+      ],
+      "kind": "Pets · Shopping",
+      "review": "Riverdog is our hometown pet store. Not only will you find a great selection of toys, treats and food for your four-legged companion, you can also visit with adoptable cats and dogs from the Clatsop County Animal Shelter. These folks work closely with our no-kill animal shelter to ensure that pets find good homes.",
+      "status": "reviewed",
+      "lastVisited": "2026-12-22",
+      "posted": "2026-12-22",
+      "website": "https://www.facebook.com/riverdogastoria/",
+      "address": "1389 Duane St.",
+      "photo": "/images/web/img-0542.jpg",
+      "page": "riverdog"
+    },
+    {
       "id": "riverwalk-restaurant",
       "name": "Riverwalk Restaurant",
       "sections": [
