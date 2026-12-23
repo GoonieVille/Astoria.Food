@@ -226,14 +226,15 @@ content:
       type: string
       description: For example 12/15/2026, Dec, 2026 or Regularly. Leave blank to use today's date.
     - name: review
-      label: Review
+      label: Summary of the place
       type: text
-      description: Use *word* for italics.
+      description: What you'd tell a friend about the place overall. Shown on the card and at the top of the listing's page.
+        Leave blank to keep the summary from your previous report. Use *word* for italics.
     - name: photos
       label: Food photos
       type: image
-      description: As many as you like. They show under this report's review on the listing's page; drag to reorder. A report
-        with photos but no review or ratings doesn't replace your last one on the site.
+      description: As many as you like. They show below this report's ratings on the listing's page; drag to reorder. A report
+        with photos but no summary or ratings doesn't replace your last one on the site.
       options:
         multiple: true
         extensions:

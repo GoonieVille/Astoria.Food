@@ -25,6 +25,7 @@ Housekeeping it does in content/ and .pages.yml:
 
 The newest visit is the one posted most recently; on the same day, the one added later wins.
 A visit with photos but no review or ratings yet doesn't replace an earlier one.
+A visit's "review" is the summary of the place; if the newest visit has none, the last one written is used.
 Overall rating: food 40%, service 40%, other 20%, re-weighted over the rated categories.
 site.updated changes only when the content changes (not when Google ratings do).
 """
@@ -255,7 +256,7 @@ def build_entries(google, touched, valid_ids, first_id):
             L["kind"] = place["kind"]
         if visits:
             latest = visits[0]
-            L["review"] = (latest.get("review") or "").strip()
+            L["review"] = next((r for r in ((v.get("review") or "").strip() for v in visits) if r), "")
             L["status"] = "reviewed" if (latest.get("visited") or "").strip() else "initial"
             lv = stored_date(latest.get("visited"))
             if lv:
