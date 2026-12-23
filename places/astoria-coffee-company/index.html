@@ -46,10 +46,11 @@
   .cats{display:grid;gap:14px}
   .cat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
   .cat h2{font-size:1.7rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
-  .cat .pstars{font-size:1.25rem}
+  .cat .pstars{font-size:1.25rem;flex:none}
   .cat .pstars span{color:#d49a00}
   .cat p{margin:8px 0 0}
-  .weight{font:500 .8rem "Work Sans",sans-serif;color:var(--muted)}
+  .weight{font:500 .8rem/1.35 "Work Sans",sans-serif;color:var(--muted)}
+  @media(max-width:600px){.weight{display:block;margin-top:4px}}
   .review{margin-top:28px}
   .review h2{font-size:2rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin-bottom:10px}
   .review > p{margin:0}
