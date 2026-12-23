@@ -2,7 +2,8 @@
 
 Inputs (all edited in Pages CMS)
 - content/places/*.json  one file per listing (restaurant, bar, shop, place to skip…),
-                         with a list of visits and "sections" tags saying where it shows
+                         with a photo of the place, a list of visits ("Reports" in the CMS,
+                         each with its own food photos) and "sections" tags saying where it shows
 - content/sections.json  the card sections, in display order: id, name, publish switch,
                          intro text, which details each section's cards show, card style
 - content/more.json      the More section: heading, publish, intro and its pages (each
@@ -23,6 +24,7 @@ Housekeeping it does in content/ and .pages.yml:
   section names and order in content/sections.json
 
 The newest visit is the one posted most recently; on the same day, the one added later wins.
+A visit with photos but no review or ratings yet doesn't replace an earlier one.
 Overall rating: food 40%, service 40%, other 20%, re-weighted over the rated categories.
 site.updated changes only when the content changes (not when Google ratings do).
 """
@@ -147,6 +149,17 @@ def has_content(v):
     return any(str(x or "").strip() for k, x in v.items() if k != "posted")
 
 
+def visit_photos(v):
+    photos = v.get("photos") or []
+    if isinstance(photos, str):
+        photos = [photos]
+    return [x.strip() for x in photos if x and x.strip()]
+
+
+def only_photos(v):
+    return bool(visit_photos(v)) and not (v.get("review") or "").strip() and not mine(v)
+
+
 SHOW_KEYS = ("status", "last_visited", "my_rating", "google", "directions", "travelocity", "count")
 
 
@@ -226,6 +239,7 @@ def build_entries(google, touched, valid_ids, first_id):
         visits = [v for v in (place.get("visits") or []) if has_content(v)]
         order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
         visits = [visits[i] for i in order]
+        visits.sort(key=only_photos)  # stable: photo-only visits go after the written ones
         cols = {
             "section_list": ", ".join(sec_names[t] for t in sorted(tags, key=sec_pos.get)),
             "last_visited": (stored_date(visits[0].get("visited")) if visits else "") or "",
@@ -251,6 +265,8 @@ def build_entries(google, touched, valid_ids, first_id):
             m = mine(latest)
             if m:
                 L["mine"] = m
+            if visit_photos(latest):
+                L["reportPhotos"] = [web_photo(x) for x in visit_photos(latest)]
         else:
             L["status"] = "unreviewed"
         for k in ("website", "address", "photo_alt"):

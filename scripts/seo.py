@@ -303,6 +303,16 @@ def it(s):
     return re.sub(r"\n+", "<br>", re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(s)))
 
 
+def report_photos(l):
+    photos = l.get("reportPhotos") or []
+    if not photos:
+        return ""
+    return '<div class="report-photos">' + "".join(
+        f'<a href="{esc(src)}" target="_blank" rel="noopener"><img src="{esc(src)}" loading="lazy" '
+        f'alt="{esc(l["name"])}: photo {i} of {len(photos)} from this report"></a>'
+        for i, src in enumerate(photos, 1)) + "</div>"
+
+
 def place_css():
     html = open(p("place.html"), encoding="utf-8").read()
     return re.search(r"<style>(.*?)</style>", html, re.S).group(1)
@@ -407,7 +417,7 @@ def place_page(l, data, css):
     <div class="facts">{''.join(facts)}</div>
     {posted}
     {overall}</div></header>
-<main class="wrap">{photo}{cats}<section class="review"><h2>My review</h2><p>{it(l['review'])}</p></section>
+<main class="wrap">{photo}{cats}<section class="review"><h2>My review</h2><p>{it(l['review'])}</p>{report_photos(l)}</section>
 <p class="others"><a href="/#{esc(first)}">More {esc(section.lower() or 'places')} in Astoria →</a></p></main>
 <footer><div class="wrap">{esc(foot)} One local's opinions about eating and drinking in Astoria, Oregon — <a href="/">astoria.food</a>.</div></footer>
 </body>
