@@ -45,12 +45,18 @@
   .weight{font:500 .8rem "Work Sans",sans-serif;color:var(--muted)}
   .review{margin-top:28px}
   .review h2{font-size:2rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin-bottom:10px}
+  .review > p{margin:0}
+  .hero-photo + .review{margin-top:0}
+  .review .cats{margin:16px 0 28px}
+  .review .cat h2{font-size:1.7rem;border:0;padding:0;margin:0}
+  #summary.folded{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+  .more{font:600 .95rem "Work Sans",sans-serif;color:inherit;background:none;border:0;padding:6px 0;text-decoration:underline;cursor:pointer}
   .muted{color:var(--muted)}
   footer{background:var(--deep);color:#b8cfcc;padding:20px 0;font-size:.88rem}
   .posted{display:inline-block;margin-top:14px;background:var(--buoy);color:#13262b;font-weight:600;font-size:.85rem;padding:4px 10px;border-radius:999px}
   .hero-photo{margin:0 0 24px;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--line)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
-  .report-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,45%),1fr));gap:10px;margin-top:20px}
+  .report-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,45%),1fr));gap:10px}
   .report-photos a{display:block;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--line)}
   .report-photos img{width:100%;height:100%;object-fit:cover;display:block}
 </style>
@@ -67,6 +73,30 @@
 <header><div class="wrap" id="head"><a class="back" id="back" href="/">← All places</a></div></header>
 <main class="wrap" id="main"><p class="muted">Loading…</p></main>
 <footer><div class="wrap" id="foot">Ratings and review are mine, from my most recent visit.</div></footer>
+<script id="fold">
+// Fold a summary longer than three lines, with a button to open it. Without JavaScript it all shows.
+function foldSummary(){
+  const text = document.getElementById('summary');
+  if(!text) return;
+  const button = document.createElement('button');
+  button.type = 'button'; button.className = 'more';
+  button.setAttribute('aria-controls','summary');
+  let open = false;
+  const update = () => {
+    text.classList.add('folded');
+    button.hidden = text.scrollHeight <= text.clientHeight + 1;
+    text.classList.toggle('folded', !open);
+    button.textContent = open ? 'Show less' : 'Read more';
+    button.setAttribute('aria-expanded', open);
+  };
+  button.addEventListener('click', () => { open = !open; update(); });
+  text.after(button);
+  update();
+  addEventListener('resize', update);
+  if(document.fonts) document.fonts.ready.then(update);
+}
+foldSummary();
+</script>
 <script>
 const pinOK=(l,g)=>{const n=a=>((String(a||'').match(/\b\d+[A-Za-z]?\b/)||[''])[0]);return !l.address||!g.address||n(l.address)===n(g.address);};
 (async function(){
@@ -114,8 +144,11 @@ const pinOK=(l,g)=>{const n=a=>((String(a||'').match(/\b\d+[A-Za-z]?\b/)||[''])[
     rated.map(k=>`${k==='other'?(m.otherLabel||'Other').toLowerCase():k} ${pct(k)}`).join(', ').replace(/, ([^,]*)$/,' and $1') + '.';
   const photos = l.reportPhotos||[];
   const gallery = photos.length ? `<div class="report-photos">${photos.map((src,i)=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" loading="lazy" alt="${esc(l.name)}: photo ${i+1} of ${photos.length} from this report"></a>`).join('')}</div>` : '';
-  main.innerHTML = (l.photo?`<div class="hero-photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}"></div>`:'') + (m ? `<div class="cats">${cat('food','Food',pct('food'))}${cat('service','Service',pct('service'))}${cat('other',m.otherLabel||'Other',pct('other'))}</div>` : '')
-    + (l.review||gallery?`<section class="review"><h2>My review</h2>${l.review?`<p>${it(l.review)}</p>`:''}${gallery}</section>`:'');
+  const visit = cat('food','Food',pct('food')) + gallery + cat('service','Service',pct('service')) + cat('other',m&&m.otherLabel||'Other',pct('other'));   // photos go right below Food
+  main.innerHTML = (l.photo?`<div class="hero-photo"><img src="${esc(l.photo)}" alt="${esc(l.photo_alt||l.name)}"></div>`:'')
+    + (l.review?`<section class="review"><h2>About ${esc(l.name.trim())}</h2><p id="summary">${it(l.review)}</p></section>`:'')
+    + (visit?`<section class="review"><h2>${esc(l.experience)}</h2><div class="cats">${visit}</div></section>`:'');
+  foldSummary();
 })();
 </script>
 </body>

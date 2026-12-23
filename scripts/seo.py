@@ -318,6 +318,12 @@ def place_css():
     return re.search(r"<style>(.*?)</style>", html, re.S).group(1)
 
 
+def fold_script():
+    """The script that folds a long summary to three lines, shared with place.html."""
+    html = open(p("place.html"), encoding="utf-8").read()
+    return re.search(r'<script id="fold">.*?</script>', html, re.S).group(0)
+
+
 def schema(l, sec_id, url):
     t = SCHEMA_TYPE.get(sec_id)
     if not t:
@@ -348,7 +354,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">')
 
 
-def place_page(l, data, css):
+def place_page(l, data, css, fold):
     secs = {s["id"]: s for s in data["sections"]}
     first = next((t for t in l.get("sections") or [] if t in secs), "")
     section = secs.get(first, {}).get("name", "")
@@ -371,7 +377,7 @@ def place_page(l, data, css):
         facts.append(f'<a href="{esc(g["url"])}" target="_blank" rel="noopener">Google{" " + js_num(g["rating"]) + "★" if g.get("rating") else ""}</a>')
     posted = f'<div class="posted">Review posted {esc(visited_label(l["posted"][:7]))}</div>' if l.get("posted") else ""
     overall = ""
-    cats = ""
+    blocks = {}
     foot = "Review is mine, from my most recent visit."
     if m:
         overall = (f'<div class="overall"><span class="big">{js_num(m["overall"])}</span><div>{pstars(m["overall"])}'
@@ -381,14 +387,17 @@ def place_page(l, data, css):
         total = sum(W[k] for k in rated) or 1
         pct = lambda k: f"{round(W[k] / total * 100)}%"
         label = {"food": "Food", "service": "Service", "other": m.get("otherLabel") or "Other"}
-        cats = '<div class="cats">' + "".join(
+        blocks = {k: (
             f'<div class="cat"><h2><span>{esc(label[k])} <span class="weight">{pct(k)}</span></span>{pstars(m[k])}</h2>'
-            + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>" for k in rated) + "</div>"
+            + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>") for k in rated}
         if rated:
             parts = [f"{(m.get('otherLabel') or 'Other').lower() if k == 'other' else k} {pct(k)}" for k in rated]
             joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
             foot = f"Ratings and review are mine, from my most recent visit. My overall rating weighs {joined}."
     photo = (f'<div class="hero-photo"><img src="{esc(l["photo"])}" alt="{esc(l.get("photo_alt") or l["name"])}"></div>' if l.get("photo") else "")
+    visit = blocks.pop("food", "") + report_photos(l) + "".join(blocks.values())   # photos go right below Food
+    if visit:
+        visit = f'<section class="review"><h2>{esc(l["experience"])}</h2><div class="cats">{visit}</div></section>'
     extra_css = ".others{margin-top:36px;font-size:.95rem}.others a{color:inherit}"
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -417,8 +426,9 @@ def place_page(l, data, css):
     <div class="facts">{''.join(facts)}</div>
     {posted}
     {overall}</div></header>
-<main class="wrap">{photo}{cats}<section class="review"><h2>My review</h2><p>{it(l['review'])}</p>{report_photos(l)}</section>
+<main class="wrap">{photo}<section class="review"><h2>About {esc(l['name'].strip())}</h2><p id="summary">{it(l['review'])}</p></section>{visit}
 <p class="others"><a href="/#{esc(first)}">More {esc(section.lower() or 'places')} in Astoria →</a></p></main>
+{fold}
 <footer><div class="wrap">{esc(foot)} One local's opinions about eating and drinking in Astoria, Oregon — <a href="/">astoria.food</a>.</div></footer>
 </body>
 </html>
@@ -440,11 +450,12 @@ def build(data):
     if prerender_home(data):
         changed.append("index.html")
     css = place_css()
+    fold = fold_script()
     listings = page_listings(data)
     ids = set()
     for l in listings:
         ids.add(l["page"])
-        if write_if_changed(p("places", l["page"], "index.html"), place_page(l, data, css)):
+        if write_if_changed(p("places", l["page"], "index.html"), place_page(l, data, css, fold)):
             changed.append(f"places/{l['page']}/")
     # A renamed listing gets a new address; its old addresses forward to the new one.
     hist_path = p("data", "page_addresses.json")

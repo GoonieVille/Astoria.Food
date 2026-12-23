@@ -2,8 +2,9 @@
 
 Inputs (all edited in Pages CMS)
 - content/places/*.json  one file per listing (restaurant, bar, shop, place to skip…),
-                         with a photo of the place, a list of visits ("Reports" in the CMS,
-                         each with its own food photos) and "sections" tags saying where it shows
+                         with a photo and summary of the place, a list of visits ("Meal reports"
+                         in the CMS, each with its own food photos) and "sections" tags saying
+                         where it shows
 - content/sections.json  the card sections, in display order: id, name, publish switch,
                          intro text, which details each section's cards show, card style
 - content/more.json      the More section: heading, publish, intro and its pages (each
@@ -13,10 +14,12 @@ Inputs (all edited in Pages CMS)
 
 Outputs
 - data/site.json     what astoria.food shows. Unpublished sections are left out, and
-                     personal ratings are left out unless show_ratings is on.
+                     personal ratings and meal reports (text and photos) are left out unless
+                     show_ratings is on.
 - data/preview.json  everything, with personal ratings (trial.html / place.html?preview=1)
 
 Housekeeping it does in content/ and .pages.yml:
+- moves a review written inside a visit (the old layout) up to the listing's summary
 - stamps a "posted" date (today, Pacific time) on any new visit, and today's date as the
   visit date if that was left blank
 - fills the read-only Section(s) / Last visited / Last updated columns and a missing address (from Google)
@@ -24,7 +27,8 @@ Housekeeping it does in content/ and .pages.yml:
   section names and order in content/sections.json
 
 The newest visit is the one posted most recently; on the same day, the one added later wins.
-A visit with photos but no review or ratings yet doesn't replace an earlier one.
+A visit without any ratings doesn't replace an earlier one that has them.
+Last visited is the newest visit's date, or the date on the listing if there are no visits.
 Overall rating: food 40%, service 40%, other 20%, re-weighted over the rated categories.
 site.updated changes only when the content changes (not when Google ratings do).
 """
@@ -94,6 +98,18 @@ def stored_date(v):
     return v or None
 
 
+def experience_heading(date):
+    """Heading for the meal review, from a stored_date(). Never says more than the date does."""
+    date = date or ""
+    m = re.fullmatch(r"\d\d(\d\d)-(\d\d)-(\d\d)", date)
+    if m:
+        return f"My experience on {m[2]}/{m[3]}/{m[1]}"
+    m = re.fullmatch(r"(\d{4})-(\d\d)", date)
+    if m:
+        return f"My experience in {datetime.date(int(m[1]), int(m[2]), 1):%B %Y}"
+    return "My experience as a regular" if date == "Regularly" else "My experience"
+
+
 def num(x):
     try:
         n = float(x)
@@ -156,8 +172,22 @@ def visit_photos(v):
     return [x.strip() for x in photos if x and x.strip()]
 
 
-def only_photos(v):
-    return bool(visit_photos(v)) and not (v.get("review") or "").strip() and not mine(v)
+def split_summary(place):
+    """Old layout: the summary of the place was the "review" of its newest visit. Move it to the listing."""
+    visits = place.get("visits") or []
+    if (place.get("summary") or "").strip():
+        return False
+    written = [v for v in visits if (v.get("review") or "").strip()]
+    if not written:
+        return False
+    v = max(written, key=lambda x: x.get("posted") or "")
+    place["summary"] = v.pop("review")
+    if not (place.get("visited") or "").strip() and (v.get("visited") or "").strip():
+        place["visited"] = v["visited"]
+    place["last_updated"] = v.get("posted") or place.get("last_updated") or ""
+    if not any(str(x or "").strip() for k, x in v.items() if k not in ("posted", "visited")):
+        visits.remove(v)   # it held only the summary, so there is no meal report to keep
+    return True
 
 
 SHOW_KEYS = ("status", "last_visited", "my_rating", "google", "directions", "travelocity", "count")
@@ -216,11 +246,11 @@ def build_entries(google, touched, valid_ids, first_id):
     for path in sorted(glob.glob(p("content", "places", "*.json"))):
         pid = os.path.splitext(os.path.basename(path))[0]
         place = load(path)
-        dirty = False
         tags = place.get("sections")
         if isinstance(tags, str):
             tags = [tags]
         tags = [t for t in (tags or []) if t in valid_ids]
+        dirty = split_summary(place)
         # Stamp new visits with the date they were posted.
         for v in place.get("visits") or []:
             if has_content(v) and not (v.get("posted") or "").strip():
@@ -239,11 +269,15 @@ def build_entries(google, touched, valid_ids, first_id):
         visits = [v for v in (place.get("visits") or []) if has_content(v)]
         order = sorted(range(len(visits)), key=lambda i: (visits[i].get("posted") or "", i), reverse=True)
         visits = [visits[i] for i in order]
-        visits.sort(key=only_photos)  # stable: photo-only visits go after the written ones
+        summary = (place.get("summary") or "").strip()
+        visited = next((v["visited"] for v in visits if (v.get("visited") or "").strip()), place.get("visited"))
+        posted = max([v.get("posted") or "" for v in visits] + [place.get("last_updated") or ""])
+        if summary and not posted:
+            posted = TODAY
         cols = {
             "section_list": ", ".join(sec_names[t] for t in sorted(tags, key=sec_pos.get)),
-            "last_visited": (stored_date(visits[0].get("visited")) if visits else "") or "",
-            "last_updated": max((v.get("posted") or "" for v in visits), default=""),
+            "last_visited": stored_date(visited) or "",
+            "last_updated": posted,
         }
         if any(place.get(k, "") != val for k, val in cols.items()):
             place.update(cols)
@@ -253,22 +287,25 @@ def build_entries(google, touched, valid_ids, first_id):
         L = {"id": pid, "name": place.get("name") or pid, "sections": tags}
         if place.get("kind"):
             L["kind"] = place["kind"]
-        if visits:
-            latest = visits[0]
-            L["review"] = (latest.get("review") or "").strip()
-            L["status"] = "reviewed" if (latest.get("visited") or "").strip() else "initial"
-            lv = stored_date(latest.get("visited"))
+        lv = stored_date(visited)
+        if summary or visits:
+            L["review"] = summary
+            L["status"] = "reviewed" if lv else "initial"
             if lv:
                 L["lastVisited"] = lv
-            if latest.get("posted"):
-                L["posted"] = latest["posted"]
+            if posted:
+                L["posted"] = posted
+        else:
+            L["status"] = "unreviewed"
+        if visits:
+            latest = next((v for v in visits if mine(v)), visits[0])
             m = mine(latest)
             if m:
                 L["mine"] = m
             if visit_photos(latest):
                 L["reportPhotos"] = [web_photo(x) for x in visit_photos(latest)]
-        else:
-            L["status"] = "unreviewed"
+            if m or visit_photos(latest):
+                L["experience"] = experience_heading(stored_date(latest.get("visited")))
         for k in ("website", "address", "photo_alt"):
             if (place.get(k) or "").strip():
                 L[k] = place[k].strip()
@@ -349,7 +386,8 @@ def main():
         live["more"]["pages"] = []
     if not header.get("show_ratings"):
         for e in live["entries"]:
-            e.pop("mine", None)
+            for k in ("mine", "reportPhotos", "experience"):
+                e.pop(k, None)
         for s in live["sections"]:
             s["show"]["my_rating"] = False
 

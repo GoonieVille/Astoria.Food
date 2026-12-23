@@ -197,24 +197,25 @@ content:
     label: Photo description
     type: string
     description: A few words describing the photo, for people using screen readers.
-  - name: last_visited
-    label: Last visited
+  - name: summary
+    label: About the place (summary)
+    type: text
+    description: What the restaurant, bar or shop is like overall, not one particular meal. Shown on the card and at the top
+      of the listing's page. Use *word* for italics.
+  - name: visited
+    label: Date I last visited
     type: string
-    readonly: true
-    description: Filled in automatically from the newest report.
-  - name: last_updated
-    label: Last updated
-    type: string
-    readonly: true
-    description: Filled in automatically. The date the newest review was posted.
+    description: For example 12/15/2026, Dec, 2026 or Regularly. Once you add a meal report, the site shows the latest report's
+      date instead. Blank = no date shown.
   - name: featured
     label: Featured
     type: boolean
     description: Featured places sort to the top of their section.
   - name: visits
-    label: Reports
-    description: One report per meal or visit, with its own photos. The site shows the one you added most recently. Which details show on the card is set
-      per section on the "Sections on the site" page.
+    label: Meal reports
+    description: One report per meal or visit, saying how that one went. The site shows the newest one, under "My experience
+      on" and its date, only while "Show my ratings on the site" is on in Header & About. Give at least one star rating, or
+      the report's text won't show.
     type: object
     list:
       collapsible:
@@ -222,27 +223,11 @@ content:
         summary: '{visited}'
     fields:
     - name: visited
-      label: Visited
+      label: Date of this meal
       type: string
-      description: For example 12/15/2026, Dec, 2026 or Regularly. Leave blank to use today's date.
-    - name: review
-      label: Review
-      type: text
-      description: Use *word* for italics.
-    - name: photos
-      label: Food photos
-      type: image
-      description: As many as you like. They show under this report's review on the listing's page; drag to reorder. A report
-        with photos but no review or ratings doesn't replace your last one on the site.
-      options:
-        multiple: true
-        extensions:
-        - jpg
-        - jpeg
-        - png
-        - webp
+      description: For example 12/15/2026. Leave blank to use today's date.
     - name: food
-      label: Food
+      label: Food rating
       type: select
       options:
         values:
@@ -257,10 +242,21 @@ content:
         - label: ★★★★★ 5
           value: 5
     - name: food_note
-      label: About the food
+      label: The food (what I had and how it was)
       type: text
+    - name: photos
+      label: Food photos
+      type: image
+      description: As many as you like. They show right below the food section; drag to reorder.
+      options:
+        multiple: true
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
     - name: service
-      label: Service
+      label: Service rating
       type: select
       options:
         values:
@@ -275,7 +271,7 @@ content:
         - label: ★★★★★ 5
           value: 5
     - name: service_note
-      label: About the service
+      label: The service
       type: text
     - name: other_label
       label: Other (what is it?)
@@ -297,13 +293,23 @@ content:
         - label: ★★★★★ 5
           value: 5
     - name: other_note
-      label: About the other
+      label: About that
       type: text
     - name: posted
       label: Posted
       type: string
       readonly: true
       description: Filled in automatically the day you save a new report.
+  - name: last_visited
+    label: Last visited (shown on the site)
+    type: string
+    readonly: true
+    description: Filled in automatically from the latest meal report, or from "Date I last visited" if there are none.
+  - name: last_updated
+    label: Last updated
+    type: string
+    readonly: true
+    description: Filled in automatically. The date the summary or the newest report was first posted.
   description: 'Every card on the site: restaurants, bars, shops, places to skip… Pick the Sections each one shows in.'
 - name: more
   label: More
