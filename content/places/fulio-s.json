@@ -15,8 +15,12 @@
     {
       "visited": "12/22/2026",
       "review": "The *other* Italian restaurant in town is actually the original one. They're still more affordable and located on the main drag. The menu features Italian classics, the service is always prompt and responsive and the drinks are good.",
+      "photos": [
+        "/images/places/img-0545.jpeg",
+        "/images/places/img-0544.jpeg"
+      ],
       "food": "2",
-      "food_note": "Dropped in for dinner on a cold winter night when no one else was open. It was fine. We had the chicken piccata and rack of lamb. The asparagus that came with both dishes was cooked perfectly, as was the lamb. Unfortunately, that's where the good news ends. The lamb was disappointing simply because it was flavorless. The texture was perfect - both of the lamb and the sauce that clung to it. It just didn't have any flavor. The chicken was worse. Limp breading sloughed off of the chicken in a delicious butter, lemon and caper sauce. And the chicken was tough, although that may not have been the chef's fault. It seemed to have been cooked properly, but it was still tough and woody, which is a problem that crops up in industrial farmed chicken.",
+      "food_note": "Dropped in for dinner on a cold winter night when no one else was open. It was fine. We had the chicken piccata and rack of lamb. Both meals photographed beautifully. The asparagus that came with both dishes was cooked perfectly, as was the lamb. Unfortunately, that's where the good news ends. The lamb was disappointing simply because it was flavorless. The texture was perfect - both of the lamb and the sauce that clung to it. It just didn't have any flavor. The chicken was worse. Limp breading sloughed off of the chicken in a delicious butter, lemon and caper sauce. And the chicken was tough, although that may not have been the chef's fault. It seemed to have been cooked properly, but it was still tough and woody, which is a problem that crops up in industrial farmed chicken.",
       "service": "5",
       "service_note": "Service was prompt and attentive.",
       "posted": "2026-12-22"
