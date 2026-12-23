@@ -154,13 +154,24 @@
       "lastVisited": "Regularly",
       "posted": "2026-12-21",
       "mine": {
-        "overall": 5.0,
         "food": 5.0,
         "foodNote": "Tacos. Is there a more perfect food? I had the carne asada. Couldn't be better.",
         "service": 5.0,
-        "serviceNote": "It's usually just Alma. This time was no exception. She always suggests I take the hot sauce and she's always right, but I'm unpredictable enough to skip it sometimes. I'm always wrong when I do it..."
+        "serviceNote": "It's usually just Alma. This time was no exception. She always suggests I take the hot sauce and she's always right, but I'm unpredictable enough to skip it sometimes. I'm always wrong when I do it...",
+        "overall": 5.0
       },
-      "experience": "My experience as a regular",
+      "reports": [
+        {
+          "heading": "My experience as a regular",
+          "mine": {
+            "food": 5.0,
+            "foodNote": "Tacos. Is there a more perfect food? I had the carne asada. Couldn't be better.",
+            "service": 5.0,
+            "serviceNote": "It's usually just Alma. This time was no exception. She always suggests I take the hot sauce and she's always right, but I'm unpredictable enough to skip it sometimes. I'm always wrong when I do it...",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
       "address": "1343 Duane St",
       "photo": "/images/web/img-0541.jpg",
@@ -429,16 +440,30 @@
       "lastVisited": "Regularly",
       "posted": "2026-12-21",
       "mine": {
-        "overall": 5.0,
         "food": 5.0,
         "foodNote": "Best beer selection in town. Most of the \"events\" that happen here are tap takeovers - where a brewery comes in to show off their beer, taking over a few of the taps so that customers can sample. B&T has quite a few of these, featuring brewers from all over the country, although most are based in the Pacific Northwest.\nAfter a few visits, you'll start to tune in to the unofficial events. There are D&D tournaments in the back room, bottle shares (customers bringing in epic bottles of beer to share with each other), and various other get-togethers.",
         "service": 5.0,
         "serviceNote": "95% of the time, you'll be served by Dwayne, the owner/proprietor. For the first handful of years, he came in seven days a week from 11am to 9pm and manned the taps. He's a machine. These days, he has a few trusted friends who watch over things once in a while. For example, his wife Pam will take over for a bit so he can go get lunch. But most of the time you get Dwayne. And if you have questions about beer - *any* questions about beer - just ask Dwayne.",
         "other": 5.0,
         "otherNote": "B&T has gained a reputation with beer drinkers and brewers that goes well beyond Astoria. So while you may run into folks from around the world while you're here, it's more likely that you'll sit down next to a local who can tell you stories. Listen.",
-        "otherLabel": "Local flavor"
+        "otherLabel": "Local flavor",
+        "overall": 5.0
       },
-      "experience": "My experience as a regular",
+      "reports": [
+        {
+          "heading": "My experience as a regular",
+          "mine": {
+            "food": 5.0,
+            "foodNote": "Best beer selection in town. Most of the \"events\" that happen here are tap takeovers - where a brewery comes in to show off their beer, taking over a few of the taps so that customers can sample. B&T has quite a few of these, featuring brewers from all over the country, although most are based in the Pacific Northwest.\nAfter a few visits, you'll start to tune in to the unofficial events. There are D&D tournaments in the back room, bottle shares (customers bringing in epic bottles of beer to share with each other), and various other get-togethers.",
+            "service": 5.0,
+            "serviceNote": "95% of the time, you'll be served by Dwayne, the owner/proprietor. For the first handful of years, he came in seven days a week from 11am to 9pm and manned the taps. He's a machine. These days, he has a few trusted friends who watch over things once in a while. For example, his wife Pam will take over for a bit so he can go get lunch. But most of the time you get Dwayne. And if you have questions about beer - *any* questions about beer - just ask Dwayne.",
+            "other": 5.0,
+            "otherNote": "B&T has gained a reputation with beer drinkers and brewers that goes well beyond Astoria. So while you may run into folks from around the world while you're here, it's more likely that you'll sit down next to a local who can tell you stories. Listen.",
+            "otherLabel": "Local flavor",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "https://www.facebook.com/beers4all/",
       "address": "1390 Duane St",
       "photo": "/images/web/img-0543.jpg",
@@ -621,13 +646,24 @@
       "lastVisited": "2026-11-22",
       "posted": "2026-12-22",
       "mine": {
-        "overall": 5.0,
         "food": 5.0,
         "foodNote": "In addition to the weekly menu, Civil offers monthly themed prix fixe dinners. Every month focuses on a different cuisine. This month was Korean. Everything was up to Civil's usual standards this time, but it's worth noting that the wine pairings were spot on this time as well. Always a treat!",
         "service": 5.0,
-        "serviceNote": "At this point, the team that covers these monthly dinners works together like a well-oiled machine. Service was impeccable and I even got to request a bit more of a couple of dishes that I particularly enjoyed."
+        "serviceNote": "At this point, the team that covers these monthly dinners works together like a well-oiled machine. Service was impeccable and I even got to request a bit more of a couple of dishes that I particularly enjoyed.",
+        "overall": 5.0
       },
-      "experience": "My experience on 11/22/26",
+      "reports": [
+        {
+          "heading": "My experience on 11/22/26",
+          "mine": {
+            "food": 5.0,
+            "foodNote": "In addition to the weekly menu, Civil offers monthly themed prix fixe dinners. Every month focuses on a different cuisine. This month was Korean. Everything was up to Civil's usual standards this time, but it's worth noting that the wine pairings were spot on this time as well. Always a treat!",
+            "service": 5.0,
+            "serviceNote": "At this point, the team that covers these monthly dinners works together like a well-oiled machine. Service was impeccable and I even got to request a bit more of a couple of dishes that I particularly enjoyed.",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "https://www.civilastoria.com/",
       "address": "512 12th St.",
       "featured": true
@@ -861,17 +897,28 @@
       "lastVisited": "2026-12-22",
       "posted": "2026-12-22",
       "mine": {
-        "overall": 3.5,
         "food": 2.0,
         "foodNote": "Dropped in for dinner on a cold winter night when no one else was open. It was fine. We had the chicken piccata and rack of lamb. Both meals photographed beautifully. The asparagus that came with both dishes was cooked perfectly, as was the lamb. Unfortunately, that's where the good news ends. The lamb was disappointing simply because it was flavorless. The texture was perfect - both of the lamb and the sauce that clung to it. It just didn't have any flavor. The chicken was worse. Limp breading sloughed off of the chicken in a delicious butter, lemon and caper sauce. And the chicken was tough, although that may not have been the chef's fault. It seemed to have been cooked properly, but it was still tough and woody, which is a problem that crops up in industrial farmed chicken.",
         "service": 5.0,
-        "serviceNote": "Service was prompt and attentive."
+        "serviceNote": "Service was prompt and attentive.",
+        "overall": 3.5
       },
-      "reportPhotos": [
-        "/images/web/img-0545.jpg",
-        "/images/web/img-0544.jpg"
+      "reports": [
+        {
+          "heading": "My experience on 12/22/26",
+          "mine": {
+            "food": 2.0,
+            "foodNote": "Dropped in for dinner on a cold winter night when no one else was open. It was fine. We had the chicken piccata and rack of lamb. Both meals photographed beautifully. The asparagus that came with both dishes was cooked perfectly, as was the lamb. Unfortunately, that's where the good news ends. The lamb was disappointing simply because it was flavorless. The texture was perfect - both of the lamb and the sauce that clung to it. It just didn't have any flavor. The chicken was worse. Limp breading sloughed off of the chicken in a delicious butter, lemon and caper sauce. And the chicken was tough, although that may not have been the chef's fault. It seemed to have been cooked properly, but it was still tough and woody, which is a problem that crops up in industrial farmed chicken.",
+            "service": 5.0,
+            "serviceNote": "Service was prompt and attentive.",
+            "overall": 3.5
+          },
+          "photos": [
+            "/images/web/img-0545.jpg",
+            "/images/web/img-0544.jpg"
+          ]
+        }
       ],
-      "experience": "My experience on 12/22/26",
       "website": "https://www.facebook.com/Fulios/",
       "address": "1149 Commercial St."
     },
@@ -1193,14 +1240,26 @@
       "lastVisited": "2026-12-22",
       "posted": "2026-12-22",
       "mine": {
-        "overall": 3.7,
         "service": 3.0,
         "serviceNote": "Sadly, the folks who staff the store often embody that Astoria creative spirit so much that they lose track of the realities of retail. In other words, sometimes the service here is \"challenged.\"",
         "other": 5.0,
         "otherNote": "If you were to take the creative spirit that permeates Astoria and distill it into a thing, it would look a lot like Luminari Arts.",
-        "otherLabel": "Local flavor"
+        "otherLabel": "Local flavor",
+        "overall": 3.7
       },
-      "experience": "My experience on 12/22/26",
+      "reports": [
+        {
+          "heading": "My experience on 12/22/26",
+          "mine": {
+            "service": 3.0,
+            "serviceNote": "Sadly, the folks who staff the store often embody that Astoria creative spirit so much that they lose track of the realities of retail. In other words, sometimes the service here is \"challenged.\"",
+            "other": 5.0,
+            "otherNote": "If you were to take the creative spirit that permeates Astoria and distill it into a thing, it would look a lot like Luminari Arts.",
+            "otherLabel": "Local flavor",
+            "overall": 3.7
+          }
+        }
+      ],
       "website": "https://www.luminariartsastoria.com/",
       "address": "1296 Duane St.",
       "photo": "/images/web/img-0539.jpg"
@@ -1318,13 +1377,24 @@
       "lastVisited": "2026-12-08",
       "posted": "2026-12-21",
       "mine": {
-        "overall": 5.0,
         "food": 5.0,
         "foodNote": "Had the spicy beef salad. I usually have pad see ew, so this was a treat for me. Ordered it \"hot\" which is a milder than I usually get, but it still had a little heat to it.",
         "service": 5.0,
-        "serviceNote": "We were there with a group of 12 people and they did a great job of making sure that we all got served around the same time and that no one went unnoticed (there were a few 'squeaky wheels' in the group)."
+        "serviceNote": "We were there with a group of 12 people and they did a great job of making sure that we all got served around the same time and that no one went unnoticed (there were a few 'squeaky wheels' in the group).",
+        "overall": 5.0
       },
-      "experience": "My experience on 12/08/26",
+      "reports": [
+        {
+          "heading": "My experience on 12/08/26",
+          "mine": {
+            "food": 5.0,
+            "foodNote": "Had the spicy beef salad. I usually have pad see ew, so this was a treat for me. Ordered it \"hot\" which is a milder than I usually get, but it still had a little heat to it.",
+            "service": 5.0,
+            "serviceNote": "We were there with a group of 12 people and they did a great job of making sure that we all got served around the same time and that no one went unnoticed (there were a few 'squeaky wheels' in the group).",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "https://www.facebook.com/nisasthaifood/",
       "address": "575 E Harbor Dr, Warrenton",
       "google": {
@@ -1371,16 +1441,30 @@
       "lastVisited": "Regularly",
       "posted": "2026-12-21",
       "mine": {
-        "overall": 5.0,
         "food": 5.0,
         "foodNote": "\"Food\" in this case is actually beer. On any given day, the best beer in town might be here or it might be at Fort George. Once in a while Buoy chimes in with something special, but it's usually Obelisk or the Fort. IMHO, Obelisk gets the nod. \nToday I had Sculpture Garden, a West coast IPA. \nOn Mondays, they have hot dogs. Don't count that in this rating. The dogs are good and every week they come up with something new to top them with. This week it was teriyaki pineapple (which I didn't try). I just had jalapenos, mustard and a little relish. It could have used some onions. Maybe I'll do that next week...",
         "service": 5.0,
         "serviceNote": "Louise is a delight.",
         "other": 5.0,
         "otherNote": "Astoria's economy is primarily driven by tourism. So when a place goes out of its way to create an atmosphere that caters to locals, it counts extra. Obelisk still gets plenty of out-of-towners, but it remains a comfortable hangout for locals that isn't a dive.",
-        "otherLabel": "Local flavor"
+        "otherLabel": "Local flavor",
+        "overall": 5.0
       },
-      "experience": "My experience as a regular",
+      "reports": [
+        {
+          "heading": "My experience as a regular",
+          "mine": {
+            "food": 5.0,
+            "foodNote": "\"Food\" in this case is actually beer. On any given day, the best beer in town might be here or it might be at Fort George. Once in a while Buoy chimes in with something special, but it's usually Obelisk or the Fort. IMHO, Obelisk gets the nod. \nToday I had Sculpture Garden, a West coast IPA. \nOn Mondays, they have hot dogs. Don't count that in this rating. The dogs are good and every week they come up with something new to top them with. This week it was teriyaki pineapple (which I didn't try). I just had jalapenos, mustard and a little relish. It could have used some onions. Maybe I'll do that next week...",
+            "service": 5.0,
+            "serviceNote": "Louise is a delight.",
+            "other": 5.0,
+            "otherNote": "Astoria's economy is primarily driven by tourism. So when a place goes out of its way to create an atmosphere that caters to locals, it counts extra. Obelisk still gets plenty of out-of-towners, but it remains a comfortable hangout for locals that isn't a dive.",
+            "otherLabel": "Local flavor",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "https://obeliskbeer.com/landing/",
       "address": "598 Bond St",
       "photo": "/images/web/img-0522.jpg",
@@ -1601,16 +1685,30 @@
       "status": "initial",
       "posted": "2026-12-21",
       "mine": {
-        "overall": 5.0,
         "food": 5.0,
         "foodNote": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans into that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape.",
         "service": 5.0,
         "serviceNote": "Just nice people.",
         "other": 5.0,
         "otherNote": "If you're going to enjoy Astoria winter weather, you need to see it up close. Jutting out into the river, you're as close as you're going to get. On top of that, you get to watch the ships pass by.",
-        "otherLabel": "The view"
+        "otherLabel": "The view",
+        "overall": 5.0
       },
-      "experience": "My experience",
+      "reports": [
+        {
+          "heading": "My experience",
+          "mine": {
+            "food": 5.0,
+            "foodNote": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans into that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape.",
+            "service": 5.0,
+            "serviceNote": "Just nice people.",
+            "other": 5.0,
+            "otherNote": "If you're going to enjoy Astoria winter weather, you need to see it up close. Jutting out into the river, you're as close as you're going to get. On top of that, you get to watch the ships pass by.",
+            "otherLabel": "The view",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "http://www.sleeper.coffee/",
       "address": "1 12th St",
       "photo": "/images/web/img-0528.jpg",
@@ -1811,14 +1909,26 @@
       "lastVisited": "2026-12-22",
       "posted": "2026-12-22",
       "mine": {
-        "overall": 5.0,
         "service": 5.0,
         "serviceNote": "He'll find what you need - even if you don't know what it is.",
         "other": 5.0,
         "otherNote": "Honestly, who expects to find a real magic shop in a little town on the Oregon coast? Like so many other Astorian oddities, it works because it's charming and very well done.",
-        "otherLabel": "Charm"
+        "otherLabel": "Charm",
+        "overall": 5.0
       },
-      "experience": "My experience on 12/22/26",
+      "reports": [
+        {
+          "heading": "My experience on 12/22/26",
+          "mine": {
+            "service": 5.0,
+            "serviceNote": "He'll find what you need - even if you don't know what it is.",
+            "other": 5.0,
+            "otherNote": "Honestly, who expects to find a real magic shop in a little town on the Oregon coast? Like so many other Astorian oddities, it works because it's charming and very well done.",
+            "otherLabel": "Charm",
+            "overall": 5.0
+          }
+        }
+      ],
       "website": "https://www.themagicshopandmore.com/",
       "address": "1125 Commercial St.",
       "photo": "/images/web/img-0533.jpg",

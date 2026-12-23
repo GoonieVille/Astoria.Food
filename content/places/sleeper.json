@@ -12,14 +12,25 @@
   "featured": false,
   "visits": [
     {
-      "food": "5",
-      "food_note": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans into that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape. ",
-      "service": "5",
-      "service_note": "Just nice people.",
-      "other_label": "The view",
-      "other": "5",
-      "other_note": "If you're going to enjoy Astoria winter weather, you need to see it up close. Jutting out into the river, you're as close as you're going to get. On top of that, you get to watch the ships pass by.",
-      "posted": "2026-12-21"
+      "posted": "2026-12-21",
+      "ratings": [
+        {
+          "what": "food",
+          "stars": "5",
+          "note": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans into that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape. "
+        },
+        {
+          "what": "service",
+          "stars": "5",
+          "note": "Just nice people."
+        },
+        {
+          "what": "other",
+          "stars": "5",
+          "note": "If you're going to enjoy Astoria winter weather, you need to see it up close. Jutting out into the river, you're as close as you're going to get. On top of that, you get to watch the ships pass by.",
+          "label": "The view"
+        }
+      ]
     }
   ],
   "section_list": "Coffee",

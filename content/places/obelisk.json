@@ -12,14 +12,25 @@
   "visits": [
     {
       "visited": "Regularly",
-      "food": "5",
-      "food_note": "\"Food\" in this case is actually beer. On any given day, the best beer in town might be here or it might be at Fort George. Once in a while Buoy chimes in with something special, but it's usually Obelisk or the Fort. IMHO, Obelisk gets the nod. \nToday I had Sculpture Garden, a West coast IPA. \nOn Mondays, they have hot dogs. Don't count that in this rating. The dogs are good and every week they come up with something new to top them with. This week it was teriyaki pineapple (which I didn't try). I just had jalapenos, mustard and a little relish. It could have used some onions. Maybe I'll do that next week... ",
-      "service": "5",
-      "service_note": "Louise is a delight.",
-      "other_label": "Local flavor",
-      "other": "5",
-      "other_note": "Astoria's economy is primarily driven by tourism. So when a place goes out of its way to create an atmosphere that caters to locals, it counts extra. Obelisk still gets plenty of out-of-towners, but it remains a comfortable hangout for locals that isn't a dive.",
-      "posted": "2026-12-21"
+      "posted": "2026-12-21",
+      "ratings": [
+        {
+          "what": "food",
+          "stars": "5",
+          "note": "\"Food\" in this case is actually beer. On any given day, the best beer in town might be here or it might be at Fort George. Once in a while Buoy chimes in with something special, but it's usually Obelisk or the Fort. IMHO, Obelisk gets the nod. \nToday I had Sculpture Garden, a West coast IPA. \nOn Mondays, they have hot dogs. Don't count that in this rating. The dogs are good and every week they come up with something new to top them with. This week it was teriyaki pineapple (which I didn't try). I just had jalapenos, mustard and a little relish. It could have used some onions. Maybe I'll do that next week... "
+        },
+        {
+          "what": "service",
+          "stars": "5",
+          "note": "Louise is a delight."
+        },
+        {
+          "what": "other",
+          "stars": "5",
+          "note": "Astoria's economy is primarily driven by tourism. So when a place goes out of its way to create an atmosphere that caters to locals, it counts extra. Obelisk still gets plenty of out-of-towners, but it remains a comfortable hangout for locals that isn't a dive.",
+          "label": "Local flavor"
+        }
+      ]
     }
   ],
   "address": "598 Bond St",

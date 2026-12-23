@@ -11,11 +11,19 @@
   "visits": [
     {
       "visited": "2026-12-08",
-      "food": "5",
-      "food_note": "Had the spicy beef salad. I usually have pad see ew, so this was a treat for me. Ordered it \"hot\" which is a milder than I usually get, but it still had a little heat to it. ",
-      "service": "5",
-      "service_note": "We were there with a group of 12 people and they did a great job of making sure that we all got served around the same time and that no one went unnoticed (there were a few 'squeaky wheels' in the group).",
-      "posted": "2026-12-21"
+      "posted": "2026-12-21",
+      "ratings": [
+        {
+          "what": "food",
+          "stars": "5",
+          "note": "Had the spicy beef salad. I usually have pad see ew, so this was a treat for me. Ordered it \"hot\" which is a milder than I usually get, but it still had a little heat to it. "
+        },
+        {
+          "what": "service",
+          "stars": "5",
+          "note": "We were there with a group of 12 people and they did a great job of making sure that we all got served around the same time and that no one went unnoticed (there were a few 'squeaky wheels' in the group)."
+        }
+      ]
     }
   ],
   "last_visited": "2026-12-08",
