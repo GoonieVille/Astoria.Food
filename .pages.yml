@@ -226,14 +226,14 @@ content:
       type: string
       description: For example 12/15/2026. Leave blank to use today's date.
     - name: ratings
-      label: Ratings
+      label: Review
       type: object
       list:
         min: 1
-      description: At least one is needed to save. Add one entry each for food, service or something else you want to rate.
+      description: At least one is needed to save. Add one entry each for food, service or something else.
       fields:
       - name: what
-        label: What are you rating?
+        label: What is this about?
         type: select
         required: true
         options:
@@ -245,9 +245,9 @@ content:
           - label: Other
             value: other
       - name: stars
-        label: Rating
+        label: Stars
         type: select
-        required: true
+        description: Optional. Without stars, your note still shows but doesn't count toward the overall rating.
         options:
           values:
           - label: ★ 1

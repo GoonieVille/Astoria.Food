@@ -317,16 +317,17 @@ WEIGHTS = {"food": .4, "service": .4, "other": .2}
 
 
 def rating_parts(m):
-    """[(kind, its name, its share of the overall rating)] for what was actually rated."""
-    rated = [k for k in WEIGHTS if m.get(k) is not None]
-    total = sum(WEIGHTS[k] for k in rated) or 1
+    """[(kind, its name, its share of the overall rating, or "" without stars)] for what was reviewed."""
+    kinds = [k for k in WEIGHTS if m.get(k) is not None or m.get(k + "Note")]
+    total = sum(WEIGHTS[k] for k in kinds if m.get(k) is not None)
     names = {"food": "Food", "service": "Service", "other": m.get("otherLabel") or "Other"}
-    return [(k, names[k], f"{round(WEIGHTS[k] / total * 100)}%") for k in rated]
+    return [(k, names[k], f"{round(WEIGHTS[k] / total * 100)}%" if m.get(k) is not None else "") for k in kinds]
 
 
 def render_report(l, report):
     m = report.get("mine") or {}
-    blocks = {k: f'<div class="cat"><h2><span>{esc(name)} <span class="weight">{pct}</span></span>{pstars(m[k])}</h2>'
+    blocks = {k: f'<div class="cat"><h2><span>{esc(name)}'
+                 + (f' <span class="weight">{pct}</span></span>{pstars(m[k])}</h2>' if pct else "</span></h2>")
                  + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>"
               for k, name, pct in rating_parts(m)}
     inner = blocks.pop("food", "") + report_photos(l, report) + "".join(blocks.values())   # photos go right below Food
@@ -401,9 +402,9 @@ def place_page(l, data, css, fold):
     if m:
         overall = (f'<div class="overall"><span class="big">{js_num(m["overall"])}</span><div>{pstars(m["overall"])}'
                    "<small>My overall rating</small></div></div>")
-        parts = [f"{name.lower()} {pct}" for _, name, pct in rating_parts(m)]
+        parts = [f"{name.lower()} {pct}" for _, name, pct in rating_parts(m) if pct]
         joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
-        foot = f"Ratings and reviews are mine. My overall rating is from my most recent visit and weighs {joined}."
+        foot = f"Ratings and reviews are mine. My overall rating is from the latest visit I gave stars and weighs {joined}."
     photo = (f'<div class="hero-photo"><img src="{esc(l["photo"])}" alt="{esc(l.get("photo_alt") or l["name"])}"></div>' if l.get("photo") else "")
     reports = "".join(render_report(l, x) for x in l.get("reports") or [])
     extra_css = ".others{margin-top:36px;font-size:.95rem}.others a{color:inherit}"

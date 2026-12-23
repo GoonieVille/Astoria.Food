@@ -29,7 +29,7 @@ Housekeeping it does in content/ and .pages.yml:
 
 Visits are ordered by meal date, latest first (by the day posted if there's no usable date).
 Last visited is the latest visit's date, or the date on the listing if there are no visits.
-The rating on the card is the latest visit's.
+The rating on the card is from the latest visit that has any stars.
 Overall rating: food 40%, service 40%, other 20%, re-weighted over the rated categories.
 site.updated changes only when the content changes (not when Google ratings do).
 """
@@ -143,22 +143,26 @@ def list_ratings(v):
 
 
 def mine(v):
-    """A visit's ratings and notes; the first entry counts if a kind of rating is entered twice."""
-    rated, out = {}, {}
+    """A visit's ratings and notes; the first entry counts if a kind of rating is entered twice.
+
+    Stars are optional: a note without them shows, but only starred entries make up "overall".
+    """
+    seen, rated, out = set(), {}, {}
     for x in v.get("ratings") or []:
-        k, score = x.get("what"), num(x.get("stars"))
-        if k not in WEIGHTS or score is None or k in rated:
+        k, score, note = x.get("what"), num(x.get("stars")), (x.get("note") or "").strip()
+        if k not in WEIGHTS or k in seen or (score is None and not note):
             continue
-        rated[k] = out[k] = score
-        if (x.get("note") or "").strip():
-            out[f"{k}Note"] = x["note"].strip()
+        seen.add(k)
+        if score is not None:
+            rated[k] = out[k] = score
+        if note:
+            out[f"{k}Note"] = note
         if k == "other":
             out["otherLabel"] = (x.get("label") or "").strip() or "Other"
-    if not rated:
-        return None
-    total = sum(WEIGHTS[k] for k in rated)
-    out["overall"] = round(sum(s * WEIGHTS[k] for k, s in rated.items()) / total, 1)
-    return out
+    if rated:
+        total = sum(WEIGHTS[k] for k in rated)
+        out["overall"] = round(sum(s * WEIGHTS[k] for k, s in rated.items()) / total, 1)
+    return out or None
 
 
 def meal_order(v):
@@ -340,7 +344,8 @@ def build_entries(google, touched, valid_ids, first_id):
                 report = {"heading": experience_heading(stored_date(v.get("visited")))}
                 if m:
                     report["mine"] = m
-                    L.setdefault("mine", m)
+                    if "overall" in m:
+                        L.setdefault("mine", m)
                 if photos:
                     report["photos"] = photos
                 reports.append(report)
