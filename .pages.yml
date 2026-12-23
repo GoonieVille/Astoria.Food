@@ -189,9 +189,10 @@ content:
     type: boolean
     description: On = no Google rating or address lookup for this listing (for entries like "Every Chinese restaurant in town").
   - name: photo
-    label: Photo
+    label: Photo of the place
     type: image
-    description: Shown on the listing card and the review page. Landscape photos work best.
+    description: One picture of the restaurant, bar or shop itself, shown at the top of the listing's page. Landscape photos
+      work best. Food photos go in the report they belong to, under Reports below.
   - name: photo_alt
     label: Photo description
     type: string
@@ -200,7 +201,7 @@ content:
     label: Last visited
     type: string
     readonly: true
-    description: Filled in automatically from the newest visit.
+    description: Filled in automatically from the newest report.
   - name: last_updated
     label: Last updated
     type: string
@@ -211,8 +212,8 @@ content:
     type: boolean
     description: Featured places sort to the top of their section.
   - name: visits
-    label: Visits
-    description: One entry per visit. The site shows the one you added most recently. Which details show on the card is set
+    label: Reports
+    description: One report per meal or visit, with its own photos. The site shows the one you added most recently. Which details show on the card is set
       per section on the "Sections on the site" page.
     type: object
     list:
@@ -228,6 +229,18 @@ content:
       label: Review
       type: text
       description: Use *word* for italics.
+    - name: photos
+      label: Food photos
+      type: image
+      description: As many as you like. They show under this report's review on the listing's page; drag to reorder. A report
+        with photos but no review or ratings doesn't replace your last one on the site.
+      options:
+        multiple: true
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
     - name: food
       label: Food
       type: select
@@ -290,7 +303,7 @@ content:
       label: Posted
       type: string
       readonly: true
-      description: Filled in automatically the day you save a new visit.
+      description: Filled in automatically the day you save a new report.
   description: 'Every card on the site: restaurants, bars, shops, places to skip… Pick the Sections each one shows in.'
 - name: more
   label: More
