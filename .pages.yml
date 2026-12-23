@@ -206,16 +206,15 @@ content:
     label: Date I last visited
     type: string
     description: For example 12/15/2026, Dec, 2026 or Regularly. Once you add a meal report, the site shows the latest report's
-      date instead. Blank = no date shown.
+      date instead. Leave blank on a new listing to use the day you add it.
   - name: featured
     label: Featured
     type: boolean
     description: Featured places sort to the top of their section.
   - name: visits
     label: Meal reports
-    description: One report per meal or visit, saying how that one went. The site shows the newest one, under "My experience
-      on" and its date, only while "Show my ratings on the site" is on in Header & About. Give at least one star rating, or
-      the report's text won't show.
+    description: One report per meal or visit, saying how that one went. A listing's page shows all of them, latest meal first,
+      each under "My experience on" and its date, but only while "Show my ratings on the site" is on in Header & About.
     type: object
     list:
       collapsible:
@@ -226,28 +225,53 @@ content:
       label: Date of this meal
       type: string
       description: For example 12/15/2026. Leave blank to use today's date.
-    - name: food
-      label: Food rating
-      type: select
-      options:
-        values:
-        - label: ★ 1
-          value: 1
-        - label: ★★ 2
-          value: 2
-        - label: ★★★ 3
-          value: 3
-        - label: ★★★★ 4
-          value: 4
-        - label: ★★★★★ 5
-          value: 5
-    - name: food_note
-      label: The food (what I had and how it was)
-      type: text
+    - name: ratings
+      label: Ratings
+      type: object
+      list:
+        min: 1
+      description: At least one is needed to save. Add one entry each for food, service or something else you want to rate.
+      fields:
+      - name: what
+        label: What are you rating?
+        type: select
+        required: true
+        options:
+          values:
+          - label: Food
+            value: food
+          - label: Service
+            value: service
+          - label: Other
+            value: other
+      - name: stars
+        label: Rating
+        type: select
+        required: true
+        options:
+          values:
+          - label: ★ 1
+            value: 1
+          - label: ★★ 2
+            value: 2
+          - label: ★★★ 3
+            value: 3
+          - label: ★★★★ 4
+            value: 4
+          - label: ★★★★★ 5
+            value: 5
+      - name: note
+        label: How was it?
+        type: text
+        description: For food, what you had and how it was. Use *word* for italics.
+      - name: label
+        label: If Other, what is it?
+        type: string
+        description: For example View, Decor or Beer list. Other counts for 20% of the overall rating.
     - name: photos
       label: Food photos
       type: image
-      description: As many as you like. They show right below the food section; drag to reorder.
+      description: As many as you like. They show right below the food rating; drag to reorder.
       options:
         multiple: true
         extensions:
@@ -255,46 +279,6 @@ content:
         - jpeg
         - png
         - webp
-    - name: service
-      label: Service rating
-      type: select
-      options:
-        values:
-        - label: ★ 1
-          value: 1
-        - label: ★★ 2
-          value: 2
-        - label: ★★★ 3
-          value: 3
-        - label: ★★★★ 4
-          value: 4
-        - label: ★★★★★ 5
-          value: 5
-    - name: service_note
-      label: The service
-      type: text
-    - name: other_label
-      label: Other (what is it?)
-      type: string
-      description: Optional, e.g. View, Decor, Beer list. Counts for 20% of the overall rating.
-    - name: other
-      label: Other rating
-      type: select
-      options:
-        values:
-        - label: ★ 1
-          value: 1
-        - label: ★★ 2
-          value: 2
-        - label: ★★★ 3
-          value: 3
-        - label: ★★★★ 4
-          value: 4
-        - label: ★★★★★ 5
-          value: 5
-    - name: other_note
-      label: About that
-      type: text
     - name: posted
       label: Posted
       type: string
