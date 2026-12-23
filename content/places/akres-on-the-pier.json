@@ -7,15 +7,10 @@
   "website": "",
   "address": "",
   "featured": false,
-  "visits": [
-    {
-      "visited": "",
-      "review": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly.",
-      "posted": "2026-12-21"
-    }
-  ],
+  "visits": [],
   "last_visited": "",
   "last_updated": "2026-12-21",
   "skip_google": true,
-  "section_list": "Things to skip"
+  "section_list": "Things to skip",
+  "summary": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly."
 }

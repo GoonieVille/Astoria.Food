@@ -7,14 +7,9 @@
   "website": "https://www.facebook.com/Astorias-Portway-48385185777/",
   "address": "422 W Marine Dr",
   "featured": false,
-  "visits": [
-    {
-      "visited": "",
-      "review": "Best burgers in town. Just celebrated its 100th birthday!",
-      "posted": "2026-12-21"
-    }
-  ],
+  "visits": [],
   "last_visited": "",
   "last_updated": "2026-12-21",
-  "section_list": "Food"
+  "section_list": "Food",
+  "summary": "Best burgers in town. Just celebrated its 100th birthday!"
 }

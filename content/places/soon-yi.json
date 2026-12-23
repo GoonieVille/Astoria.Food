@@ -7,14 +7,10 @@
   "website": "https://www.soonyi.com/",
   "address": "100 Columbia Ave",
   "featured": false,
-  "visits": [
-    {
-      "visited": "12/19/2026",
-      "review": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!",
-      "posted": "2026-12-19"
-    }
-  ],
+  "visits": [],
   "last_visited": "2026-12-19",
   "last_updated": "2026-12-19",
-  "section_list": "Food"
+  "section_list": "Food",
+  "summary": "How a Taiwanese tuna fisherman decided to open his second sushi restaurant in Astoria (the first one's in Taiwan) is beyond me, but I'm thankful. These folks have the absolute best tuna!",
+  "visited": "12/19/2026"
 }

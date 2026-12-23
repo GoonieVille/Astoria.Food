@@ -11,7 +11,6 @@
   "visits": [
     {
       "visited": "2026-12-08",
-      "review": "Best Thai in Astoria. Too bad it's in Warrenton, but it's just a quick trip across the bridge. If you want something that's actually hot (spicy, not temperature), Nisa's is one of the only places in the area where they'll give it to you. Don't say I didn't warn you. You can still get it mild if that's your kink.",
       "food": "5",
       "food_note": "Had the spicy beef salad. I usually have pad see ew, so this was a treat for me. Ordered it \"hot\" which is a milder than I usually get, but it still had a little heat to it. ",
       "service": "5",
@@ -21,5 +20,7 @@
   ],
   "last_visited": "2026-12-08",
   "address": "575 E Harbor Dr, Warrenton",
-  "section_list": "Food"
+  "section_list": "Food",
+  "summary": "Best Thai in Astoria. Too bad it's in Warrenton, but it's just a quick trip across the bridge. If you want something that's actually hot (spicy, not temperature), Nisa's is one of the only places in the area where they'll give it to you. Don't say I didn't warn you. You can still get it mild if that's your kink.",
+  "visited": "2026-12-08"
 }

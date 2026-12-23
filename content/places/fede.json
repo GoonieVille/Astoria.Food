@@ -11,12 +11,8 @@
   "last_visited": "2026-08-03",
   "last_updated": "2026-08-03",
   "featured": false,
-  "visits": [
-    {
-      "visited": "8/3/2026",
-      "review": "Traditional Italian cuisine. They focus on the essentials of classic Italian recipes and they do it very well. Prices are a little higher than average in town, but I can't complain at all about the value.",
-      "posted": "2026-08-03"
-    }
-  ],
-  "section_list": "Food"
+  "visits": [],
+  "section_list": "Food",
+  "summary": "Traditional Italian cuisine. They focus on the essentials of classic Italian recipes and they do it very well. Prices are a little higher than average in town, but I can't complain at all about the value.",
+  "visited": "8/3/2026"
 }

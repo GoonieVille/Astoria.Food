@@ -14,12 +14,13 @@
   "visits": [
     {
       "visited": "11/22/2026",
-      "review": "Of all the restaurants in Astoria, we probably come back to Civil the most (or at least the most often). The food is excellent, the people are lovely, and the vibe is chill. They update the menu regularly, so you'll often find something new, but they don't just get rid of the mainstays. Plates are made to be shared, so it's easy to bring friends and order a few dishes so everyone gets a bit. Reservations recommended.",
       "food": "5",
       "food_note": "In addition to the weekly menu, Civil offers monthly themed prix fixe dinners. Every month focuses on a different cuisine. This month was Korean. Everything was up to Civil's usual standards this time, but it's worth noting that the wine pairings were spot on this time as well. Always a treat!",
       "service": "5",
       "service_note": "At this point, the team that covers these monthly dinners works together like a well-oiled machine. Service was impeccable and I even got to request a bit more of a couple of dishes that I particularly enjoyed.",
       "posted": "2026-12-22"
     }
-  ]
+  ],
+  "summary": "Of all the restaurants in Astoria, we probably come back to Civil the most (or at least the most often). The food is excellent, the people are lovely, and the vibe is chill. They update the menu regularly, so you'll often find something new, but they don't just get rid of the mainstays. Plates are made to be shared, so it's easy to bring friends and order a few dishes so everyone gets a bit. Reservations recommended.",
+  "visited": "11/22/2026"
 }

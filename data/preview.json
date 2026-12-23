@@ -160,6 +160,7 @@
         "service": 5.0,
         "serviceNote": "It's usually just Alma. This time was no exception. She always suggests I take the hot sauce and she's always right, but I'm unpredictable enough to skip it sometimes. I'm always wrong when I do it..."
       },
+      "experience": "My experience as a regular",
       "website": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
       "address": "1343 Duane St",
       "photo": "/images/web/img-0541.jpg",
@@ -437,6 +438,7 @@
         "otherNote": "B&T has gained a reputation with beer drinkers and brewers that goes well beyond Astoria. So while you may run into folks from around the world while you're here, it's more likely that you'll sit down next to a local who can tell you stories. Listen.",
         "otherLabel": "Local flavor"
       },
+      "experience": "My experience as a regular",
       "website": "https://www.facebook.com/beers4all/",
       "address": "1390 Duane St",
       "photo": "/images/web/img-0543.jpg",
@@ -625,6 +627,7 @@
         "service": 5.0,
         "serviceNote": "At this point, the team that covers these monthly dinners works together like a well-oiled machine. Service was impeccable and I even got to request a bit more of a couple of dishes that I particularly enjoyed."
       },
+      "experience": "My experience on 11/22/26",
       "website": "https://www.civilastoria.com/",
       "address": "512 12th St.",
       "featured": true
@@ -868,6 +871,7 @@
         "/images/web/img-0545.jpg",
         "/images/web/img-0544.jpg"
       ],
+      "experience": "My experience on 12/22/26",
       "website": "https://www.facebook.com/Fulios/",
       "address": "1149 Commercial St."
     },
@@ -1196,6 +1200,7 @@
         "otherNote": "If you were to take the creative spirit that permeates Astoria and distill it into a thing, it would look a lot like Luminari Arts.",
         "otherLabel": "Local flavor"
       },
+      "experience": "My experience on 12/22/26",
       "website": "https://www.luminariartsastoria.com/",
       "address": "1296 Duane St.",
       "photo": "/images/web/img-0539.jpg"
@@ -1319,6 +1324,7 @@
         "service": 5.0,
         "serviceNote": "We were there with a group of 12 people and they did a great job of making sure that we all got served around the same time and that no one went unnoticed (there were a few 'squeaky wheels' in the group)."
       },
+      "experience": "My experience on 12/08/26",
       "website": "https://www.facebook.com/nisasthaifood/",
       "address": "575 E Harbor Dr, Warrenton",
       "google": {
@@ -1374,6 +1380,7 @@
         "otherNote": "Astoria's economy is primarily driven by tourism. So when a place goes out of its way to create an atmosphere that caters to locals, it counts extra. Obelisk still gets plenty of out-of-towners, but it remains a comfortable hangout for locals that isn't a dive.",
         "otherLabel": "Local flavor"
       },
+      "experience": "My experience as a regular",
       "website": "https://obeliskbeer.com/landing/",
       "address": "598 Bond St",
       "photo": "/images/web/img-0522.jpg",
@@ -1603,6 +1610,7 @@
         "otherNote": "If you're going to enjoy Astoria winter weather, you need to see it up close. Jutting out into the river, you're as close as you're going to get. On top of that, you get to watch the ships pass by.",
         "otherLabel": "The view"
       },
+      "experience": "My experience",
       "website": "http://www.sleeper.coffee/",
       "address": "1 12th St",
       "photo": "/images/web/img-0528.jpg",
@@ -1810,6 +1818,7 @@
         "otherNote": "Honestly, who expects to find a real magic shop in a little town on the Oregon coast? Like so many other Astorian oddities, it works because it's charming and very well done.",
         "otherLabel": "Charm"
       },
+      "experience": "My experience on 12/22/26",
       "website": "https://www.themagicshopandmore.com/",
       "address": "1125 Commercial St.",
       "photo": "/images/web/img-0533.jpg",

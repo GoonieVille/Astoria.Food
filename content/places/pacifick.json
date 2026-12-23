@@ -7,14 +7,10 @@
   "website": "https://www.facebook.com/p/Pacifick-Distillers-61551411659648/",
   "address": "55 4th St",
   "featured": false,
-  "visits": [
-    {
-      "visited": "8/20/2026",
-      "review": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
-      "posted": "2026-08-20"
-    }
-  ],
+  "visits": [],
   "last_visited": "2026-08-20",
   "last_updated": "2026-08-20",
-  "section_list": "Cocktails"
+  "section_list": "Cocktails",
+  "summary": "Imagine if your family owned a historic building on the water and you decided you wanted to distill spirits and serve them in that building. The owners of Fishhawk Fisheries put a ton of work into making their beautiful old building into a welcoming bar and event space. Even if you're not a drinker, the building is worth checking out, but they do make a mean cocktail!",
+  "visited": "8/20/2026"
 }

@@ -11,10 +11,6 @@
   "photo": "/images/places/img-0534.jpeg",
   "last_updated": "2026-12-21",
   "featured": false,
-  "visits": [
-    {
-      "review": "Spices galore, teas, mixers and more. The new owners are always adding to the portfolio, expanding what you'd think is possible in a spice shop.",
-      "posted": "2026-12-21"
-    }
-  ]
+  "visits": [],
+  "summary": "Spices galore, teas, mixers and more. The new owners are always adding to the portfolio, expanding what you'd think is possible in a spice shop."
 }

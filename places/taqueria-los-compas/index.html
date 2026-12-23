@@ -52,12 +52,18 @@
   .weight{font:500 .8rem "Work Sans",sans-serif;color:var(--muted)}
   .review{margin-top:28px}
   .review h2{font-size:2rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin-bottom:10px}
+  .review > p{margin:0}
+  .hero-photo + .review{margin-top:0}
+  .review .cats{margin:16px 0 28px}
+  .review .cat h2{font-size:1.7rem;border:0;padding:0;margin:0}
+  #summary.folded{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+  .more{font:600 .95rem "Work Sans",sans-serif;color:inherit;background:none;border:0;padding:6px 0;text-decoration:underline;cursor:pointer}
   .muted{color:var(--muted)}
   footer{background:var(--deep);color:#b8cfcc;padding:20px 0;font-size:.88rem}
   .posted{display:inline-block;margin-top:14px;background:var(--buoy);color:#13262b;font-weight:600;font-size:.85rem;padding:4px 10px;border-radius:999px}
   .hero-photo{margin:0 0 24px;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--line)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
-  .report-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,45%),1fr));gap:10px;margin-top:20px}
+  .report-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,45%),1fr));gap:10px}
   .report-photos a{display:block;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--line)}
   .report-photos img{width:100%;height:100%;object-fit:cover;display:block}
 .others{margin-top:36px;font-size:.95rem}.others a{color:inherit}</style>
@@ -71,8 +77,32 @@
     <div class="facts"><span>Last visited: Dec, 2026</span><span>432 W Marine Dr (Portway pod)</span><a href="https://www.facebook.com/taquerialoscompas22/" target="_blank" rel="noopener">Website</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Taqueria%20Los%20Compas%2C%20432%20W%20Marine%20Dr%20(Portway%20pod)%2C%20Astoria%2C%20OR&amp;destination_place_id=ChIJvXjm7i1lk1QRYaDi8WOorjA" target="_blank" rel="noopener">Directions</a><a href="https://maps.google.com/?cid=3507926306981584993&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Google 4.6★</a></div>
     <div class="posted">Review posted Dec, 2026</div>
     </div></header>
-<main class="wrap"><section class="review"><h2>My review</h2><p>Remember when I said that Alma&#39;s beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give her a run for that title. I&#39;d say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?</p></section>
+<main class="wrap"><section class="review"><h2>About Taqueria Los Compas</h2><p id="summary">Remember when I said that Alma&#39;s beats every other Mexican restaurant and food truck in town? Well this is the one food truck that could give her a run for that title. I&#39;d say their burritos are better, but Alma still takes the win on tacos. Why not give them both a try?</p></section>
 <p class="others"><a href="/#food">More food in Astoria →</a></p></main>
+<script id="fold">
+// Fold a summary longer than three lines, with a button to open it. Without JavaScript it all shows.
+function foldSummary(){
+  const text = document.getElementById('summary');
+  if(!text) return;
+  const button = document.createElement('button');
+  button.type = 'button'; button.className = 'more';
+  button.setAttribute('aria-controls','summary');
+  let open = false;
+  const update = () => {
+    text.classList.add('folded');
+    button.hidden = text.scrollHeight <= text.clientHeight + 1;
+    text.classList.toggle('folded', !open);
+    button.textContent = open ? 'Show less' : 'Read more';
+    button.setAttribute('aria-expanded', open);
+  };
+  button.addEventListener('click', () => { open = !open; update(); });
+  text.after(button);
+  update();
+  addEventListener('resize', update);
+  if(document.fonts) document.fonts.ready.then(update);
+}
+foldSummary();
+</script>
 <footer><div class="wrap">Review is mine, from my most recent visit. One local's opinions about eating and drinking in Astoria, Oregon — <a href="/">astoria.food</a>.</div></footer>
 </body>
 </html>

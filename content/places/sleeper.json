@@ -12,7 +12,6 @@
   "featured": false,
   "visits": [
     {
-      "review": "If you like to go to coffee shops to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
       "food": "5",
       "food_note": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans into that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape. ",
       "service": "5",
@@ -24,5 +23,6 @@
     }
   ],
   "section_list": "Coffee",
-  "last_visited": ""
+  "last_visited": "",
+  "summary": "If you like to go to coffee shops to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)"
 }

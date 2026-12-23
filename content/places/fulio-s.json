@@ -14,7 +14,6 @@
   "visits": [
     {
       "visited": "12/22/2026",
-      "review": "Some folks consider them the *other* Italian restaurant in town but Fulio's is actually the OG Astoria Italian. They're a bit less expensive and they're located on the main drag. The menu features Italian classics, the service is always prompt and responsive and the drinks are good.",
       "photos": [
         "/images/places/img-0545.jpeg",
         "/images/places/img-0544.jpeg"
@@ -25,5 +24,7 @@
       "service_note": "Service was prompt and attentive.",
       "posted": "2026-12-22"
     }
-  ]
+  ],
+  "summary": "Some folks consider them the *other* Italian restaurant in town but Fulio's is actually the OG Astoria Italian. They're a bit less expensive and they're located on the main drag. The menu features Italian classics, the service is always prompt and responsive and the drinks are good.",
+  "visited": "12/22/2026"
 }
