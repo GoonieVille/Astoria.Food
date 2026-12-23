@@ -9,6 +9,7 @@
   "website": "https://www.instagram.com/gezelligseafoods/",
   "address": "1271 Commercial St",
   "skip_google": false,
+  "photo": "/images/places/img-0537.jpeg",
   "last_updated": "2026-12-21",
   "featured": false,
   "visits": [
@@ -16,6 +17,5 @@
       "review": "Gezellig Seafood and Euro-Asian Grocery is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
       "posted": "2026-12-21"
     }
-  ],
-  "last_visited": ""
+  ]
 }
