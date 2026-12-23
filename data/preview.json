@@ -1787,7 +1787,8 @@
       },
       "website": "https://www.themagicshopandmore.com/",
       "address": "1125 Commercial St.",
-      "photo": "/images/web/img-0533.jpg"
+      "photo": "/images/web/img-0533.jpg",
+      "featured": true
     },
     {
       "id": "the-triangle-tavern",
