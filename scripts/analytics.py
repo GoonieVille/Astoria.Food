@@ -6,8 +6,8 @@ Collects numbers from three places and writes reports/analytics.json (data) and 
 Secrets (GitHub repo settings → Secrets and variables → Actions). Any that are missing are skipped:
   GOATCOUNTER_API_KEY        GoatCounter API key with permission to read statistics
   BING_WEBMASTER_API_KEY     Bing Webmaster Tools API key
-  GSC_SERVICE_ACCOUNT_JSON   the whole JSON key file of a Google Cloud service account that has been
-                             added as a user of the astoria.food property in Google Search Console
+  GSC_SERVICE_ACCOUNT_JSON   the whole JSON key file of a Google Cloud service account with access to
+                             astoria.food in Search Console (see scripts/connect_search_console.py)
 """
 import datetime
 import json
@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GOAT = "https://astoriafood.goatcounter.com/api/v0"
-GSC_SITE = "sc-domain:astoria.food"
+GSC_SITES = ["sc-domain:astoria.food", "https://astoria.food/"]   # first one the account can read is used
 BING_SITE = "https://astoria.food/"
 TODAY = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date()
 LABELS = {"directions": "Directions", "google": "Google rating", "travelocity": "Travelocity", "website": "Website"}
@@ -105,7 +105,12 @@ def gsc(sa_json):
         json.loads(sa_json), scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
     creds.refresh(Request())
     h = {"Authorization": f"Bearer {creds.token}", "Content-Type": "application/json"}
-    url = f"https://www.googleapis.com/webmasters/v3/sites/{urllib.parse.quote(GSC_SITE, safe='')}/searchAnalytics/query"
+    api = "https://www.googleapis.com/webmasters/v3/sites"
+    readable = {x["siteUrl"] for x in get_json(api, h).get("siteEntry", []) if x.get("permissionLevel") != "siteUnverifiedUser"}
+    site = next((x for x in GSC_SITES if x in readable), None)
+    if not site:
+        raise RuntimeError("the service account has no access to astoria.food in Search Console yet")
+    url = f"{api}/{urllib.parse.quote(site, safe='')}/searchAnalytics/query"
     (s, e), (ps, pe) = week(TODAY - datetime.timedelta(days=3))   # Google's data runs 2–3 days behind
 
     def q(start, end, dims=None, limit=10):
