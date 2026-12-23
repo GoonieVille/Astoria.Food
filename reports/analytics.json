@@ -45,7 +45,17 @@
   "problems": [],
   "top_referrers": []
  },
- "google": "error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permission for site 'sc-domain:astoria.food'. See also: https://support.google.com/webmasters/answer/2451999.\",\n    \"errors\": [\n      {\n        \"message\": \"User does not have sufficient permission for site 'sc-domain:astor",
+ "google": {
+  "period": "2026-12-13 to 2026-12-19",
+  "clicks": 0,
+  "impressions": 0,
+  "ctr_pct": 0,
+  "avg_position": null,
+  "clicks_prev_week": 0,
+  "impressions_prev_week": 0,
+  "top_queries": [],
+  "top_pages": []
+ },
  "bing": {
   "period": "2026-12-15 to 2026-12-21",
   "clicks": 0,
