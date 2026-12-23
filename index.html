@@ -48,10 +48,19 @@
   .hero svg{width:100%;height:auto;display:block}
   @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero p{margin-bottom:8px}}
   .stick{position:sticky;top:0;z-index:5}
-  nav.sections{background:var(--deep);color:#f2f7f6}
-  .subnav{position:absolute;left:0;right:0;top:100%;z-index:1;background:var(--river);color:#f2f7f6;border-top:1px solid rgba(255,255,255,.12);box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  nav.sections{--bar:var(--deep);background:var(--bar);color:#f2f7f6;position:relative;z-index:0}
+  .subnav{position:absolute;left:0;right:0;top:100%;z-index:1;--bar:var(--river);background:var(--bar);color:#f2f7f6;border-top:1px solid rgba(255,255,255,.12);box-shadow:0 2px 6px rgba(0,0,0,.15)}
   .subnav .wrap{display:flex;align-items:center;gap:6px;padding:6px 20px}
-  .sublinks{display:flex;gap:2px;overflow-x:auto;flex:1}
+  .sublinks{display:flex;gap:2px;overflow-x:auto}
+  /* Menus wider than the screen: a fade and an arrow on each side that has more items */
+  .scrollx{position:relative;flex:1}
+  .scrollx>div{scrollbar-width:none;scroll-padding-inline:52px}
+  .scrollx>div::-webkit-scrollbar{display:none}
+  .edge{position:absolute;top:0;bottom:0;width:52px;border:0;margin:0;padding:0 8px;display:flex;align-items:center;color:var(--buoy);cursor:pointer}
+  .edge[hidden]{display:none}
+  .edge.prev{left:0;justify-content:flex-start;background:linear-gradient(to left,transparent,var(--bar) 55%)}
+  .edge.next{right:0;justify-content:flex-end;background:linear-gradient(to right,transparent,var(--bar) 55%)}
+  .edge svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
   .sublinks a{flex:none;white-space:nowrap;text-decoration:none;padding:6px 12px;border-radius:999px;font-size:.88rem;font-weight:500;color:#f2f7f6}
   .sublinks a.on,.sublinks a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
   @media (hover:hover){ .sublinks a:hover{background:rgba(242,194,48,.35)} }
@@ -62,7 +71,7 @@
     body.in-more:not(.menu-open) .subnav{top:0;bottom:0;border-top:0}
     body.in-more:not(.menu-open) .subnav .wrap{height:100%}
   }
-  nav.sections .wrap{display:flex;gap:2px;overflow-x:auto;padding:8px 20px}
+  #nav{display:flex;gap:2px;overflow-x:auto;padding:8px 20px}
   nav.sections a{flex:none;white-space:nowrap;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.92rem;font-weight:500}
   nav.sections a.on,nav.sections a:focus-visible{background:var(--buoy);color:#13262b;outline:none}
   @media (hover:hover){ nav.sections a:hover{background:var(--buoy);color:#13262b} }
@@ -175,10 +184,10 @@
 </header>
 
 <div class="stick" id="stick">
-  <nav class="sections" aria-label="Sections"><div class="wrap" id="nav"><!--pre:nav--><a href="#food">Food</a><a href="#coffee">Coffee</a><a href="#beer">Beer</a><a href="#wine">Wine</a><a href="#cocktails">Cocktails</a><a href="#skip">Things to skip</a><a href="#shopping">Shopping</a><a href="#more">More</a><a href="#about">About</a><!--/pre:nav--></div></nav>
+  <nav class="sections" aria-label="Sections"><div class="wrap scrollx"><div id="nav"><!--pre:nav--><a href="#food">Food</a><a href="#coffee">Coffee</a><a href="#beer">Beer</a><a href="#wine">Wine</a><a href="#cocktails">Cocktails</a><a href="#skip">Things to skip</a><a href="#shopping">Shopping</a><a href="#more">More</a><a href="#about">About</a><!--/pre:nav--></div><button class="edge prev" type="button" tabindex="-1" aria-hidden="true" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="edge next" type="button" tabindex="-1" aria-hidden="true" hidden><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></nav>
   <nav class="subnav" id="subnav" aria-label="More sections" hidden><div class="wrap">
     <button class="menuup" id="menuUp" aria-expanded="false" aria-controls="nav" title="Show the main menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span>Menu</span></button>
-    <div class="sublinks" id="subLinks"></div>
+    <div class="scrollx"><div class="sublinks" id="subLinks"></div><button class="edge prev" type="button" tabindex="-1" aria-hidden="true" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="edge next" type="button" tabindex="-1" aria-hidden="true" hidden><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div></nav>
 </div>
 
@@ -348,6 +357,22 @@ const PREVIEW = false;
   subnav.setAttribute('aria-label', `${more.heading||'More'} sections`);
   menuUp.onclick = () => { const open = document.body.classList.toggle('menu-open'); menuUp.setAttribute('aria-expanded', open); stickyMore(); };
   document.getElementById('nav').addEventListener('click', e => { if(e.target.closest('a')){ document.body.classList.remove('menu-open'); menuUp.setAttribute('aria-expanded', false); } });
+  // Show an arrow on each side of a menu that has items off the screen. Tapping it scrolls the menu that way.
+  function menuEdges(){
+    document.querySelectorAll('.scrollx').forEach(box=>{
+      const row = box.firstElementChild, left = row.scrollLeft, max = row.scrollWidth - row.clientWidth;
+      box.querySelector('.prev').hidden = left <= 4;
+      box.querySelector('.next').hidden = left >= max - 4;
+    });
+  }
+  document.querySelectorAll('.scrollx').forEach(box=>{
+    const row = box.firstElementChild;
+    const go = dir => row.scrollBy({left: dir * row.clientWidth * 0.6, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+    box.querySelector('.prev').onclick = () => go(-1);
+    box.querySelector('.next').onclick = () => go(1);
+    row.addEventListener('scroll', menuEdges, {passive:true});
+    if(window.ResizeObserver) new ResizeObserver(menuEdges).observe(row);   // also catches the sub-menu appearing
+  });
   function stickyMore(){
     const navH = document.querySelector('nav.sections').offsetHeight || 0;
     document.documentElement.style.setProperty('--navh', navH + 'px');   // lets About fill the screen below the menu
@@ -377,7 +402,7 @@ const PREVIEW = false;
     const last = links[links.length-1], lastEl = last && document.getElementById(last.getAttribute('href').slice(1));
     if(lastEl && innerHeight + scrollY >= document.documentElement.scrollHeight - 4 && lastEl.getBoundingClientRect().top < innerHeight * 0.5) cur = last;
     links.forEach(a=>a.classList.toggle('on', a===cur));
-    if(cur && document.body.classList.contains('menu-open') === false){ const nav = document.getElementById('nav'); const l = cur.offsetLeft - nav.offsetLeft; if(l < nav.scrollLeft || l + cur.offsetWidth > nav.scrollLeft + nav.clientWidth) nav.scrollLeft = l - 20; }
+    if(cur && document.body.classList.contains('menu-open') === false){ const nav = document.getElementById('nav'); const l = cur.offsetLeft - nav.offsetLeft; const pad = 44; if(l < nav.scrollLeft + (nav.scrollLeft > 4 ? pad : 0) || l + cur.offsetWidth > nav.scrollLeft + nav.clientWidth - pad) nav.scrollLeft = l - pad; }
   }
   let ticking = false;
   addEventListener('scroll', ()=>{ if(!ticking){ ticking = true; requestAnimationFrame(()=>{ ticking = false; stickyMore(); }); } }, {passive:true});
@@ -394,8 +419,9 @@ const PREVIEW = false;
   render();
   buildNav();
   stickyMore();
+  menuEdges();
   document.getElementById('nav').addEventListener('click', e => { const a = e.target.closest('a'); if(a) setTimeout(()=>a.blur(), 0); });
-  if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitReviews);
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(()=>{ fitReviews(); menuEdges(); });
 })();
 </script>
 </body>
