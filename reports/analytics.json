@@ -1,0 +1,6 @@
+{
+ "generated": "2026-12-22",
+ "goatcounter": "skipped \u2014 the GOATCOUNTER_API_KEY secret isn't set up yet",
+ "google": "skipped \u2014 the GSC_SERVICE_ACCOUNT_JSON secret isn't set up yet",
+ "bing": "skipped \u2014 the BING_WEBMASTER_API_KEY secret isn't set up yet"
+}
