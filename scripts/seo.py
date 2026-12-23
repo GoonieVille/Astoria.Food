@@ -377,7 +377,7 @@ def place_page(l, data, css, fold):
         facts.append(f'<a href="{esc(g["url"])}" target="_blank" rel="noopener">Google{" " + js_num(g["rating"]) + "★" if g.get("rating") else ""}</a>')
     posted = f'<div class="posted">Review posted {esc(visited_label(l["posted"][:7]))}</div>' if l.get("posted") else ""
     overall = ""
-    cats = ""
+    blocks = {}
     foot = "Review is mine, from my most recent visit."
     if m:
         overall = (f'<div class="overall"><span class="big">{js_num(m["overall"])}</span><div>{pstars(m["overall"])}'
@@ -387,17 +387,17 @@ def place_page(l, data, css, fold):
         total = sum(W[k] for k in rated) or 1
         pct = lambda k: f"{round(W[k] / total * 100)}%"
         label = {"food": "Food", "service": "Service", "other": m.get("otherLabel") or "Other"}
-        cats = '<div class="cats">' + "".join(
+        blocks = {k: (
             f'<div class="cat"><h2><span>{esc(label[k])} <span class="weight">{pct(k)}</span></span>{pstars(m[k])}</h2>'
-            + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>" for k in rated) + "</div>"
+            + (f"<p>{it(m[k + 'Note'])}</p>" if m.get(k + "Note") else "") + "</div>") for k in rated}
         if rated:
             parts = [f"{(m.get('otherLabel') or 'Other').lower() if k == 'other' else k} {pct(k)}" for k in rated]
             joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
             foot = f"Ratings and review are mine, from my most recent visit. My overall rating weighs {joined}."
     photo = (f'<div class="hero-photo"><img src="{esc(l["photo"])}" alt="{esc(l.get("photo_alt") or l["name"])}"></div>' if l.get("photo") else "")
-    visit = cats + report_photos(l)
+    visit = blocks.pop("food", "") + report_photos(l) + "".join(blocks.values())   # photos go right below Food
     if visit:
-        visit = f'<section class="review"><h2>{esc(l["experience"])}</h2>{visit}</section>'
+        visit = f'<section class="review"><h2>{esc(l["experience"])}</h2><div class="cats">{visit}</div></section>'
     extra_css = ".others{margin-top:36px;font-size:.95rem}.others a{color:inherit}"
     return f"""<!DOCTYPE html>
 <html lang="en">
