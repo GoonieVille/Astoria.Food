@@ -3,14 +3,14 @@
   "sections": [
     "food"
   ],
+  "section_list": "Food",
   "kind": "Nicaraguan",
   "website": "https://www.tresbrosnica.com/",
   "address": "915 Commercial St",
-  "featured": false,
-  "visits": [],
-  "last_visited": "2026-10-07",
-  "last_updated": "2026-10-07",
-  "section_list": "Food",
+  "skip_google": false,
   "summary": "A long-time local food truck just opened a brick-and-mortar location with the same fresh, delicious Nicaraguan cuisine that you can now sit down and eat in a classic old building on Commercial Street in downtown.",
-  "visited": "2026-10-07"
+  "visited": "2026-10-07",
+  "featured": true,
+  "last_visited": "2026-10-07",
+  "last_updated": "2026-10-07"
 }
