@@ -9,8 +9,7 @@
   "address": "Sanborn Building, 1062 Marine Dr",
   "skip_google": false,
   "photo": "/images/places/img-0530.jpeg",
-  "last_updated": "2026-12-21",
-  "featured": false,
-  "visits": [],
-  "summary": "Shift+Wheeler makes body-positive clothes and gear. If you find something that's *almost* what you want, Becky and Nick will customize it for you. Go visit them!"
+  "summary": "Shift+Wheeler makes body-positive clothes and gear. If you find something that's *almost* what you want, Becky and Nick will customize it for you. Go visit them!",
+  "featured": true,
+  "last_updated": "2026-12-21"
 }
