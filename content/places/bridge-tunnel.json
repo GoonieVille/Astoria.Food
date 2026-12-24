@@ -10,11 +10,11 @@
   "skip_google": false,
   "photo": "/images/places/img-0543.jpeg",
   "summary": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
-  "visited": "Regularly",
+  "visited": "2026-12-21",
   "featured": true,
   "visits": [
     {
-      "visited": "Regularly",
+      "visited": "2026-12-21",
       "ratings": [
         {
           "what": "food",
@@ -36,6 +36,6 @@
       "posted": "2026-12-21"
     }
   ],
-  "last_visited": "Regularly",
+  "last_visited": "2026-12-21",
   "last_updated": "2026-12-21"
 }

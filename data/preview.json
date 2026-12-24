@@ -151,7 +151,7 @@
       "kind": "Food truck · Mexican",
       "review": "A tiny truck with a lot of heart, Alma's is a family operation that manages to bring us better Mexican food than any of the dozen other trucks or sit-down restaurants in town. In typical truck fashion, it's walk-up with no seating. Just wander over and pick something from the pictorial menu on the side of the truck. You won't be disappointed.",
       "status": "reviewed",
-      "lastVisited": "Regularly",
+      "lastVisited": "2026-12-21",
       "posted": "2026-12-21",
       "mine": {
         "food": 5.0,
@@ -162,7 +162,7 @@
       },
       "reports": [
         {
-          "heading": "My experience as a regular",
+          "heading": "My experience on 12/21/26",
           "mine": {
             "food": 5.0,
             "foodNote": "Tacos. Is there a more perfect food? I had the carne asada. Couldn't be better.",
@@ -437,7 +437,7 @@
       "kind": "Bottle shop · Taproom",
       "review": "If you're in town for the beer, where should you start? Start here. Dwayne, the owner, will guide you. He always has great options on tap, as well as a great selection of cans and bottles from all around. Ask him what you shouldn't miss while you're in town. He'll steer you right!",
       "status": "reviewed",
-      "lastVisited": "Regularly",
+      "lastVisited": "2026-12-21",
       "posted": "2026-12-21",
       "mine": {
         "food": 5.0,
@@ -451,7 +451,7 @@
       },
       "reports": [
         {
-          "heading": "My experience as a regular",
+          "heading": "My experience on 12/21/26",
           "mine": {
             "food": 5.0,
             "foodNote": "Best beer selection in town. Most of the \"events\" that happen here are tap takeovers - where a brewery comes in to show off their beer, taking over a few of the taps so that customers can sample. B&T has quite a few of these, featuring brewers from all over the country, although most are based in the Pacific Northwest.\nAfter a few visits, you'll start to tune in to the unofficial events. There are D&D tournaments in the back room, bottle shares (customers bringing in epic bottles of beer to share with each other), and various other get-togethers.",
@@ -1439,7 +1439,7 @@
       "kind": "Brewery",
       "review": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
       "status": "reviewed",
-      "lastVisited": "Regularly",
+      "lastVisited": "2026-12-21",
       "posted": "2026-12-21",
       "mine": {
         "food": 5.0,
@@ -1453,7 +1453,7 @@
       },
       "reports": [
         {
-          "heading": "My experience as a regular",
+          "heading": "My experience on 12/21/26",
           "mine": {
             "food": 5.0,
             "foodNote": "\"Food\" in this case is actually beer. On any given day, the best beer in town might be here or it might be at Fort George. Once in a while Buoy chimes in with something special, but it's usually Obelisk or the Fort. IMHO, Obelisk gets the nod. \nToday I had Sculpture Garden, a West coast IPA. \nOn Mondays, they have hot dogs. Don't count that in this rating. The dogs are good and every week they come up with something new to top them with. This week it was teriyaki pineapple (which I didn't try). I just had jalapenos, mustard and a little relish. It could have used some onions. Maybe I'll do that next week...",
@@ -1683,7 +1683,8 @@
       ],
       "kind": "Coffee",
       "review": "If you like to go to coffee shops to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
-      "status": "initial",
+      "status": "reviewed",
+      "lastVisited": "2026-12-21",
       "posted": "2026-12-21",
       "mine": {
         "food": 5.0,
@@ -1697,7 +1698,7 @@
       },
       "reports": [
         {
-          "heading": "My experience",
+          "heading": "My experience on 12/21/26",
           "mine": {
             "food": 5.0,
             "foodNote": "On a rainy winter day in Astoria, hanging out in a coffee shop is extra special. Sleeper leans into that, offering cozy chairs and couches, a little electric fireplace, and plenty of room to read, doomscroll or work on your laptop. Today I had English breakfast tea with a little milk and sugar. No coffee, but still a delightful winter escape.",
