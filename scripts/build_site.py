@@ -375,8 +375,9 @@ def build_entries(google, touched, valid_ids, first_id):
                 L[k] = place[k].strip()
         if (place.get("photo") or "").strip():
             L["photo"] = web_photo(place["photo"].strip())
-        if place.get("featured"):
-            L["featured"] = True
+        for k in ("featured", "recommended"):   # sorts to the top / gets the gold tag
+            if place.get(k):
+                L[k] = True
         if google.get(pid):
             L["google"] = google[pid]
         out.append(L)

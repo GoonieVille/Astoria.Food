@@ -151,7 +151,7 @@ def card(l, sec, updated):
              '<span class="badge b-reviewed">Reviewed</span>' if l.get("status") == "reviewed" else
              '<span class="badge b-initial">First impressions</span>' if l.get("status") == "initial" else
              '<span class="badge b-unreviewed">Not yet reviewed</span>')
-    pick = '<span class="badge b-featured">Recommended</span>' if l.get("featured") and sec.get("style") != "warning" else ""
+    pick = '<span class="badge b-recommended">Recommended</span>' if l.get("recommended") and sec.get("style") != "warning" else ""
     badges = f'<span class="badges">{badge}{pick}</span>' if badge or pick else ""
     name = (f'<a href="{esc(l["website"])}" target="_blank" rel="noopener">{esc(l["name"])}</a>' if l.get("website") else esc(l["name"]))
     if l.get("review"):

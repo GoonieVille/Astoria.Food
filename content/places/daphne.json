@@ -10,7 +10,8 @@
   "skip_google": false,
   "summary": "This place is - hands down - the best restaurant in town. Astoria finally caught up with the farm to table trend in the most spectacular way. Everything is fresh, local, and delicious. The menu changes regularly to incorporate the latest seasonal ingredients from local producers. It's always a treat! Check out their Instagram for drool-worthy content. Reservations recommended.",
   "visited": "2026-10-04",
-  "featured": true,
+  "featured": false,
+  "recommended": true,
   "last_visited": "2026-10-04",
   "last_updated": "2026-10-04"
 }
