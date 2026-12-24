@@ -1,10 +1,9 @@
 {
   "name": "Gaetano's Market & Deli",
   "sections": [
-    "food",
-    "shopping"
+    "food"
   ],
-  "section_list": "Food, Shopping",
+  "section_list": "Food",
   "kind": "Italian Deli · Market",
   "website": "https://www.gaetanosmarketanddeli.com/",
   "address": "1004 Commercial St",

@@ -1,10 +1,9 @@
 {
   "name": "Gezellig Seafood and Euro-Asian Grocery",
   "sections": [
-    "shopping",
     "food"
   ],
-  "section_list": "Food, Shopping",
+  "section_list": "Food",
   "kind": "Market · International",
   "website": "https://www.instagram.com/gezelligseafoods/",
   "address": "1271 Commercial St",
@@ -13,5 +12,6 @@
   "summary": "Amanda's little shop is crammed to the rafters (and back room, and basement - it's too bad there's no attic) and is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
   "featured": false,
   "recommended": true,
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-21",
+  "last_visited": ""
 }

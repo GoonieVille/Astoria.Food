@@ -47,6 +47,20 @@ content:
       type: text
       list: true
       description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: goonieville
+    label: Goonieville link
+    type: object
+    description: The yellow band above More that sends people to goonieville.com. Clear the heading to hide it.
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: button
+      label: Button
+      type: string
 - name: sections
   label: Sections on the site
   type: file
@@ -165,10 +179,6 @@ content:
         value: cocktails
       - label: Things to skip
         value: skip
-      - label: Shopping
-        value: shopping
-      - label: Places to Stay
-        value: stay
   - name: section_list
     label: Section(s)
     type: string
@@ -205,8 +215,9 @@ content:
   - name: visited
     label: Date I last visited
     type: string
-    description: For example 12/15/2026, Dec, 2026 or Regularly. Dates are saved as 2026-12-15, however you type them. Once you add a meal report, the site shows the latest report's
-      date instead, and Regularly here changes to that date. Leave blank on a new listing to use the day you add it.
+    description: For example 12/15/2026, Dec, 2026 or Regularly. Dates are saved as 2026-12-15, however you type them. Once
+      you add a meal report, the site shows the latest report's date instead, and Regularly here changes to that date. Leave
+      blank on a new listing to use the day you add it.
   - name: featured
     label: Featured
     type: boolean
