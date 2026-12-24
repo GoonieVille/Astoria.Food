@@ -21,8 +21,10 @@ Outputs
 Housekeeping it does in content/ and .pages.yml:
 - moves a review written inside a visit (the old layout) up to the listing's summary, and a
   visit's separate food/service/other boxes (also old) into its list of ratings
-- stamps a "posted" date (today, Pacific time) on any new visit, and today's date as the
-  visit date if that was left blank; the same for the date on a new listing
+- stamps a "posted" date (today, Pacific time) on any new visit, and makes sure every visit has
+  a date of its own: blank or "Regularly" becomes the day it was posted
+- puts today's date on a new listing if its date was left blank, and swaps a listing's "Regularly"
+  for its latest visit's date once it has one
 - fills the read-only Section(s) / Last visited / Last updated columns and a missing address (from Google)
 - gives a new section an id, and keeps the Sections picker in .pages.yml in step with the
   section names and order in content/sections.json
@@ -99,6 +101,22 @@ def stored_date(v):
     return v or None
 
 
+def date_visit(v):
+    """Give a posted visit a real date, as the CMS date picker saves it (YYYY-MM-DD).
+
+    "Regularly" is only for listings; that or a blank becomes the day the visit was posted.
+    """
+    date = stored_date(v.get("visited"))
+    if date in (None, "Regularly"):
+        date = v["posted"]
+    if v.get("visited") == date:
+        return False
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", date):
+        return False   # not a full date: leave what was typed
+    v["visited"] = date
+    return True
+
+
 def today_text():
     y, m, d = TODAY.split("-")
     return f"{int(m)}/{int(d)}/{y}"
@@ -113,7 +131,7 @@ def experience_heading(date):
     m = re.fullmatch(r"(\d{4})-(\d\d)", date)
     if m:
         return f"My experience in {datetime.date(int(m[1]), int(m[2]), 1):%B %Y}"
-    return "My experience as a regular" if date == "Regularly" else "My experience"
+    return "My experience"
 
 
 def num(x):
@@ -289,13 +307,13 @@ def build_entries(google, touched, valid_ids, first_id):
         dirty = split_summary(place)
         for v in place.get("visits") or []:
             dirty = list_ratings(v) or dirty
-        # Stamp new visits with the date they were posted.
+        # Stamp new visits with the date they were posted, and see that each has a meal date.
         for v in place.get("visits") or []:
-            if has_content(v) and not (v.get("posted") or "").strip():
-                v["posted"] = TODAY
-                if not (v.get("visited") or "").strip():
-                    v["visited"] = today_text()
-                dirty = True
+            if has_content(v):
+                if not (v.get("posted") or "").strip():
+                    v["posted"] = TODAY
+                    dirty = True
+                dirty = date_visit(v) or dirty
         # Fill in a missing address from Google (once; edit it in the CMS if it's wrong).
         if place.get("skip_google"):
             google = {k: v for k, v in google.items() if k != pid}
@@ -310,7 +328,10 @@ def build_entries(google, touched, valid_ids, first_id):
         if summary and not visits and not (place.get("last_updated") or "") and not (place.get("visited") or "").strip():
             place["visited"] = today_text()   # a new listing
             dirty = True
-        visited = next((v["visited"] for v in visits if (v.get("visited") or "").strip()), place.get("visited"))
+        visited = visits[0]["visited"] if visits else place.get("visited")
+        if visits and stored_date(place.get("visited")) == "Regularly":
+            place["visited"] = visited
+            dirty = True
         posted = max([v.get("posted") or "" for v in visits] + [place.get("last_updated") or ""])
         if summary and not posted:
             posted = TODAY
