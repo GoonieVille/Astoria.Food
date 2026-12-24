@@ -23,6 +23,7 @@ Housekeeping it does in content/ and .pages.yml:
   visit's separate food/service/other boxes (also old) into its list of ratings
 - stamps a "posted" date (today, Pacific time) on any new visit, and makes sure every visit has
   a date of its own: blank or "Regularly" becomes the day it was posted
+- stores every date as YYYY-MM-DD (YYYY-MM if only the month is known), however it was typed
 - puts today's date on a new listing if its date was left blank, and swaps a listing's "Regularly"
   for its latest visit's date once it has one
 - fills the read-only Section(s) / Last visited / Last updated columns and a missing address (from Google)
@@ -71,34 +72,32 @@ def dump(path, data):
     return False
 
 
-def date_key(v):
-    v = (v or "").strip()
-    if re.fullmatch(r"regularly!?", v, re.I):
-        return (9999, 12, 31)
-    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", v)
-    if m:
-        return (int(m[3]), int(m[1]), int(m[2]))
-    m = re.fullmatch(r"([A-Za-z]{3})[a-z]*\.?,?\s+(\d{4})", v)
-    if m and m[1].lower() in MONTHS:
-        return (int(m[2]), MONTHS.index(m[1].lower()) + 1, 0)
-    return None
-
-
 def stored_date(v):
-    """Editor's date text -> the form the pages understand (YYYY-MM-DD, YYYY-MM, Regularly)."""
+    """Editor's date text -> the one form dates are stored in: YYYY-MM-DD, YYYY-MM or Regularly.
+
+    Takes 1/2/2026, 1/2/26, 2026-1-2, Jan 2, 2026 and Jan, 2026. Anything else, including a day
+    that doesn't exist (2/29/2025), is returned as typed.
+    """
     v = (v or "").strip()
     if re.fullmatch(r"regularly!?", v, re.I):
         return "Regularly"
-    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", v)
-    if m:
-        try:
-            return datetime.date(int(m[3]), int(m[1]), int(m[2])).isoformat()
-        except ValueError:
-            return v
-    m = re.fullmatch(r"([A-Za-z]{3})[a-z]*\.?,?\s+(\d{4})", v)
-    if m and m[1].lower() in MONTHS:
-        return f"{m[2]}-{MONTHS.index(m[1].lower()) + 1:02d}"
-    return v or None
+    year = month = day = None
+    if m := re.fullmatch(r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4}|\d{2})", v):
+        month, day, year = int(m[1]), int(m[2]), int(m[3])
+    elif m := re.fullmatch(r"(\d{4})[/.-](\d{1,2})(?:[/.-](\d{1,2}))?", v):
+        year, month, day = int(m[1]), int(m[2]), int(m[3]) if m[3] else None
+    elif m := re.fullmatch(r"([A-Za-z]{3})[a-z]*\.?(?:\s+(\d{1,2})(?:st|nd|rd|th)?)?,?\s+(\d{4})", v):
+        if m[1].lower() in MONTHS:
+            year, month, day = int(m[3]), MONTHS.index(m[1].lower()) + 1, int(m[2]) if m[2] else None
+    if year is None:
+        return v or None
+    if year < 100:
+        year += 2000
+    try:
+        full = datetime.date(year, month, 1 if day is None else day).isoformat()
+    except ValueError:
+        return v
+    return full if day is not None else full[:7]
 
 
 def date_visit(v):
@@ -115,11 +114,6 @@ def date_visit(v):
         return False   # not a full date: leave what was typed
     v["visited"] = date
     return True
-
-
-def today_text():
-    y, m, d = TODAY.split("-")
-    return f"{int(m)}/{int(d)}/{y}"
 
 
 def experience_heading(date):
@@ -326,7 +320,11 @@ def build_entries(google, touched, valid_ids, first_id):
         visits = sorted(reversed(visits), key=meal_order, reverse=True)
         summary = (place.get("summary") or "").strip()
         if summary and not visits and not (place.get("last_updated") or "") and not (place.get("visited") or "").strip():
-            place["visited"] = today_text()   # a new listing
+            place["visited"] = TODAY   # a new listing
+            dirty = True
+        typed = place.get("visited")
+        if typed and stored_date(typed) != typed:
+            place["visited"] = stored_date(typed)
             dirty = True
         visited = visits[0]["visited"] if visits else place.get("visited")
         if visits and stored_date(place.get("visited")) == "Regularly":
