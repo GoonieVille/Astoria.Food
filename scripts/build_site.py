@@ -7,8 +7,8 @@ Inputs (all edited in Pages CMS)
                          where it shows
 - content/sections.json  the card sections, in display order: id, name, publish switch,
                          intro text, which details each section's cards show, card style
-- content/more.json      the More section: heading, publish, intro and its pages (each
-                         with paragraphs, bullet items and optional sub-sections), in order
+- content/more.json      not here any more: the More section moved to goonieville.com. The code still
+                         shows one if the file comes back
 - content/header.json    tagline, intro above the listings, About text, Goonieville band, show_ratings
 - data/google.json       Google ratings by listing id (kept up to date by the weekly job)
 

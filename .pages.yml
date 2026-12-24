@@ -50,7 +50,7 @@ content:
   - name: goonieville
     label: Goonieville link
     type: object
-    description: The yellow band above More that sends people to goonieville.com. Clear the heading to hide it.
+    description: The yellow band below the listings that sends people to goonieville.com. Clear the heading to hide it.
     fields:
     - name: heading
       label: Heading
@@ -311,71 +311,6 @@ content:
     readonly: true
     description: Filled in automatically. The date the summary or the newest report was first posted.
   description: 'Every card on the site: restaurants, bars, shops, places to skip… Pick the Sections each one shows in.'
-- name: more
-  label: More
-  type: file
-  path: content/more.json
-  format: json
-  icon: Compass
-  fields:
-  - name: heading
-    label: Section heading
-    type: string
-    description: Shown on the site and in the menu bar.
-  - name: publish
-    label: Publish on the site
-    type: boolean
-  - name: intro
-    label: Intro text
-    type: text
-    list: true
-    description: 'Optional. One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-  - name: pages
-    label: Pages
-    description: Drag to reorder; rename by editing a heading.
-    type: object
-    list:
-      collapsible:
-        collapsed: true
-        summary: '{index}. {heading}'
-    fields:
-    - name: heading
-      label: Heading
-      type: string
-    - name: publish
-      label: Publish on the site
-      type: boolean
-    - name: paragraphs
-      label: Paragraphs
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-    - name: items
-      label: Bullet items
-      type: text
-      list: true
-      description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-    - name: sub_sections
-      label: Sub-sections
-      type: object
-      list:
-        collapsible:
-          collapsed: true
-          summary: '{heading}'
-      fields:
-      - name: heading
-        label: Heading
-        type: string
-      - name: paragraphs
-        label: Paragraphs
-        type: text
-        list: true
-        description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
-      - name: items
-        label: Bullet items
-        type: text
-        list: true
-        description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
 - name: holidays
   label: Holidays
   type: file
