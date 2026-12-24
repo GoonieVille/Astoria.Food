@@ -20,12 +20,13 @@ from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://astoria.food"
+GOONIEVILLE = "https://goonieville.com"
 OG_IMAGE = SITE + "/images/og.png"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 LONG_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
                "September", "October", "November", "December"]
 SCHEMA_TYPE = {"food": "Restaurant", "coffee": "CafeOrCoffeeShop", "beer": "BarOrPub", "wine": "BarOrPub",
-               "cocktails": "BarOrPub", "shopping": "Store", "stay": "LodgingBusiness"}
+               "cocktails": "BarOrPub"}
 
 
 def p(*parts):
@@ -215,6 +216,15 @@ def render_more(data):
     return h
 
 
+def render_goonieville(data):
+    """The band that links to goonieville.com. Keep in step with the page script in index.html."""
+    g = data.get("goonieville")
+    if not g:
+        return ""
+    return (f'<div><h2>{esc(g["heading"])}</h2><p>{md(g.get("text"))}</p></div>'
+            f'<a class="button" href="{GOONIEVILLE}/">{esc(g.get("button") or "Go to Goonieville")}</a>')
+
+
 def render_faq(data):
     faq = data.get("faq") or []
     if not faq:
@@ -250,6 +260,7 @@ def prerender_home(data):
                         ("nav", render_nav(data)),
                         ("notes", paras(data.get("notes"))),
                         ("main", render_main(data)),
+                        ("goonieville", render_goonieville(data)),
                         ("more", render_more(data)),
                         ("faq", render_faq(data)),
                         ("updated", fmt_date(data["site"]["updated"]))]:
@@ -522,6 +533,19 @@ def build(data):
             ids.add(old)
             if write_if_changed(p("places", old, "index.html"), stub):
                 changed.append(f"places/{old}/ (forwards to {new})")
+    # Listings that moved to goonieville.com: their old addresses forward there.
+    with open(p("data", "moved_pages.json"), encoding="utf-8") as f:
+        moved = json.load(f)
+    for old, new in moved.items():
+        if old in ids:
+            continue
+        ids.add(old)
+        stub = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved to Goonieville</title>'
+                f'<link rel="canonical" href="{esc(new)}"><meta name="robots" content="noindex">'
+                f'<meta http-equiv="refresh" content="0; url={esc(new)}"></head>'
+                f'<body><p>This page moved to <a href="{esc(new)}">{esc(new)}</a>.</p></body></html>\n')
+        if write_if_changed(p("places", old, "index.html"), stub):
+            changed.append(f"places/{old}/ (forwards to {new})")
     if write_if_changed(hist_path, json.dumps(hist, indent=1, sort_keys=True) + "\n"):
         changed.append("data/page_addresses.json")
     # Remove pages for listings that are gone, unpublished or no longer reviewed.

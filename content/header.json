@@ -58,5 +58,10 @@
         "Actually, we eat out a couple of times per month on average. Mostly I cook at home. There are plenty of local farms that have great produce year-round, so it's easy to eat local."
       ]
     }
-  ]
+  ],
+  "goonieville": {
+    "heading": "Looking for something to do?",
+    "text": "Events, shops, things to do and places to stay in Astoria live on our sister site, Goonieville.",
+    "button": "Go to Goonieville"
+  }
 }

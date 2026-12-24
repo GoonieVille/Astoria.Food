@@ -9,7 +9,7 @@ Inputs (all edited in Pages CMS)
                          intro text, which details each section's cards show, card style
 - content/more.json      the More section: heading, publish, intro and its pages (each
                          with paragraphs, bullet items and optional sub-sections), in order
-- content/header.json    tagline, intro above the listings, About text, show_ratings
+- content/header.json    tagline, intro above the listings, About text, Goonieville band, show_ratings
 - data/google.json       Google ratings by listing id (kept up to date by the weekly job)
 
 Outputs
@@ -436,6 +436,9 @@ def main():
         "notes": clean(header.get("notes")),
         "more": more,
     }
+    band = {k: str(v or "").strip() for k, v in (header.get("goonieville") or {}).items()}
+    if band.get("heading"):
+        preview["goonieville"] = band
 
     live = copy.deepcopy(preview)
     live["sections"] = [s for s in live["sections"] if s["publish"]]
