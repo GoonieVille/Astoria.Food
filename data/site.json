@@ -1375,6 +1375,7 @@
       "website": "https://www.rustycupastoria.com/",
       "address": "1213 Commercial St",
       "photo": "/images/web/img-0536.jpg",
+      "featured": true,
       "google": {
         "placeId": "ChIJqz5wQ317k1QRDVCgYZGkuks",
         "rating": 4.6,
