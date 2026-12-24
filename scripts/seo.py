@@ -5,6 +5,8 @@
   previews see the reviews without running JavaScript. The page script redraws the same content
   when it runs, so visitors see no difference.
 - Writes a static page for each reviewed listing at places/<id>/index.html (not for Things to skip).
+- Writes trial.html, David's preview page, as a copy of index.html that reads data/preview.json.
+  Change index.html, never trial.html.
 - Writes sitemap.xml and robots.txt.
 
 Only live data (data/site.json) is used, so unpublished sections and hidden ratings stay hidden.
@@ -259,6 +261,28 @@ def prerender_home(data):
 
 
 # ---------- one static page per reviewed listing ----------
+def preview_page():
+    """trial.html: the home page without its pre-rendered text, search-engine tags or visit counts."""
+    html = open(p("index.html"), encoding="utf-8").read()
+    html = re.sub(r"<!--pre:(\w+)-->.*?<!--/pre:\1-->",
+                  lambda m: '<p class="empty">Loading…</p>' if m[1] == "main" else "", html, flags=re.S)
+    for pattern, new in (
+        (r"<title>.*?</title>", '<title>Astoria.food (preview with my ratings)</title>\n<meta name="robots" content="noindex">'),
+        (r'<link rel="canonical".*?<script type="application/ld\+json">.*?</script>\n', ""),
+        (r"<!-- GoatCounter:.*?</script>\n", ""),
+        (r"</style>", "  .trialbar{background:var(--buoy);color:#13262b;padding:8px 20px;font-size:.9rem;text-align:center}\n"
+                      "  .trialbar a{font-weight:600}\n</style>"),
+        (r"<body>\n", '<body>\n<div class="trialbar">Preview: shows your ratings and every section, published or not. '
+                      'The live site is <a href="/">astoria.food</a>.</div>\n'),
+        (r"const PREVIEW = false;", "const PREVIEW = true;"),
+        (r"data/site\.json", "data/preview.json"),
+    ):
+        html, n = re.subn(pattern, lambda m: new, html, flags=re.S)
+        if n != 1:
+            raise SystemExit(f"index.html: expected one match for {pattern} when making trial.html, found {n}")
+    return html
+
+
 def page_listings(data):
     warn = {s["id"] for s in data["sections"] if s.get("style") == "warning"}
     return [l for l in data["entries"] if l.get("review") and not (set(l.get("sections") or []) & warn)]
@@ -464,6 +488,8 @@ def build(data):
     changed = []
     if prerender_home(data):
         changed.append("index.html")
+    if write_if_changed(p("trial.html"), preview_page()):
+        changed.append("trial.html")
     css = place_css()
     fold = fold_script()
     listings = page_listings(data)
