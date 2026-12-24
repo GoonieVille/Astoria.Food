@@ -149,6 +149,8 @@ def card(l, sec, updated):
              '<span class="badge b-reviewed">Reviewed</span>' if l.get("status") == "reviewed" else
              '<span class="badge b-initial">First impressions</span>' if l.get("status") == "initial" else
              '<span class="badge b-unreviewed">Not yet reviewed</span>')
+    pick = '<span class="badge b-featured">Recommended</span>' if l.get("featured") and sec.get("style") != "warning" else ""
+    badges = f'<span class="badges">{badge}{pick}</span>' if badge or pick else ""
     name = (f'<a href="{esc(l["website"])}" target="_blank" rel="noopener">{esc(l["name"])}</a>' if l.get("website") else esc(l["name"]))
     if l.get("review"):
         body = f'<p class="review clamp">{md(l["review"])}</p><button class="toggle" hidden>Read more</button>'
@@ -174,7 +176,7 @@ def card(l, sec, updated):
                                "warn" if sec.get("style") == "warning" else ""] if x)
     meta = f'<div class="meta">{"".join(chips)}</div>' if chips else ""
     return (f'<article class="{cls}" data-id="{esc(l["id"])}" data-name="{esc(l["name"])}"><div><div class="kind">{esc(l.get("kind") or "")}</div>'
-            f'<h3>{name}{badge}</h3></div>{body}{meta}</article>')
+            f'<h3>{name}{badges}</h3></div>{body}{meta}</article>')
 
 
 def slug_more(s):
