@@ -579,6 +579,7 @@
       "posted": "2026-12-21",
       "website": "http://www.thecoffeegirl.com/",
       "address": "100 39th St",
+      "recommended": true,
       "google": {
         "placeId": "ChIJMe37I297k1QROYuxCI4-Aew",
         "rating": 4.7,
