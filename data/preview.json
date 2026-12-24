@@ -175,7 +175,7 @@
       "website": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
       "address": "1343 Duane St",
       "photo": "/images/web/img-0541.jpg",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJrRzwKzR7k1QRbsc-1zTXa4g",
         "rating": 4.4,
@@ -223,7 +223,7 @@
       "posted": "2026-12-21",
       "website": "https://www.astoriacoffee.co/",
       "address": "304 37th St",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJdyTD62h7k1QRP492XTR-S2A",
         "rating": 4.7,
@@ -470,6 +470,7 @@
       "address": "1390 Duane St",
       "photo": "/images/web/img-0543.jpg",
       "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJwYwCW0l7k1QRsLM_cvC5kno",
         "rating": 4.9,
@@ -516,7 +517,7 @@
       "posted": "2026-12-01",
       "website": "https://www.brutwineastoria.com/",
       "address": "Occident Building, 240 10th St",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJLQNFpjJ7k1QRlX3QlAw355o",
         "rating": 5,
@@ -670,7 +671,8 @@
       ],
       "website": "https://www.civilastoria.com/",
       "address": "512 12th St.",
-      "featured": true
+      "featured": true,
+      "recommended": true
     },
     {
       "id": "coffee-girl",
@@ -752,7 +754,7 @@
       "posted": "2026-10-04",
       "website": "https://www.instagram.com/restaurant.daphne",
       "address": "125 9th St",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJg7hpeOp7k1QRPoZg9rJNQJ4",
         "rating": 4.7,
@@ -776,7 +778,7 @@
       "posted": "2026-09-27",
       "website": "https://www.deadmansisle.com/",
       "address": "1239 Duane St",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJDY5-2Vt7k1QRyp6xU7GgoyA",
         "rating": 4.8,
@@ -967,7 +969,7 @@
       "website": "https://www.instagram.com/gezelligseafoods/",
       "address": "1271 Commercial St",
       "photo": "/images/web/img-0537.jpg",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJaV2lh9R7k1QRiWNe5azEblA",
         "rating": 4.8,
@@ -1475,7 +1477,7 @@
       "website": "https://obeliskbeer.com/landing/",
       "address": "598 Bond St",
       "photo": "/images/web/img-0522.jpg",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJgXkQ7VF7k1QRJfkLPr-EP4E",
         "rating": 4.9,
@@ -1630,7 +1632,7 @@
       "website": "https://www.rustycupastoria.com/",
       "address": "1213 Commercial St",
       "photo": "/images/web/img-0536.jpg",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJqz5wQ317k1QRDVCgYZGkuks",
         "rating": 4.6,
@@ -1654,7 +1656,7 @@
       "website": "https://shiftwheeler.com/",
       "address": "Sanborn Building, 1062 Marine Dr",
       "photo": "/images/web/img-0530.jpg",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJvWy9LN57k1QRMVx461_WDEU",
         "rating": 4.9,
@@ -1723,7 +1725,7 @@
       "website": "http://www.sleeper.coffee/",
       "address": "1 12th St",
       "photo": "/images/web/img-0528.jpg",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJR4RudFB7k1QReuGZgzcmNNI",
         "rating": 4.8,
@@ -1858,7 +1860,7 @@
       "posted": "2026-12-04",
       "website": "http://tackleboxburrito.com/",
       "address": "395 11th St",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJUcemFX5lk1QRWzhNNI6ZlHo",
         "rating": 5,
@@ -1945,7 +1947,8 @@
       "website": "https://www.themagicshopandmore.com/",
       "address": "1125 Commercial St.",
       "photo": "/images/web/img-0533.jpg",
-      "featured": true
+      "featured": true,
+      "recommended": true
     },
     {
       "id": "the-triangle-tavern",
@@ -1992,7 +1995,7 @@
       "posted": "2026-10-07",
       "website": "https://www.tresbrosnica.com/",
       "address": "915 Commercial St",
-      "featured": true,
+      "recommended": true,
       "google": {
         "placeId": "ChIJIa3Oup9lk1QRX6rB7Ht5YRU",
         "rating": 4.9,

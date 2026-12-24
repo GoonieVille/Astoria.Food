@@ -84,7 +84,7 @@
   .kind{font-size:.85rem;color:var(--muted)}
   .badge{display:block;width:fit-content;font:600 .75rem "Work Sans",sans-serif;padding:3px 9px;border-radius:999px;margin-top:6px}
   .badges{display:flex;flex-wrap:wrap;gap:0 6px}
-  .b-featured{background:var(--buoy);color:#13262b}
+  .b-recommended{background:var(--buoy);color:#13262b}
   .b-reviewed{background:color-mix(in srgb,var(--moss) 18%,transparent);color:var(--moss)}
   .b-initial{background:color-mix(in srgb,var(--river) 16%,transparent);color:light-dark(var(--river),#8fd3dc)}
   .b-unreviewed{background:color-mix(in srgb,var(--salmon) 16%,transparent);color:var(--salmon)}
@@ -262,8 +262,8 @@ const PREVIEW = true;
     const badge = !show.status ? '' : l.status==='reviewed' ? '<span class="badge b-reviewed">Reviewed</span>'
                : l.status==='initial' ? '<span class="badge b-initial">First impressions</span>'
                : '<span class="badge b-unreviewed">Not yet reviewed</span>';
-    // "Featured" in Pages CMS; never on a "things to skip" card. Keep in step with card() in scripts/seo.py.
-    const pick = l.featured && sec.style!=='warning' ? '<span class="badge b-featured">Recommended</span>' : '';
+    // "Recommended" in Pages CMS; never on a "things to skip" card. Keep in step with card() in scripts/seo.py.
+    const pick = l.recommended && sec.style!=='warning' ? '<span class="badge b-recommended">Recommended</span>' : '';
     const badges = badge||pick ? `<span class="badges">${badge}${pick}</span>` : '';
     const name = l.website ? `<a href="${esc(l.website)}" target="_blank" rel="noopener">${esc(l.name)}</a>` : esc(l.name);
     const body = l.review

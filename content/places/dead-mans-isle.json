@@ -10,7 +10,8 @@
   "skip_google": false,
   "summary": "You'll swear you stepped through a portal from the Pacific Northwest to the South Pacific. They have a great selection of signature Tiki cocktails, each served in its own special Tiki mug. And the food is definitely better than your average bar fare.",
   "visited": "2026-09-27",
-  "featured": true,
+  "featured": false,
+  "recommended": true,
   "last_visited": "2026-09-27",
   "last_updated": "2026-09-27"
 }

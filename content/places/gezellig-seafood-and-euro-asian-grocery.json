@@ -11,6 +11,7 @@
   "skip_google": false,
   "photo": "/images/places/img-0537.jpeg",
   "summary": "Amanda's little shop is crammed to the rafters (and back room, and basement and it's too bad there's no attic) is your best bet for fresh, local seafood and for hard-to-find European and Asian foods and gifts. Or you could just pick up a fresh, packaged lunch. It's an exceptional addition to Astoria for the locals who would otherwise have to make the trek to Portland.",
-  "featured": true,
+  "featured": false,
+  "recommended": true,
   "last_updated": "2026-12-21"
 }

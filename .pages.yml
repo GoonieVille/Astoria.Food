@@ -210,7 +210,11 @@ content:
   - name: featured
     label: Featured
     type: boolean
-    description: Featured places sort to the top of their section and get a gold "Recommended" tag on their card.
+    description: Featured places sort to the top of their section.
+  - name: recommended
+    label: Recommended
+    type: boolean
+    description: Puts a gold "Recommended" tag on the card (except in Things to skip). It doesn't change the order.
   - name: visits
     label: Meal reports
     description: One report per meal or visit, saying how that one went. A listing's page shows all of them, latest meal first,
