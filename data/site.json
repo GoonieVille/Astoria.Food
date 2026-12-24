@@ -51,7 +51,10 @@
         "directions": true,
         "travelocity": false,
         "count": true
-      }
+      },
+      "intro": [
+        "Insert Homer Simpson's long, satisfied sigh, \"Beeeeer!\" We're privileged here on the coast. Not only do we get great food, but there's some truly world-class beer to go with it. Even if beer isn't your thing, most of our local pubs offer alternatives like cider, mixed drinks, or mocktails."
+      ]
     },
     {
       "id": "wine",
