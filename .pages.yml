@@ -205,7 +205,7 @@ content:
   - name: visited
     label: Date I last visited
     type: string
-    description: For example 12/15/2026, Dec, 2026 or Regularly. Once you add a meal report, the site shows the latest report's
+    description: For example 12/15/2026, Dec, 2026 or Regularly. Dates are saved as 2026-12-15, however you type them. Once you add a meal report, the site shows the latest report's
       date instead, and Regularly here changes to that date. Leave blank on a new listing to use the day you add it.
   - name: featured
     label: Featured
