@@ -3,16 +3,18 @@
   "sections": [
     "beer"
   ],
+  "section_list": "Beer",
   "kind": "Brewery",
   "website": "https://obeliskbeer.com/landing/",
+  "address": "598 Bond St",
+  "skip_google": false,
   "photo": "/images/places/img-0522.jpeg",
-  "last_visited": "2026-12-21",
-  "last_updated": "2026-12-21",
-  "featured": false,
+  "summary": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
+  "visited": "2026-12-21",
+  "featured": true,
   "visits": [
     {
       "visited": "2026-12-21",
-      "posted": "2026-12-21",
       "ratings": [
         {
           "what": "food",
@@ -30,11 +32,10 @@
           "note": "Astoria's economy is primarily driven by tourism. So when a place goes out of its way to create an atmosphere that caters to locals, it counts extra. Obelisk still gets plenty of out-of-towners, but it remains a comfortable hangout for locals that isn't a dive.",
           "label": "Local flavor"
         }
-      ]
+      ],
+      "posted": "2026-12-21"
     }
   ],
-  "address": "598 Bond St",
-  "section_list": "Beer",
-  "summary": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
-  "visited": "2026-12-21"
+  "last_visited": "2026-12-21",
+  "last_updated": "2026-12-21"
 }
