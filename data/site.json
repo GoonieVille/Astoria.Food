@@ -1400,6 +1400,7 @@
       "website": "https://shiftwheeler.com/",
       "address": "Sanborn Building, 1062 Marine Dr",
       "photo": "/images/web/img-0530.jpg",
+      "featured": true,
       "google": {
         "placeId": "ChIJvWy9LN57k1QRMVx461_WDEU",
         "rating": 4.9,
