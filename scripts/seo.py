@@ -400,7 +400,7 @@ def schema(l, sec_id, url):
 
 GOAT = '<script data-goatcounter="https://astoriafood.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">')
 
 
 def place_page(l, data, css, fold):
