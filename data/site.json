@@ -1800,6 +1800,7 @@
       "posted": "2026-09-27",
       "website": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
       "address": "1239 Duane St",
+      "recommended": true,
       "google": {
         "placeId": "ChIJa83kGgB7k1QRGrw1vaEMZxs",
         "rating": 5,
