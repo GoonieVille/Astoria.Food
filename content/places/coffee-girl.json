@@ -3,14 +3,15 @@
   "sections": [
     "coffee"
   ],
+  "section_list": "Coffee",
   "kind": "Coffee · Pier 39",
   "website": "http://www.thecoffeegirl.com/",
   "address": "100 39th St",
-  "featured": false,
-  "visits": [],
-  "last_visited": "Regularly",
-  "last_updated": "2026-12-21",
-  "section_list": "Coffee",
+  "skip_google": false,
   "summary": "The best view in town. It's at the end of the 39th Street Pier, so the ambiance is quite special. They also have very good pastries and small bites if you just want a snack or light breakfast.",
-  "visited": "Regularly"
+  "visited": "Regularly",
+  "featured": false,
+  "recommended": true,
+  "last_visited": "Regularly",
+  "last_updated": "2026-12-21"
 }
