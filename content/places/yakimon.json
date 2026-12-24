@@ -3,14 +3,15 @@
   "sections": [
     "cocktails"
   ],
+  "section_list": "Cocktails",
   "kind": "Japanese whisky · Bar within a bar",
   "website": "https://www.yelp.com/biz/yakimon-izakaya-astoria",
-  "last_visited": "2026-09-27",
-  "last_updated": "2026-09-27",
-  "featured": false,
-  "visits": [],
   "address": "1239 Duane St",
-  "section_list": "Cocktails",
+  "skip_google": false,
   "summary": "If you've read this far, I'll let you in on a secret. There's a bar within a bar here. It's Inception-style weirdness, but it's also a treat. Yakimon Izakaya specializes in Japanese whisky. The bar is tucked away along the back wall, upstairs within Dead Man's Isle… and it's exceptional!",
-  "visited": "2026-09-27"
+  "visited": "2026-09-27",
+  "featured": false,
+  "recommended": true,
+  "last_visited": "2026-09-27",
+  "last_updated": "2026-09-27"
 }
