@@ -1474,6 +1474,7 @@
       "website": "https://obeliskbeer.com/landing/",
       "address": "598 Bond St",
       "photo": "/images/web/img-0522.jpg",
+      "featured": true,
       "google": {
         "placeId": "ChIJgXkQ7VF7k1QRJfkLPr-EP4E",
         "rating": 4.9,
