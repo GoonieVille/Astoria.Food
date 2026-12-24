@@ -36,6 +36,9 @@
       "name": "Beer",
       "id": "beer",
       "publish": true,
+      "intro": [
+        "Insert Homer Simpson's long, satisfied sigh, \"Beeeeer!\" We're privileged here on the coast. Not only do we get great food, but there's some truly world-class beer to go with it. Even if beer isn't your thing, most of our local pubs offer alternatives like cider, mixed drinks, or mocktails."
+      ],
       "show_status": true,
       "show_last_visited": true,
       "show_my_rating": true,
