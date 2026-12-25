@@ -251,11 +251,17 @@ def fill(html, name, inner):
     return pat.sub(lambda m: m.group(1) + inner + m.group(2), html)
 
 
-def prerender_home(data):
+def render_jsoff(text):
+    """The warning inside <noscript>, which browsers show only when JavaScript is off."""
+    return f'<p class="jsoff"><span data-nosnippet>{md(text)}</span></p>' if text else ""
+
+
+def prerender_home(data, js_warning):
     path = p("index.html")
     html = open(path, encoding="utf-8").read()
     new = html
-    for name, inner in [("tagline", esc(data["site"].get("tagline") or "")),
+    for name, inner in [("jsoff", render_jsoff(js_warning)),
+                        ("tagline", esc(data["site"].get("tagline") or "")),
                         ("updatedTop", "Last updated " + fmt_date(data["site"]["updated"])),
                         ("nav", render_nav(data)),
                         ("notes", paras(data.get("notes"))),
@@ -275,8 +281,10 @@ def prerender_home(data):
 def preview_page():
     """trial.html: the home page without its pre-rendered text, search-engine tags or visit counts."""
     html = open(p("index.html"), encoding="utf-8").read()
+    blank = {"main": '<p class="empty">Loading…</p>',
+             "jsoff": render_jsoff("JavaScript is off in your browser, and this preview needs it. Turn it on and reload the page.")}
     html = re.sub(r"<!--pre:(\w+)-->.*?<!--/pre:\1-->",
-                  lambda m: '<p class="empty">Loading…</p>' if m[1] == "main" else "", html, flags=re.S)
+                  lambda m: blank.get(m[1], ""), html, flags=re.S)
     for pattern, new in (
         (r"<title>.*?</title>", '<title>Astoria.food (preview with my ratings)</title>\n<meta name="robots" content="noindex">'),
         (r'<link rel="canonical".*?<script type="application/ld\+json">.*?</script>\n', ""),
@@ -494,10 +502,10 @@ def write_if_changed(path, text):
     return True
 
 
-def build(data):
-    """data is the live site data (what data/site.json holds). Returns a list of what changed."""
+def build(data, js_warning=""):
+    """data is the live site data (what data/site.json holds); js_warning is the text shown with JavaScript off. Returns a list of what changed."""
     changed = []
-    if prerender_home(data):
+    if prerender_home(data, js_warning):
         changed.append("index.html")
     if write_if_changed(p("trial.html"), preview_page()):
         changed.append("trial.html")

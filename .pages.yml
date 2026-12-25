@@ -24,6 +24,11 @@ content:
     label: Show my ratings on the site
     type: boolean
     description: Off = your food/service/other ratings stay hidden on astoria.food (you can still see them on astoria.food/trial.html).
+  - name: js_warning
+    label: JavaScript warning
+    type: text
+    description: Yellow bar at the top of the home page, seen only by visitors whose browser has JavaScript turned off. Clear
+      it to show no warning.
   - name: notes
     label: Intro above the listings
     type: text

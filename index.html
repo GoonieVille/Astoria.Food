@@ -81,6 +81,7 @@
   .seg button{border:0;background:none;padding:10px 14px;min-height:44px;font:inherit;font-size:.9rem;cursor:pointer;color:var(--muted)}
   .seg button[aria-pressed="true"]{background:var(--river);color:#fff}
   :focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
+  .jsoff{margin:0;background:var(--buoy);color:#13262b;padding:10px 20px;font-size:.95rem;text-align:center}
   main{padding:0 20px 40px}
   section.cat{margin-top:48px}
   section.cat>h2{font-size:2.6rem;border-bottom:3px solid var(--river);padding-bottom:4px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
@@ -169,6 +170,8 @@
 <script src="holidays.js?v=4" defer></script>
 </head>
 <body>
+<!-- Shown by the browser itself only when JavaScript is off; no script hides it. Text: Header & About in Pages CMS. -->
+<noscript><!--pre:jsoff--><p class="jsoff"><span data-nosnippet>JavaScript is off in your browser. You can still read the listings, but search, the filters, the FAQ answers and the ends of some longer reviews need it. Turn it on and reload the page to see everything.</span></p><!--/pre:jsoff--></noscript>
 <header class="hero">
   <div class="garland" id="garland" aria-hidden="true" hidden></div>
   <div class="wrap">
