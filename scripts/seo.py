@@ -7,6 +7,7 @@
 - Writes a static page for each reviewed listing at places/<id>/index.html (not for Things to skip).
 - Writes trial.html, David's preview page, as a copy of index.html that reads data/preview.json.
   Change index.html, never trial.html.
+- Writes the "Suggest a place" page (see suggest_page.py).
 - Writes sitemap.xml and robots.txt.
 
 Only live data (data/site.json) is used, so unpublished sections and hidden ratings stay hidden.
@@ -17,6 +18,8 @@ import os
 import re
 import shutil
 from urllib.parse import quote
+
+import suggest_page
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://astoria.food"
@@ -260,6 +263,7 @@ def prerender_home(data):
                         ("nav", render_nav(data)),
                         ("notes", paras(data.get("notes"))),
                         ("main", render_main(data)),
+                        ("suggest", suggest_page.home_line(suggest_page.load())),
                         ("goonieville", render_goonieville(data)),
                         ("more", render_more(data)),
                         ("faq", render_faq(data)),
@@ -554,7 +558,12 @@ def build(data):
             if d not in ids and os.path.isdir(p("places", d)):
                 shutil.rmtree(p("places", d))
                 changed.append(f"removed places/{d}/")
+    suggest = suggest_page.load()
+    if write_if_changed(p(suggest_page.PAGE), suggest_page.page(suggest)):
+        changed.append(suggest_page.PAGE)
     urls = [(SITE + "/", data["site"]["updated"])]
+    if suggest:
+        urls.append((f"{SITE}/{suggest_page.PAGE}", data["site"]["updated"]))
     def lastmod(d):
         d = (d or data["site"]["updated"])[:10]
         return d + "-01" if re.match(r"^\d{4}-\d\d$", d) else d

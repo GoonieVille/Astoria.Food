@@ -5,6 +5,8 @@ Inputs (all edited in Pages CMS)
                          with a photo and summary of the place, a list of visits ("Meal reports"
                          in the CMS, each with its own food photos) and "sections" tags saying
                          where it shows
+- content/suggest.json   the "Suggest a place" page: its wording and on/off switch (see suggest_page.py).
+                         What visitors send lands in content/suggestions/, which this script never reads
 - content/sections.json  the card sections, in display order: id, name, publish switch,
                          intro text, which details each section's cards show, card style
 - content/more.json      not here any more: the More section moved to goonieville.com. The code still

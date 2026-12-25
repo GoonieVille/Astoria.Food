@@ -1,0 +1,10 @@
+name = "astoria-food-suggest"
+main = "suggest.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO = "GoonieVille/Astoria.Food"
+ORIGINS = "https://astoria.food"
+
+# Lets Cloudflare build pull requests too. Those copies have no secrets, so they can't save anything.
+[previews]

@@ -1,0 +1,16 @@
+{
+  "show": false,
+  "heading": "Suggest a place",
+  "intro": [
+    "Is there somewhere to eat or drink in Astoria that belongs on this site? Tell me about it and I'll take a look."
+  ],
+  "name_label": "Name of the place",
+  "why_label": "Why should I try it?",
+  "link_label": "Website or menu",
+  "privacy": "What you send can be seen by the public, so please leave out private details such as your own phone number or email address.",
+  "button": "Send suggestion",
+  "thanks_heading": "Thank you!",
+  "thanks": "Your suggestion is on its way to me. If I try the place, you may see it here.",
+  "home_text": "Know a place that's missing?",
+  "home_link": "Suggest a place"
+}
