@@ -120,7 +120,7 @@ def page(cfg):
 <div id="thanks" tabindex="-1" hidden><h2>{esc(cfg['thanks_heading'])}</h2>{thanks}<button type="button" class="button" id="another">Suggest another</button></div>
 </main>
 <footer><div class="wrap">One local's opinions about eating and drinking in Astoria, Oregon — <a href="/">astoria.food</a>.</div></footer>
-<script src="/suggest.js?v=1"></script>
+<script src="/suggest.js?v=2"></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>

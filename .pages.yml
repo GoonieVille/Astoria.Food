@@ -323,20 +323,41 @@ content:
   format: json
   filename: '{fields.received}-{primary}.json'
   icon: Mail01
-  description: Places visitors have suggested. New ones arrive here by themselves and never show on the site. To review one,
-    add it under Listings yourself. You can delete any you are done with.
+  description: Places visitors have suggested. They arrive here as New. Open one and press Accept or Reject at the top, or
+    change the status and save. Accepting doesn't put a place on the site; add it under Listings when you're ready. Keep the
+    old ones, so you can see which places people keep asking for (sort by Times suggested).
+  actions:
+  - name: accept
+    label: Accept
+    icon: CheckmarkCircle02
+    workflow: suggestions.yml
+    ref: main
+    scope: entry
+    confirm: false
+  - name: reject
+    label: Reject
+    icon: CancelCircle
+    workflow: suggestions.yml
+    ref: main
+    scope: entry
+    confirm: false
   view:
     fields:
     - name
     - status
+    - times_suggested
     - received
+    - decided
     primary: name
     sort:
     - name
     - status
+    - times_suggested
     - received
+    - decided
     search:
     - name
+    - status
     - why
     - notes
     default:
@@ -354,9 +375,8 @@ content:
     options:
       values:
       - New
-      - On my list
-      - Added to listings
-      - No thanks
+      - Accepted
+      - Rejected
   - name: why
     label: Why they suggest it
     type: text
@@ -368,6 +388,16 @@ content:
     label: Received
     type: string
     readonly: true
+  - name: times_suggested
+    label: Times suggested
+    type: number
+    readonly: true
+    description: Filled in automatically. How many suggestions name this place, allowing for small spelling differences.
+  - name: decided
+    label: Decided
+    type: string
+    readonly: true
+    description: Filled in automatically the day you accept or reject it.
   - name: notes
     label: My notes
     type: text
@@ -403,7 +433,8 @@ content:
   - name: privacy
     label: Note above the button
     type: text
-    description: Suggestions are saved in public files, so visitors should be told not to send private details.
+    description: Tells visitors that suggestions are saved in public files, and that the time, browser, device and rough location
+      are recorded. Keep both parts while that is true.
   - name: button
     label: Button
     type: string

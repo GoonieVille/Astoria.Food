@@ -1,0 +1,46 @@
+name: Update suggestions
+
+# Runs when a suggestion arrives or is edited, and for the Accept and Reject buttons in Pages CMS (see .pages.yml).
+on:
+  push:
+    branches: [main]
+    paths: ["content/suggestions/**"]
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Sent by Pages CMS
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+# No concurrency group: GitHub would drop all but the newest waiting run, and with it an Accept or Reject.
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update the suggestions and save them
+        # The payload is left out of env on purpose (see scripts/suggestions.py). If something else is saved
+        # meanwhile, GitHub refuses the push, so this starts again from the newest files.
+        run: |
+          git config user.name "cms-bot"
+          git config user.email "cms-bot@users.noreply.github.com"
+          for try in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python scripts/suggestions.py
+            git add content/suggestions
+            git diff --cached --quiet && exit 0
+            git commit -m "Update suggestions"
+            git push origin HEAD:main && exit 0
+            sleep $((try + RANDOM % 4))
+          done
+          echo "::error::The suggestions could not be saved after 6 tries."
+          exit 1

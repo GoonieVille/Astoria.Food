@@ -7,7 +7,7 @@
   "name_label": "Name of the place",
   "why_label": "Why should I try it?",
   "link_label": "Website or menu",
-  "privacy": "What you send can be seen by the public, so please leave out private details such as your own phone number or email address.",
+  "privacy": "What you type can be seen by the public, so please leave out private details such as your own phone number or email address. Sending the form also records the time, your browser and device, and roughly where you are, which helps me spot repeat requests. I keep that part private.",
   "button": "Send suggestion",
   "thanks_heading": "Thank you!",
   "thanks": "Your suggestion is on its way to me. If I try the place, you may see it here.",
