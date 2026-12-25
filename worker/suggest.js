@@ -74,6 +74,28 @@ export function hiding(cf, timezone, now) {
   };
 }
 
+/** A short code that is usually the same when the same device writes again. See README.md for its limits. */
+export async function clientCode(record) {
+  if (!record.screen) return '';   // the page's script didn't run, so there is too little to go on
+  const screen = record.screen.split(' x ').sort().join(' x ');   // a phone may be held either way
+  const traits = [record.browser.replace(/ [\d.]+$/, ''), record.system, record.device, record.device_model, screen,
+    record.pixel_ratio, record.touch_points, record.languages, record.timezone, record.network];
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(traits)));
+  return [...new Uint8Array(hash)].slice(0, 4).map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/** Save the record in the private store, with any earlier suggestions that look like the same client's. */
+async function saveRecord(record, id, env) {
+  const name = `${record.sent_pacific} ${id} ${slugify(record.place)}`;
+  const code = await clientCode(record);
+  if (code) {
+    const earlier = (await env.DETAILS.list({ prefix: `client ${code} ` })).keys.map((k) => k.name.slice(`client ${code} `.length));
+    Object.assign(record, { client_code: code, times_from_client: earlier.length + 1, earlier_from_client: earlier });
+    await env.DETAILS.put(`client ${code} ${name}`, `Details are in the entry named: ${name}`);
+  }
+  await env.DETAILS.put(name, JSON.stringify(record, null, 2));
+}
+
 /** The private record of one suggestion. The IP address is left out on purpose. */
 export function toRecord(suggestion, path, sent, request, now) {
   const page = {};
@@ -158,7 +180,7 @@ export default {
       const path = await save(suggestion, env);
       try {
         const record = toRecord(suggestion, path, data.details, request, new Date());
-        await env.DETAILS.put(`${record.sent_pacific} ${path.slice(-13, -5)} ${slugify(suggestion.name)}`, JSON.stringify(record, null, 2));
+        await saveRecord(record, path.slice(-13, -5), env);
       } catch (err) {
         console.error(err);   // the suggestion itself is saved, so the visitor needn't send it again
       }

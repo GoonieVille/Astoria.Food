@@ -17,7 +17,13 @@ store in Cloudflare (Storage & databases > Workers KV), one entry per suggestion
 The location comes from the
 sender's connection, so it's a town or a provider's hub, not an address. `tor` comes from Cloudflare.
 `vpn_guess` is only a guess, from the network's name and from a browser clock that doesn't match the location.
-The sender's IP address isn't kept. The note above the form's button tells visitors about this, so change
+The sender's IP address isn't kept.
+
+`client_code` is for spotting repeat senders. It's worked out from the device, browser, screen, languages, time
+zone and network, so nothing is stored on the visitor's device. It's a likeness, not an identity: two people
+with the same phone on the same network can share a code, and one person gets a new code on another device
+or network. Each record lists earlier suggestions with the same code. The store also has entries that start
+with `client`, which sort together by code. The note above the form's button tells visitors about this, so change
 that note (in Pages CMS) if what's recorded changes.
 
 ## Settings
