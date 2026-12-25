@@ -50,6 +50,30 @@ export function describe(ua, touchPoints) {
   return { browser: browser ? `${browser[0]} ${ua.match(browser[1])[1]}` : 'Unknown', system: system || 'Unknown', device };
 }
 
+// Networks that belong to hosting companies and VPN services, not to homes, phones or offices.
+const RELAYS = /cloudflare|akamai|fastly/i;   // these also carry Apple's iCloud Private Relay
+const HOSTS = /vpn|mullvad|proton|m247|datacamp|cdn77|tzulo|quadranet|leaseweb|ovh|hetzner|digitalocean|linode|vultr|choopa|contabo|scaleway|amazon|aws|google cloud|microsoft|oracle|hosting|datacenter|data center|server/i;
+
+// The clock time somewhere, for telling whether two time zones agree right now. Null if the name isn't a real one.
+const clock = (timeZone, now) => {
+  try { return timeZone ? new Intl.DateTimeFormat('sv-SE', { timeZone, dateStyle: 'short', timeStyle: 'short' }).format(now) : null; } catch { return null; }
+};
+
+/** Whether the sender seems to hide where they are. Cloudflare knows Tor; a VPN is only ever a guess. */
+export function hiding(cf, timezone, now) {
+  const network = cf.asOrganization || '';
+  const signs = [];
+  if (RELAYS.test(network)) signs.push(`network is ${network}, which may be iCloud Private Relay`);
+  else if (HOSTS.test(network)) signs.push(`network is ${network}, which looks like a hosting company or VPN`);
+  const here = clock(timezone, now);
+  const there = clock(cf.timezone, now);
+  if (here && there && here !== there) signs.push(`browser is set to ${timezone} but the connection is in ${cf.timezone}`);
+  return {
+    tor: cf.country === 'T1' ? 'Yes' : 'No',
+    vpn_guess: signs.length ? `Possible: ${signs.join('; ')}` : 'No sign of one',
+  };
+}
+
 /** The private record of one suggestion. The IP address is left out on purpose. */
 export function toRecord(suggestion, path, sent, request, now) {
   const page = {};
@@ -64,7 +88,9 @@ export function toRecord(suggestion, path, sent, request, now) {
     sent_pacific: pacific(now),
     sent_utc: now.toISOString(),
     ...describe(ua, page.touch_points),
-    location: [cf.city, cf.region, cf.country].filter(Boolean).join(', '),
+    ...hiding(cf, page.timezone, now),
+    location: [cf.city, cf.region, cf.postalCode, cf.country === 'T1' ? 'Hidden by Tor' : cf.country].filter(Boolean).join(', '),
+    map_point: cf.latitude && cf.longitude ? `${cf.latitude}, ${cf.longitude}` : '',
     network: cf.asOrganization || '',
     ...page,
     connection: [cf.httpProtocol, cf.tlsVersion].filter(Boolean).join(', '),

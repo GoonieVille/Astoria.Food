@@ -14,6 +14,9 @@ It asks for no names, email addresses or phone numbers, because the repository i
 With each suggestion the Worker also records the time, browser, device, language, screen size, network
 provider and approximate location. These never go in the repository. They are in the Worker's private
 store in Cloudflare (Storage & databases > Workers KV), one entry per suggestion, named by time and place.
+The location comes from the
+sender's connection, so it's a town or a provider's hub, not an address. `tor` comes from Cloudflare.
+`vpn_guess` is only a guess, from the network's name and from a browser clock that doesn't match the location.
 The sender's IP address isn't kept. The note above the form's button tells visitors about this, so change
 that note (in Pages CMS) if what's recorded changes.
 
