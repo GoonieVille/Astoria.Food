@@ -104,6 +104,10 @@
   .stars{color:#d49a00;letter-spacing:1px}
   .rating .na{color:var(--muted)}
 .intro{padding:20px 20px 0}.intro p{max-width:75ch;margin:10px 0;color:var(--muted)}
+  .suggestline{padding:0 20px 24px;font-size:1.12rem}
+  .suggestline:empty{display:none}
+  .suggestline p{margin:0}
+  .suggestline a,.empty a{font-weight:600;color:light-dark(var(--river),#8fd3dc)}
   .sister{background:var(--buoy);color:#13262b;margin-top:16px;padding:36px 20px}
   .sister:has(#goonieville:empty){display:none}
   .sister .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
@@ -206,6 +210,7 @@
 
 <div class="wrap intro" id="notes"></div>
 <main class="wrap" id="main"><p class="empty">Loading…</p></main>
+<div class="wrap suggestline" id="suggestLine"></div>
 
 <section class="sister" aria-label="Goonieville"><div class="wrap" id="goonieville"></div></section>
 <section class="more" id="more"><div class="wrap" id="moreBody"></div></section>
@@ -325,6 +330,9 @@ const PREVIEW = true;
       b.hidden = !(desktop && p.scrollHeight > p.clientHeight + 2);
     });
   }
+  // The "Suggest a place" link, when that page is switched on (scripts/suggest_page.py writes it under the listings).
+  const suggestLink = document.querySelector('#suggestLine a');
+  const suggest = suggestLink ? ' ' + suggestLink.outerHTML : '';
   function render(){
     const ql = q.toLowerCase();
     main.innerHTML = data.sections.map(s=>{
@@ -335,7 +343,7 @@ const PREVIEW = true;
       if(!items.length) return '';
       const count = s.show && s.show.count ? ` <small>${items.length} place${items.length>1?'s':''}</small>` : '';
       return `<section class="cat" id="${esc(s.id)}"><h2>${esc(s.name)}${count}</h2>${intro(s.intro)}<div class="grid">${items.map(l=>card(l,s)).join('')}</div></section>`;
-    }).join('') || '<p class="empty" style="margin-top:40px">Nothing matches that search.</p>';
+    }).join('') || `<p class="empty" style="margin-top:40px">Nothing matches that search.${suggest}</p>`;
     main.querySelectorAll('.toggle').forEach(b=>b.onclick=()=>{
       const p=b.previousElementSibling; const closed=p.classList.toggle('clamp'); b.textContent=closed?'Read more':'Show less';
     });

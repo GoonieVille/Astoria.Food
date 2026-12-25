@@ -316,6 +316,110 @@ content:
     readonly: true
     description: Filled in automatically. The date the summary or the newest report was first posted.
   description: 'Every card on the site: restaurants, bars, shops, places to skip… Pick the Sections each one shows in.'
+- name: suggestions
+  label: Suggestions
+  type: collection
+  path: content/suggestions
+  format: json
+  filename: '{fields.received}-{primary}.json'
+  icon: Mail01
+  description: Places visitors have suggested. New ones arrive here by themselves and never show on the site. To review one,
+    add it under Listings yourself. You can delete any you are done with.
+  view:
+    fields:
+    - name
+    - status
+    - received
+    primary: name
+    sort:
+    - name
+    - status
+    - received
+    search:
+    - name
+    - why
+    - notes
+    default:
+      sort: received
+      order: desc
+  fields:
+  - name: name
+    label: Name of the place
+    type: string
+    required: true
+  - name: status
+    label: Status
+    type: select
+    default: New
+    options:
+      values:
+      - New
+      - On my list
+      - Added to listings
+      - No thanks
+  - name: why
+    label: Why they suggest it
+    type: text
+  - name: link
+    label: Link they gave
+    type: string
+    description: Typed by a visitor and not checked, so be careful opening it.
+  - name: received
+    label: Received
+    type: string
+    readonly: true
+  - name: notes
+    label: My notes
+    type: text
+    description: 'For you, but anyone can find it: the files behind the site are public.'
+- name: suggest
+  label: Suggest a place page
+  type: file
+  path: content/suggest.json
+  format: json
+  icon: Comment01
+  fields:
+  - name: show
+    label: Show the page on the site
+    type: boolean
+    description: Off = no links to it, and its address goes to the home page.
+  - name: heading
+    label: Heading
+    type: string
+  - name: intro
+    label: Intro
+    type: text
+    list: true
+    description: 'One box per paragraph. Links: [link text](https://example.com). Italics: *word*.'
+  - name: name_label
+    label: Question 1 (the name)
+    type: string
+  - name: why_label
+    label: Question 2 (why)
+    type: string
+  - name: link_label
+    label: Question 3 (a link, optional)
+    type: string
+  - name: privacy
+    label: Note above the button
+    type: text
+    description: Suggestions are saved in public files, so visitors should be told not to send private details.
+  - name: button
+    label: Button
+    type: string
+  - name: thanks_heading
+    label: Thank-you heading
+    type: string
+  - name: thanks
+    label: Thank-you text
+    type: text
+  - name: home_text
+    label: 'Home page line: text'
+    type: string
+    description: Shown under the listings on the home page, before the link.
+  - name: home_link
+    label: 'Home page line: link'
+    type: string
 - name: holidays
   label: Holidays
   type: file
