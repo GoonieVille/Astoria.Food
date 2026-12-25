@@ -1707,21 +1707,9 @@
       ]
     },
     {
-      "q": "Should I trust your opinions?",
-      "a": [
-        "Sure! My cat trusts me implicitly!"
-      ]
-    },
-    {
       "q": "Are you affiliated with......?",
       "a": [
         "Nope. I don't own a business in or around Astoria. I'm not employed by a business in or around Astoria. I don't take money from any businesses in or around Astoria.\n"
-      ]
-    },
-    {
-      "q": "How do you cover all of these places? You must eat out all the time.",
-      "a": [
-        "Actually, we eat out a couple of times per month on average. Mostly I cook at home. There are plenty of local farms that have great produce year-round, so it's easy to eat local."
       ]
     }
   ],
