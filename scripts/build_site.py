@@ -9,7 +9,8 @@ Inputs (all edited in Pages CMS)
                          intro text, which details each section's cards show, card style
 - content/more.json      not here any more: the More section moved to goonieville.com. The code still
                          shows one if the file comes back
-- content/header.json    tagline, intro above the listings, About text, Goonieville band, show_ratings
+- content/header.json    tagline, intro above the listings, About text, Goonieville band, show_ratings,
+                         and the warning for visitors with JavaScript off
 - data/google.json       Google ratings by listing id (kept up to date by the weekly job)
 
 Outputs
@@ -477,7 +478,7 @@ def main():
         if prev and "entries" in prev and content_only(prev) == content_only(data):
             data["site"]["updated"] = prev["site"].get("updated", TODAY)
         print(f"{'wrote' if dump(p('data', name), data) else 'unchanged'} data/{name}")
-    seo_changed = seo.build(live)
+    seo_changed = seo.build(live, str(header.get("js_warning") or "").strip())
     if seo_changed:
         print("search-engine files:", ", ".join(seo_changed[:8]) + (f" and {len(seo_changed)-8} more" if len(seo_changed) > 8 else ""))
     if touched:
