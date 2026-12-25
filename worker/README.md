@@ -7,7 +7,15 @@ New, where it shows up in Pages CMS under Suggestions. It never adds a listing t
 It works the same way as the one behind goonieville.com's "Suggest an event" form, and runs as
 `astoria-food-suggest` in the same Cloudflare account, which deploys this folder whenever main changes.
 
-It keeps no names, email addresses or phone numbers: the repository is public, so the form doesn't ask for them.
+It asks for no names, email addresses or phone numbers, because the repository is public.
+
+## Details about the sender
+
+With each suggestion the Worker also records the time, browser, device, language, screen size, network
+provider and approximate location. These never go in the repository. They are in the Worker's private
+store in Cloudflare (Storage & databases > Workers KV), one entry per suggestion, named by time and place.
+The sender's IP address isn't kept. The note above the form's button tells visitors about this, so change
+that note (in Pages CMS) if what's recorded changes.
 
 ## Settings
 

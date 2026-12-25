@@ -31,6 +31,48 @@ async function passesSpamCheck(token, request, env) {
   return (await res.json()).success === true;
 }
 
+// What the page's script sends about the browser. Anything else in there is ignored.
+const FROM_PAGE = ['timezone', 'languages', 'screen', 'window', 'pixel_ratio', 'touch_points', 'color_scheme', 'came_from',
+  'seconds_on_page', 'device_model', 'system_version', 'browser_versions'];
+
+const pacific = (date) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Los_Angeles', dateStyle: 'short', timeStyle: 'medium' }).format(date);
+
+/** A readable browser, system and kind of device from the user agent. "Unknown" when it doesn't say. */
+export function describe(ua, touchPoints) {
+  const first = (list) => list.find(([, pattern]) => pattern.test(ua));
+  const browser = first([['Edge', /Edg(?:e|A|iOS)?\/([\d.]+)/], ['Opera', /OPR\/([\d.]+)/], ['Samsung Internet', /SamsungBrowser\/([\d.]+)/],
+    ['Firefox', /(?:Firefox|FxiOS)\/([\d.]+)/], ['Chrome', /(?:Chrome|CriOS)\/([\d.]+)/], ['Safari', /Version\/([\d.]+).*Safari/]]);
+  // An iPad says it's a Mac, but no Mac has a touch screen.
+  const iPad = /iPad/.test(ua) || (/Macintosh/.test(ua) && Number(touchPoints) > 1);
+  const system = iPad ? 'iPadOS' : first([['iOS', /iPhone|iPod/], ['Android', /Android/], ['Windows', /Windows/], ['ChromeOS', /CrOS/],
+    ['macOS', /Macintosh/], ['Linux', /Linux/]])?.[0];
+  const device = iPad || (/Android/.test(ua) && !/Mobile/.test(ua)) ? 'Tablet' : /iPhone|iPod|Mobile/.test(ua) ? 'Phone' : system ? 'Computer' : 'Unknown';
+  return { browser: browser ? `${browser[0]} ${ua.match(browser[1])[1]}` : 'Unknown', system: system || 'Unknown', device };
+}
+
+/** The private record of one suggestion. The IP address is left out on purpose. */
+export function toRecord(suggestion, path, sent, request, now) {
+  const page = {};
+  for (const key of FROM_PAGE) {
+    const value = tidy(sent?.[key], key).slice(0, 300);
+    if (value) page[key] = value;
+  }
+  const cf = request.cf || {};
+  const ua = tidy(request.headers.get('User-Agent')).slice(0, 500);
+  return {
+    place: suggestion.name,
+    sent_pacific: pacific(now),
+    sent_utc: now.toISOString(),
+    ...describe(ua, page.touch_points),
+    location: [cf.city, cf.region, cf.country].filter(Boolean).join(', '),
+    network: cf.asOrganization || '',
+    ...page,
+    connection: [cf.httpProtocol, cf.tlsVersion].filter(Boolean).join(', '),
+    user_agent: ua,
+    suggestion_file: path,
+  };
+}
+
 async function save(suggestion, env) {
   const id = crypto.randomUUID().slice(0, 8);
   const path = `content/suggestions/${suggestion.received}-${slugify(suggestion.name) || 'place'}-${id}.json`;
@@ -45,6 +87,7 @@ async function save(suggestion, env) {
     body: JSON.stringify({ message: 'Add a suggested place', content: btoa(String.fromCharCode(...bytes)) }),
   });
   if (!res.ok) throw new Error(`GitHub answered ${res.status}`);
+  return path;
 }
 
 // What a visitor sees when their browser sends the form itself, because the page's own script didn't run.
@@ -86,7 +129,13 @@ export default {
       if (!await passesSpamCheck(data['cf-turnstile-response'], request, env)) {
         return answer(400, { error: 'The spam check did not finish. Please wait for it and send again. If your browser blocks scripts, allow astoria.food, challenges.cloudflare.com and goonievilleoregon.workers.dev first.' });
       }
-      await save(suggestion, env);
+      const path = await save(suggestion, env);
+      try {
+        const record = toRecord(suggestion, path, data.details, request, new Date());
+        await env.DETAILS.put(`${record.sent_pacific} ${path.slice(-13, -5)} ${slugify(suggestion.name)}`, JSON.stringify(record, null, 2));
+      } catch (err) {
+        console.error(err);   // the suggestion itself is saved, so the visitor needn't send it again
+      }
       return answer(200, { ok: true });
     } catch (err) {
       console.error(err);

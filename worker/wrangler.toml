@@ -6,5 +6,10 @@ compatibility_date = "2026-12-01"
 REPO = "GoonieVille/Astoria.Food"
 ORIGINS = "https://astoria.food"
 
+# The private record of when and from what each suggestion was sent. There is no id on purpose:
+# Cloudflare makes the store the first time this is deployed, then keeps using it.
+[[kv_namespaces]]
+binding = "DETAILS"
+
 # Lets Cloudflare build pull requests too. Those copies have no secrets, so they can't save anything.
 [previews]

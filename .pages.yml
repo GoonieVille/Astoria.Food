@@ -403,7 +403,8 @@ content:
   - name: privacy
     label: Note above the button
     type: text
-    description: Suggestions are saved in public files, so visitors should be told not to send private details.
+    description: Tells visitors that suggestions are saved in public files, and that the time, browser, device and rough location
+      are recorded. Keep both parts while that is true.
   - name: button
     label: Button
     type: string
