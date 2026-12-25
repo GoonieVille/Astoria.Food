@@ -1,68 +1,114 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-25",
  "goatcounter": {
-  "period": "2026-12-15 to 2026-12-21",
+  "period": "2026-12-18 to 2026-12-24",
   "views": 0,
   "views_prev_week": 0,
   "change_pct": null,
   "clicks_total": 0,
-  "daily": [
+  "daily": [],
+  "top_pages": [
    {
-    "day": "2026-12-14",
-    "views": 0
+    "path": "/",
+    "title": "Astoria.food \u2014 Eat & drink in Astoria, Oregon",
+    "count": 15
    },
    {
-    "day": "2026-12-15",
-    "views": 0
-   },
-   {
-    "day": "2026-12-16",
-    "views": 0
-   },
-   {
-    "day": "2026-12-17",
-    "views": 0
-   },
-   {
-    "day": "2026-12-18",
-    "views": 0
-   },
-   {
-    "day": "2026-12-19",
-    "views": 0
-   },
-   {
-    "day": "2026-12-20",
-    "views": 0
-   },
-   {
-    "day": "2026-12-21",
-    "views": 0
+    "path": "/?holiday=new-years-day",
+    "title": "Astoria.food \u2014 Eat & drink in Astoria, Oregon",
+    "count": 1
    }
   ],
-  "top_pages": [],
-  "top_clicks": [],
-  "problems": [],
-  "top_referrers": []
+  "top_clicks": [
+   {
+    "what": "Website",
+    "place": "Fulio's",
+    "count": 1
+   },
+   {
+    "what": "Google rating",
+    "place": "gimres-shoes",
+    "count": 1
+   },
+   {
+    "what": "Directions",
+    "place": "Silver Salmon Grille",
+    "count": 1
+   },
+   {
+    "what": "Directions",
+    "place": "Astoria Coffee House & Bistro",
+    "count": 1
+   },
+   {
+    "what": "Directions",
+    "place": "Stranded",
+    "count": 1
+   },
+   {
+    "what": "Directions",
+    "place": "Pho Mekha",
+    "count": 1
+   },
+   {
+    "what": "Directions",
+    "place": "Busu",
+    "count": 1
+   }
+  ],
+  "problems": [
+   "/stats/total: 404 {\"error\":\"not found\"}"
+  ],
+  "top_referrers": [
+   {
+    "name": "(direct / unknown)",
+    "count": 12
+   },
+   {
+    "name": "facebook.com",
+    "count": 3
+   }
+  ]
  },
  "google": {
-  "period": "2026-12-13 to 2026-12-19",
+  "period": "2026-12-16 to 2026-12-22",
   "clicks": 0,
   "impressions": 0,
   "ctr_pct": 0,
-  "avg_position": null,
+  "avg_position": 0,
   "clicks_prev_week": 0,
   "impressions_prev_week": 0,
   "top_queries": [],
   "top_pages": []
  },
  "bing": {
-  "period": "2026-12-15 to 2026-12-21",
+  "period": "2026-12-18 to 2026-12-24",
   "clicks": 0,
   "impressions": 0,
   "clicks_prev_week": 0,
   "impressions_prev_week": 0,
   "top_queries": [],
   "queries_week_of": null
+ },
+ "cloudflare": {
+  "period": "2026-12-18 to 2026-12-25",
+  "service": {
+   "requests": 27,
+   "errors": 1
+  },
+  "service_prev_week": {
+   "requests": 0,
+   "errors": 0
+  },
+  "spam_check": {
+   "shown": 25,
+   "passed": 18,
+   "events": {
+    "challenge_non_interactive_solved": 18,
+    "challenge_issued": 25,
+    "challenge_non_interactive_siteverify_solved": 4
+   }
+  },
+  "problems": []
  }
 }
