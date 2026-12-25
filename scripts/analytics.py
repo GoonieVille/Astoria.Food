@@ -1,6 +1,6 @@
 """Weekly site analytics for astoria.food, run by the "Weekly analytics" GitHub Action every Saturday.
 
-Collects numbers from three places and writes reports/analytics.json (data) and reports/analytics.md
+Collects numbers from four places and writes reports/analytics.json (data) and reports/analytics.md
 (a short readable summary). The Saturday morning brief reads the summary from the public repo.
 
 Secrets (GitHub repo settings → Secrets and variables → Actions). Any that are missing are skipped:
@@ -8,6 +8,7 @@ Secrets (GitHub repo settings → Secrets and variables → Actions). Any that a
   BING_WEBMASTER_API_KEY     Bing Webmaster Tools API key
   GSC_SERVICE_ACCOUNT_JSON   the whole JSON key file of a Google Cloud service account with access to
                              astoria.food in Search Console (see scripts/connect_search_console.py)
+  CLOUDFLARE_API_TOKEN       Cloudflare API token with one permission: Account > Account Analytics > Read
 """
 import datetime
 import json
@@ -22,6 +23,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GOAT = "https://astoriafood.goatcounter.com/api/v0"
 GSC_SITES = ["sc-domain:astoria.food", "https://astoria.food/"]   # first one the account can read is used
 BING_SITE = "https://astoria.food/"
+CLOUDFLARE_ACCOUNT = "2df4bcdd7031d8558f7792b669e3d5df"   # not a secret: it's in the dashboard's web addresses
+CLOUDFLARE_WORKER = "astoria-food-suggest"
 TODAY = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date()
 LABELS = {"directions": "Directions", "google": "Google rating", "travelocity": "Travelocity", "website": "Website"}
 
@@ -165,6 +168,53 @@ def bing(key):
     }
 
 
+# ---------------- Cloudflare (the "Suggest a place" form) ----------------
+# The site itself is on GitHub Pages, so Cloudflare sees only the form: its spam check and the service it sends to.
+def cloudflare(token):
+    h = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+    now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    week_ago = now - datetime.timedelta(days=7) + datetime.timedelta(minutes=5)   # some plans keep only 7 days
+
+    def q(dataset, fields, start, end, only):
+        iso = lambda t: t.strftime("%Y-%m-%dT%H:%M:%SZ")
+        query = (f'{{ viewer {{ accounts(filter: {{accountTag: "{CLOUDFLARE_ACCOUNT}"}}) {{ {dataset}(limit: 100, filter: '
+                 f'{{datetime_geq: "{iso(start)}", datetime_lt: "{iso(end)}", {only}}}) {{ {fields} }} }} }} }}')
+        d = get_json("https://api.cloudflare.com/client/v4/graphql", h, json.dumps({"query": query}).encode(), "POST")
+        if d.get("errors"):
+            raise RuntimeError("; ".join(str(x.get("message")) for x in d["errors"])[:200])
+        accounts = d["data"]["viewer"]["accounts"]
+        if not accounts:
+            raise RuntimeError("the token can't read this Cloudflare account")
+        return accounts[0][dataset]
+
+    def service(start, end):
+        rows = q("workersInvocationsAdaptive", "sum { requests errors }", start, end, f'scriptName: "{CLOUDFLARE_WORKER}"')
+        return {k: sum(r["sum"][k] for r in rows) for k in ("requests", "errors")}
+
+    def spam_check():
+        # The spam check is shared with goonieville.com, so count only the ones shown on this site.
+        rows = q("turnstileAdaptiveGroups", "count dimensions { eventType }", week_ago, now, 'hostname: "astoria.food"')
+        n = {r["dimensions"]["eventType"]: r["count"] for r in rows}
+        return {"shown": n.get("challenge_issued", 0),
+                "passed": n.get("challenge_non_interactive_solved", 0) + n.get("challenge_interactive_solved", 0), "events": n}
+
+    out, problems = {"period": f"{week_ago.date()} to {now.date()}"}, []
+    parts = {"service": lambda: service(week_ago, now),
+             "service_prev_week": lambda: service(week_ago - datetime.timedelta(days=7), week_ago),
+             "spam_check": spam_check}
+    for name, fn in parts.items():
+        try:
+            out[name] = fn()
+        except urllib.error.HTTPError as err:
+            problems.append(f"{name}: {err.code} {err.read().decode('utf-8', 'replace')[:120]}")
+        except Exception as err:
+            problems.append(f"{name}: {err}")
+    if len(problems) == len(parts):
+        raise RuntimeError("; ".join(problems))
+    out["problems"] = [p.replace(token, "***") for p in problems]
+    return out
+
+
 # ---------------- summary ----------------
 def change(now, before):
     p = pct(now, before)
@@ -202,6 +252,19 @@ def summary(out):
                 L.append("- No search data yet (normal for the first few weeks).")
         else:
             L.append(f"- Not available: {s}")
+    c = out.get("cloudflare")
+    L += ["", "## Suggest a place form (Cloudflare)"]
+    if isinstance(c, dict):
+        if "service" in c:
+            n = c["service"]
+            L.append(f"- {c['period']}: the form's service got **{n['requests']} requests**"
+                     f"{change(n['requests'], c.get('service_prev_week', {}).get('requests'))}, with {n['errors']} errors.")
+        if "spam_check" in c:
+            L.append(f"- Spam check: loaded {c['spam_check']['shown']} times, passed {c['spam_check']['passed']}.")
+        if c["problems"]:
+            L.append("- Some Cloudflare numbers failed: " + "; ".join(c["problems"]))
+    else:
+        L.append(f"- Not available: {c}")
     L += ["", "Google's numbers run about 3 days behind; Bing updates in weekly batches."]
     return "\n".join(L) + "\n"
 
@@ -209,7 +272,7 @@ def summary(out):
 def main():
     out = {"generated": TODAY.isoformat()}
     sources = [("goatcounter", "GOATCOUNTER_API_KEY", goatcounter), ("google", "GSC_SERVICE_ACCOUNT_JSON", gsc),
-               ("bing", "BING_WEBMASTER_API_KEY", bing)]
+               ("bing", "BING_WEBMASTER_API_KEY", bing), ("cloudflare", "CLOUDFLARE_API_TOKEN", cloudflare)]
     for name, env, fn in sources:
         secret = os.environ.get(env, "").strip()
         if not secret:
