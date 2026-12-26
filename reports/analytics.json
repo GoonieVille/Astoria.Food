@@ -1,16 +1,12 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "goatcounter": {
-  "period": "2026-12-18 to 2026-12-24",
-  "views": 23,
+  "period": "2026-12-19 to 2026-12-25",
+  "views": 30,
   "views_prev_week": 0,
   "change_pct": null,
   "clicks_total": 7,
   "daily": [
-   {
-    "day": "2026-12-17",
-    "views": 0
-   },
    {
     "day": "2026-12-18",
     "views": 0
@@ -37,14 +33,23 @@
    },
    {
     "day": "2026-12-24",
-    "views": 0
+    "views": 2
+   },
+   {
+    "day": "2026-12-25",
+    "views": 5
    }
   ],
   "top_pages": [
    {
     "path": "/",
     "title": "Astoria.food \u2014 Eat & drink in Astoria, Oregon",
-    "count": 15
+    "count": 21
+   },
+   {
+    "path": "/suggest-a-place.html",
+    "title": "Suggest a place | Astoria.food",
+    "count": 1
    },
    {
     "path": "/?holiday=new-years-day",
@@ -93,7 +98,7 @@
   "top_referrers": [
    {
     "name": "(direct / unknown)",
-    "count": 12
+    "count": 17
    },
    {
     "name": "facebook.com",
@@ -102,18 +107,86 @@
   ]
  },
  "google": {
-  "period": "2026-12-16 to 2026-12-22",
+  "period": "2026-12-17 to 2026-12-23",
   "clicks": 0,
-  "impressions": 0,
+  "impressions": 15,
   "ctr_pct": 0,
-  "avg_position": 0,
+  "avg_position": 20.3,
   "clicks_prev_week": 0,
   "impressions_prev_week": 0,
-  "top_queries": [],
-  "top_pages": []
+  "top_queries": [
+   {
+    "key": "astoria city gourmet deli",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 61
+   },
+   {
+    "key": "astoria food",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 8.5
+   },
+   {
+    "key": "astoria or restaurants",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 17
+   },
+   {
+    "key": "astoria oregon restaurants",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 13.5
+   },
+   {
+    "key": "bistro astoria",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 11
+   },
+   {
+    "key": "bistro astoria oregon",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 37
+   },
+   {
+    "key": "restaurants astoria",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 11
+   },
+   {
+    "key": "restaurants astoria or",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 18
+   },
+   {
+    "key": "restaurants astoria oregon",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 32
+   },
+   {
+    "key": "restaurants in astoria oregon",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 17
+   }
+  ],
+  "top_pages": [
+   {
+    "key": "https://astoria.food/",
+    "clicks": 0,
+    "impressions": 15,
+    "position": 20.3
+   }
+  ]
  },
  "bing": {
-  "period": "2026-12-18 to 2026-12-24",
+  "period": "2026-12-19 to 2026-12-25",
   "clicks": 0,
   "impressions": 0,
   "clicks_prev_week": 0,
@@ -122,7 +195,7 @@
   "queries_week_of": null
  },
  "cloudflare": {
-  "period": "2026-12-18 to 2026-12-25",
+  "period": "2026-12-19 to 2026-12-26",
   "service": {
    "requests": 27,
    "errors": 1
@@ -132,11 +205,11 @@
    "errors": 0
   },
   "spam_check": {
-   "shown": 25,
-   "passed": 18,
+   "shown": 68,
+   "passed": 61,
    "events": {
-    "challenge_non_interactive_solved": 18,
-    "challenge_issued": 25,
+    "challenge_non_interactive_solved": 61,
+    "challenge_issued": 68,
     "challenge_non_interactive_siteverify_solved": 4
    }
   },
