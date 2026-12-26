@@ -1,16 +1,16 @@
 {
-  "name": "Labor Temple Diner & Bar",
   "sections": [
     "cocktails"
   ],
+  "name": "Labor Temple Diner & Bar",
   "kind": "Diner · Bar · Events",
   "website": "https://labortemplebar.com/",
   "address": "934 Duane St",
+  "summary": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
   "featured": false,
+  "last_updated": "2026-11-29",
+  "visited": "2026-11-29",
   "visits": [],
   "last_visited": "2026-11-29",
-  "last_updated": "2026-11-29",
-  "section_list": "Cocktails",
-  "summary": "Wild and weird, the Labor Temple is an eclectic mix of old and new Astoria. In the mornings, they serve a proper diner-style breakfast that'll stick to your ribs. In the evenings, they host fun events like Family Feud (competing bar staff from local bars), karaoke, bingo, and open mic night.",
-  "visited": "2026-11-29"
+  "section_list": "Cocktails"
 }

@@ -1,17 +1,17 @@
 {
-  "name": "Busu",
   "sections": [
     "food"
   ],
+  "name": "Busu",
   "kind": "Japanese · Walk-up",
   "website": "https://www.instagram.com/busu_astoria/?hl=en",
   "address": "275 11th St",
-  "skip_google": false,
-  "last_visited": "Regularly",
-  "last_updated": "2026-12-21",
-  "featured": false,
-  "visits": [],
-  "section_list": "Food",
   "summary": "A literal hole in the wall, Busu started out as walk-up Japanese food. These days, chef Kenzo has added omakase dinners (reservations recommended) and the occasional pop-up that harkens back to Busu's walk-up origins. Kenzo focuses on locally-sourced food, often foraging his own mushrooms or seafood. Portions are massive, so we usually split a meal. Highly recommended.",
-  "visited": "Regularly"
+  "featured": false,
+  "last_updated": "2026-12-21",
+  "skip_google": false,
+  "visited": "Regularly",
+  "visits": [],
+  "last_visited": "Regularly",
+  "section_list": "Food"
 }

@@ -1,16 +1,16 @@
 {
-  "name": "Vineside",
   "sections": [
     "wine"
   ],
+  "name": "Vineside",
   "kind": "Wine bar · Pier 39",
   "website": "https://m.yelp.com/biz/vineside-wine-bar-astoria",
   "address": "100 39th St",
+  "summary": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection.",
   "featured": false,
+  "last_updated": "2025-11-11",
+  "visited": "2025-11-11",
   "visits": [],
   "last_visited": "2025-11-11",
-  "last_updated": "2025-11-11",
-  "section_list": "Wine",
-  "summary": "Vineside is a lovely new addition to the list. They're out on Pier 39, in the same building as Coffee Girl and they're just lovely people with a nice wine selection.",
-  "visited": "2025-11-11"
+  "section_list": "Wine"
 }

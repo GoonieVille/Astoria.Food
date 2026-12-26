@@ -1,12 +1,14 @@
 {
-  "name": "Tora Sushi",
   "sections": [
     "skip"
   ],
-  "section_list": "Things to skip",
-  "skip_google": true,
-  "last_updated": "2026-12-21",
+  "name": "Tora Sushi",
+  "summary": "Why does every sushi roll have to come with \"sauce\"?",
   "featured": false,
+  "last_updated": "2026-12-21",
+  "skip_google": true,
   "visits": [],
-  "summary": "Why does every sushi roll have to come with \"sauce\"?"
+  "last_visited": "",
+  "section_list": "Things to skip",
+  "address": ""
 }

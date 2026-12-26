@@ -1,17 +1,17 @@
 {
-  "name": "Brut Wine Bar",
   "sections": [
     "wine"
   ],
-  "section_list": "Wine",
+  "name": "Brut Wine Bar",
   "kind": "Wine bar",
   "website": "https://www.brutwineastoria.com/",
   "address": "Occident Building, 240 10th St",
-  "skip_google": false,
   "summary": "For such a tiny spot, this place manages to cram in a great selection of really good wine. Obviously tradeoffs must be made in order to fit such a small space, but the owner does a wonderful job of not only keeping the selections fresh, but offering something for all tastes. Brut also offers a rotating selection of interesting food accompaniments for your tasting. You'll often find that local restaurants partner with Brut to create unique pairings to go with their menu.",
-  "visited": "2026-12-01",
   "featured": false,
   "recommended": true,
+  "last_updated": "2026-12-01",
+  "skip_google": false,
+  "visited": "2026-12-01",
   "last_visited": "2026-12-01",
-  "last_updated": "2026-12-01"
+  "section_list": "Wine"
 }

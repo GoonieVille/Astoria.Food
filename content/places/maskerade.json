@@ -1,17 +1,17 @@
 {
-  "name": "Masquerade",
   "sections": [
     "food"
   ],
-  "section_list": "Food",
+  "name": "Masquerade",
   "kind": "Dinner & entertainment",
   "website": "https://www.facebook.com/people/Masquerade-food-and-drink/100092291776286/",
   "address": "1020 Commercial St",
-  "skip_google": false,
-  "last_visited": "2025-04-11",
-  "last_updated": "2025-04-11",
-  "featured": false,
-  "visits": [],
   "summary": "This is a cozy spot for lunch or dinner and a little entertainment. The menu changes regularly, but everything they've come up with so far has been terrific. So if you see an internet review of something delicious at Masquerade, just be aware that the menu might be completely different when you visit. Don't just focus on the food, though. Entertainment - whether it's a game with friends or a special event dinner, is Masquerade's special sauce. You'll have more than just a meal here.",
-  "visited": "2025-04-11"
+  "featured": false,
+  "last_updated": "2025-04-11",
+  "skip_google": false,
+  "visited": "2025-04-11",
+  "visits": [],
+  "last_visited": "2025-04-11",
+  "section_list": "Food"
 }

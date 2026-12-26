@@ -1,18 +1,18 @@
 {
-  "name": "Astoria Brewing Company",
   "sections": [
     "beer"
   ],
+  "name": "Astoria Brewing Company",
   "kind": "Brewpub",
   "website": "https://www.facebook.com/astoriabrewingco/",
   "address": "144 11th St",
-  "skip_google": false,
   "photo": "/images/places/img-0525.jpeg",
-  "last_visited": "2024-02-17",
-  "last_updated": "2024-02-17",
-  "featured": false,
-  "visits": [],
-  "section_list": "Beer",
   "summary": "The OG Astoria brewery. These guys have been around for ages. They have a great riverfront location and good food. The beer menu changes regularly, but some of the classics stick around.",
-  "visited": "2024-02-17"
+  "featured": false,
+  "last_updated": "2024-02-17",
+  "skip_google": false,
+  "visited": "2024-02-17",
+  "visits": [],
+  "last_visited": "2024-02-17",
+  "section_list": "Beer"
 }

@@ -1,12 +1,12 @@
 {
-  "name": "Bluebell Bakeshop",
   "sections": [
     "food"
   ],
+  "name": "Bluebell Bakeshop",
   "kind": "Bakery",
   "address": "1184 Commercial St",
   "featured": false,
-  "section_list": "Food",
+  "last_updated": "",
   "last_visited": "",
-  "last_updated": ""
+  "section_list": "Food"
 }

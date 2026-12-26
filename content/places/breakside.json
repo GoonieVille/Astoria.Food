@@ -1,16 +1,16 @@
 {
-  "name": "Breakside",
   "sections": [
     "beer"
   ],
+  "name": "Breakside",
   "kind": "Taproom · Bar",
   "website": "https://www.breakside.com/",
-  "last_visited": "2026-08-20",
-  "last_updated": "2026-08-20",
-  "featured": false,
-  "visits": [],
   "address": "1355 Exchange St",
-  "section_list": "Beer",
   "summary": "Unlike the other local spots, Breakside isn't a brewery - at least not in Astoria. They're a Portland brewer with a local presence. They've made a great little hangout with a sweet patio and a full bar.",
-  "visited": "2026-08-20"
+  "featured": false,
+  "last_updated": "2026-08-20",
+  "visited": "2026-08-20",
+  "visits": [],
+  "last_visited": "2026-08-20",
+  "section_list": "Beer"
 }

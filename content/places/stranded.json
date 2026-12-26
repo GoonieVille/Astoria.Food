@@ -1,16 +1,16 @@
 {
-  "name": "Stranded",
   "sections": [
     "food"
   ],
+  "name": "Stranded",
   "kind": "Breakfast · Brunch",
   "website": "http://strandedinastoria.com/",
   "address": "1410 Commercial St",
+  "summary": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
   "featured": false,
+  "last_updated": "2026-08-11",
+  "visited": "2026-08-11",
   "visits": [],
   "last_visited": "2026-08-11",
-  "last_updated": "2026-08-11",
-  "section_list": "Food",
-  "summary": "There's some unusual history behind this place. Ask a local and maybe they'll tell you a story. Today, just get down there for a Scandinavian treat like lefse or aebleskivers or just enjoy a breakfast sandwich or hash. They also have a bar if you're in need of the \"hair of the dog\" to go with your breakfast. No judgement.",
-  "visited": "2026-08-11"
+  "section_list": "Food"
 }

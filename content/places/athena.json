@@ -1,16 +1,16 @@
 {
-  "name": "Athena Mediterranean Kitchen",
   "sections": [
     "food"
   ],
+  "name": "Athena Mediterranean Kitchen",
   "kind": "Mediterranean",
   "website": "https://www.facebook.com/p/Athena-Mediterranean-Kitchen-61556890634429/",
   "address": "100 39th St #22",
+  "summary": "Originally a food truck, these folks did such a great job it was inevitable they'd find a location where folks could sit down and enjoy a bigger meal. They're now inside of Pier 39. The menu includes Middle Eastern classics like shawarma, falafel, hummus, dolmas and of course baklava.",
   "featured": false,
+  "last_updated": "2026-08-14",
+  "visited": "2026-08-14",
   "visits": [],
   "last_visited": "2026-08-14",
-  "last_updated": "2026-08-14",
-  "section_list": "Food",
-  "summary": "Originally a food truck, these folks did such a great job it was inevitable they'd find a location where folks could sit down and enjoy a bigger meal. They're now inside of Pier 39. The menu includes Middle Eastern classics like shawarma, falafel, hummus, dolmas and of course baklava.",
-  "visited": "2026-08-14"
+  "section_list": "Food"
 }

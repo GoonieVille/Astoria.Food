@@ -1,14 +1,14 @@
 {
-  "name": "Xanadu",
   "sections": [
     "cocktails"
   ],
+  "name": "Xanadu",
   "kind": "Bar · Pinball",
   "website": "",
   "address": "1104 Marine Dr",
   "featured": false,
+  "last_updated": "",
   "visits": [],
-  "section_list": "Cocktails",
   "last_visited": "",
-  "last_updated": ""
+  "section_list": "Cocktails"
 }

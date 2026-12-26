@@ -1,16 +1,16 @@
 {
-  "name": "South Bay Wild Fish House",
   "sections": [
     "food"
   ],
+  "name": "South Bay Wild Fish House",
   "kind": "Seafood",
   "website": "https://www.southbaywild.net/",
   "address": "262 9th St",
+  "summary": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
   "featured": false,
+  "last_updated": "2026-06-04",
+  "visited": "2026-06-04",
   "visits": [],
   "last_visited": "2026-06-04",
-  "last_updated": "2026-06-04",
-  "section_list": "Food",
-  "summary": "So happy to have a fishing family who serve fresh fish. Also, smoked and pickled fish. Order the fry bread. Don't even wonder if you should or not. Just have the fry bread. You'll thank me.",
-  "visited": "2026-06-04"
+  "section_list": "Food"
 }

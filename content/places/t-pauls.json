@@ -1,14 +1,14 @@
 {
-  "name": "T. Paul's Supper Club",
   "sections": [
     "food"
   ],
+  "name": "T. Paul's Supper Club",
   "kind": "American · Supper club",
   "website": "",
   "address": "360 12th St",
   "featured": false,
+  "last_updated": "",
   "visits": [],
-  "section_list": "Food",
   "last_visited": "",
-  "last_updated": ""
+  "section_list": "Food"
 }

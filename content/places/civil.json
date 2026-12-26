@@ -1,17 +1,17 @@
 {
-  "name": "Civil ",
   "sections": [
     "food"
   ],
-  "section_list": "Food",
+  "name": "Civil ",
   "kind": "Mediterranean · Tapas",
   "website": "https://www.civilastoria.com/",
   "address": "512 12th St.",
-  "skip_google": false,
   "summary": "Of all the restaurants in Astoria, we probably come back to Civil the most often. The food is excellent, the people are lovely, and the vibe is chill. They update the menu regularly, so you'll often find something new, but they don't just get rid of the mainstays. Plates are made to be shared, so it's easy to bring friends and order a few dishes so everyone gets a bit. Reservations recommended.",
-  "visited": "2026-11-22",
   "featured": true,
   "recommended": true,
+  "last_updated": "2026-12-22",
+  "skip_google": false,
+  "visited": "2026-11-22",
   "visits": [
     {
       "visited": "2026-11-22",
@@ -31,5 +31,5 @@
     }
   ],
   "last_visited": "2026-11-22",
-  "last_updated": "2026-12-22"
+  "section_list": "Food"
 }

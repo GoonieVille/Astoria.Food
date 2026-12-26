@@ -1,17 +1,17 @@
 {
-  "name": "Sleeper Coffee",
   "sections": [
     "coffee"
   ],
-  "section_list": "Coffee",
+  "name": "Sleeper Coffee",
   "kind": "Coffee",
   "website": "http://www.sleeper.coffee/",
   "address": "1 12th St",
-  "skip_google": false,
   "photo": "/images/places/img-0528.jpeg",
   "summary": "If you like to go to coffee shops to hang out and soak up the ambiance, then this is one you'll want to visit. Sleeper makes great coffee, but they have also curated a great coffee shop experience. Visit for coffee, tea, or just to hang out (but buy something if you're just going to hang out - don't be *That Guy*.)",
   "featured": false,
   "recommended": true,
+  "last_updated": "2026-12-21",
+  "skip_google": false,
   "visits": [
     {
       "visited": "2026-12-21",
@@ -37,5 +37,5 @@
     }
   ],
   "last_visited": "2026-12-21",
-  "last_updated": "2026-12-21"
+  "section_list": "Coffee"
 }

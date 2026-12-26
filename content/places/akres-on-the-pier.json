@@ -1,16 +1,16 @@
 {
-  "name": "Akres on the Pier",
   "sections": [
     "skip"
   ],
+  "name": "Akres on the Pier",
   "kind": "",
   "website": "",
   "address": "",
+  "summary": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly.",
   "featured": false,
-  "visits": [],
-  "last_visited": "",
   "last_updated": "2026-12-21",
   "skip_google": true,
-  "section_list": "Things to skip",
-  "summary": "Such a conundrum. The view is fantastic, the decor is beautiful, the food is passable, and the people (when they can be bothered) are surly."
+  "visits": [],
+  "last_visited": "",
+  "section_list": "Things to skip"
 }

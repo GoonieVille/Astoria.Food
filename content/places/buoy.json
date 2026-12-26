@@ -1,18 +1,18 @@
 {
-  "name": "Buoy Beer",
   "sections": [
     "beer"
   ],
-  "section_list": "Beer",
+  "name": "Buoy Beer",
   "kind": "Brewery",
   "website": "https://www.buoybeer.com/",
   "address": "1343 Duane St",
-  "skip_google": false,
   "photo": "/images/places/img-0540.jpeg",
-  "last_visited": "2026-11-24",
-  "last_updated": "2026-11-24",
-  "featured": false,
-  "visits": [],
   "summary": "These folks make beer in classic German/Czech style. Normally I would recommend you visit them in the brewery where 8th street hits the river, but their riverfront building collapsed into the river, so they have a new presence at 13th and Duane.",
-  "visited": "2026-11-24"
+  "featured": false,
+  "last_updated": "2026-11-24",
+  "skip_google": false,
+  "visited": "2026-11-24",
+  "visits": [],
+  "last_visited": "2026-11-24",
+  "section_list": "Beer"
 }

@@ -1,16 +1,16 @@
 {
-  "name": "Blaylock's Whiskey Bar",
   "sections": [
     "cocktails"
   ],
+  "name": "Blaylock's Whiskey Bar",
   "kind": "Whiskey · Small plates",
   "website": "https://www.facebook.com/Blaylockswhiskeybar/",
   "address": "433 13th St",
+  "summary": "While they have a proper whiskey selection, they also do great craft cocktails and have a very nice menu of small plates; cheese and charcuterie of course, but also smoked salmon, roasted veggies, and other tasty bites. Hours are unpredictable, so check before you head over… Fortunately, there are plenty of other options within stumbling distance.",
   "featured": false,
+  "last_updated": "2022-12-03",
+  "visited": "2022-12-03",
   "visits": [],
   "last_visited": "2022-12-03",
-  "last_updated": "2022-12-03",
-  "section_list": "Cocktails",
-  "summary": "While they have a proper whiskey selection, they also do great craft cocktails and have a very nice menu of small plates; cheese and charcuterie of course, but also smoked salmon, roasted veggies, and other tasty bites. Hours are unpredictable, so check before you head over… Fortunately, there are plenty of other options within stumbling distance.",
-  "visited": "2022-12-03"
+  "section_list": "Cocktails"
 }

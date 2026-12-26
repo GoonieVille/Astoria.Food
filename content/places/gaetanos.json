@@ -1,18 +1,18 @@
 {
-  "name": "Gaetano's Market & Deli",
   "sections": [
     "food"
   ],
-  "section_list": "Food",
+  "name": "Gaetano's Market & Deli",
   "kind": "Italian Deli · Market",
   "website": "https://www.gaetanosmarketanddeli.com/",
   "address": "1004 Commercial St",
-  "skip_google": false,
   "photo": "/images/places/img-0532.jpeg",
-  "last_visited": "2026-11-20",
-  "last_updated": "2026-11-20",
-  "featured": false,
-  "visits": [],
   "summary": "This deli belongs in the list with my favorite restaurants in town. Gaetano's sandwiches are excellent and they have a great deli case with salads, cold cuts, cheeses and multiple options for noshing. Their dry goods include pasta, olive oil, and tons of Italian specialty foods. You should also know that the entire neighborhood around Gaetano's is packed with great choices for food and drink and you can always buy something from another spot and duck into Gaetano's to eat it out of the rain.",
-  "visited": "2026-11-20"
+  "featured": false,
+  "last_updated": "2026-11-20",
+  "skip_google": false,
+  "visited": "2026-11-20",
+  "visits": [],
+  "last_visited": "2026-11-20",
+  "section_list": "Food"
 }
