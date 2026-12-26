@@ -1,6 +1,7 @@
 # Pages CMS configuration for Astoria.food.
 # Edits are saved to content/ (photos to images/places/); a GitHub Action then
 # rebuilds data/site.json, which astoria.food shows.
+# Listings are edited in the shared database (GoonieVille/North-Coast-Database), which sends them here.
 
 media:
   input: images/places
@@ -76,7 +77,8 @@ content:
   - name: sections
     label: Sections
     description: Each section starts folded up to one line; drag the lines to change the order on the site, click one to open
-      its settings. Renaming a section updates the Sections picker on every listing within a minute or two.
+      its settings. Renaming a section updates the Sections
+      picker in the shared database, at the next save there or by the next morning.
     type: object
     list:
       collapsible:
@@ -131,191 +133,6 @@ content:
       label: Warning style
       type: boolean
       description: Red edge on the cards, as for places to skip.
-- name: places
-  label: Listings
-  type: collection
-  path: content/places
-  format: json
-  filename: '{primary}.json'
-  icon: Restaurant01
-  view:
-    fields:
-    - name
-    - section_list
-    - last_visited
-    - last_updated
-    primary: name
-    sort:
-    - name
-    - section_list
-    - last_visited
-    - last_updated
-    search:
-    - name
-    - kind
-    - section_list
-    default:
-      sort: name
-      order: asc
-  fields:
-  - name: name
-    label: Name
-    type: string
-    required: true
-  - name: sections
-    label: Sections
-    type: select
-    required: true
-    description: Where this listing shows on the site. Pick one or more. Rename or reorder sections on the "Sections on the
-      site" page.
-    options:
-      multiple: true
-      min: 1
-      values:
-      - label: Food
-        value: food
-      - label: Coffee
-        value: coffee
-      - label: Beer
-        value: beer
-      - label: Wine
-        value: wine
-      - label: Cocktails
-        value: cocktails
-      - label: Things to skip
-        value: skip
-  - name: section_list
-    label: Section(s)
-    type: string
-    readonly: true
-    description: Filled in automatically from Sections when you save (used for sorting the list).
-  - name: kind
-    label: Kind
-    type: string
-    description: Short label shown above the name, e.g. "Food truck" or "Brewpub". Optional.
-  - name: website
-    label: Website
-    type: string
-  - name: address
-    label: Address
-    type: string
-  - name: skip_google
-    label: Skip Google lookup
-    type: boolean
-    description: On = no Google rating or address lookup for this listing (for entries like "Every Chinese restaurant in town").
-  - name: photo
-    label: Photo of the place
-    type: image
-    description: One picture of the restaurant, bar or shop itself, shown at the top of the listing's page. Landscape photos
-      work best. Food photos go in the report they belong to, under Reports below.
-  - name: photo_alt
-    label: Photo description
-    type: string
-    description: A few words describing the photo, for people using screen readers.
-  - name: summary
-    label: About the place (summary)
-    type: text
-    description: What the restaurant, bar or shop is like overall, not one particular meal. Shown on the card and at the top
-      of the listing's page. Use *word* for italics.
-  - name: visited
-    label: Date I last visited
-    type: string
-    description: For example 12/15/2026, Dec, 2026 or Regularly. Dates are saved as 2026-12-15, however you type them. Once
-      you add a meal report, the site shows the latest report's date instead, and Regularly here changes to that date. Leave
-      blank on a new listing to use the day you add it.
-  - name: featured
-    label: Featured
-    type: boolean
-    description: Featured places sort to the top of their section.
-  - name: recommended
-    label: Recommended
-    type: boolean
-    description: Puts a gold "Recommended" tag on the card (except in Things to skip). It doesn't change the order.
-  - name: visits
-    label: Meal reports
-    description: One report per meal or visit, saying how that one went. A listing's page shows all of them, latest meal first,
-      each under "My experience on" and its date, but only while "Show my ratings on the site" is on in Header & About.
-    type: object
-    list:
-      collapsible:
-        collapsed: true
-        summary: '{visited}'
-    fields:
-    - name: visited
-      label: Date of this meal
-      type: date
-      default: ''
-      description: Pick the day of the meal. Leave blank to use the day you add this report.
-    - name: ratings
-      label: Review
-      type: object
-      list:
-        min: 1
-      description: At least one is needed to save. Add one entry each for food, service or something else.
-      fields:
-      - name: what
-        label: What is this about?
-        type: select
-        required: true
-        options:
-          values:
-          - label: Food
-            value: food
-          - label: Service
-            value: service
-          - label: Other
-            value: other
-      - name: stars
-        label: Stars
-        type: select
-        description: Optional. Without stars, your note still shows but doesn't count toward the overall rating.
-        options:
-          values:
-          - label: ★ 1
-            value: 1
-          - label: ★★ 2
-            value: 2
-          - label: ★★★ 3
-            value: 3
-          - label: ★★★★ 4
-            value: 4
-          - label: ★★★★★ 5
-            value: 5
-      - name: note
-        label: How was it?
-        type: text
-        description: For food, what you had and how it was. Use *word* for italics.
-      - name: label
-        label: If Other, what is it?
-        type: string
-        description: For example View, Decor or Beer list. Other counts for 20% of the overall rating.
-    - name: photos
-      label: Food photos
-      type: image
-      description: As many as you like. They show right below the food rating; drag to reorder.
-      options:
-        multiple: true
-        extensions:
-        - jpg
-        - jpeg
-        - png
-        - webp
-    - name: posted
-      label: Posted
-      type: string
-      readonly: true
-      description: Filled in automatically the day you save a new report.
-  - name: last_visited
-    label: Last visited (shown on the site)
-    type: string
-    readonly: true
-    description: Filled in automatically from the latest meal report, or from "Date I last visited" if there are none.
-  - name: last_updated
-    label: Last updated
-    type: string
-    readonly: true
-    description: Filled in automatically. The date the summary or the newest report was first posted.
-  description: 'Every card on the site: restaurants, bars, shops, places to skip… Pick the Sections each one shows in.'
 - name: suggestions
   label: Suggestions
   type: collection
@@ -324,7 +141,8 @@ content:
   filename: '{fields.received}-{primary}.json'
   icon: Mail01
   description: Places visitors have suggested. They arrive here as New. Open one and press Accept or Reject at the top, or
-    change the status and save. Accepting doesn't put a place on the site; add it under Listings when you're ready. Keep the
+    change the status and save. Accepting doesn't put a place on the site; add it under Places in the shared
+    database when you're ready. Keep the
     old ones, so you can see which places people keep asking for (sort by Times suggested).
   actions:
   - name: accept
