@@ -1,7 +1,7 @@
 # astoria.food — weekly analytics (2026-12-26)
 
 ## Visits (GoatCounter)
-- 2026-12-19 to 2026-12-25: **30 page views**; 7 button taps.
+- 2026-12-19 to 2026-12-25: **23 page views**; 7 button taps.
 - Top pages: Astoria.food — Eat & drink in Astoria, Oregon (21); Suggest a place | Astoria.food (1); Astoria.food — Eat & drink in Astoria, Oregon (1)
 - Came from: (direct / unknown) (17); facebook.com (3)
 - Most-tapped buttons: Website for Fulio's (1); Google rating for gimres-shoes (1); Directions for Silver Salmon Grille (1); Directions for Astoria Coffee House & Bistro (1); Directions for Stranded (1)
