@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -50,7 +51,7 @@ def week(end):
 
 
 def pct(now, before):
-    if not before:
+    if now is None or not before:
         return None
     return round((now - before) / before * 100)
 
@@ -64,11 +65,19 @@ def goatcounter(key):
 
     def q(path, start, end, **extra):
         params = {"start": start.isoformat() + "T00:00:00Z", "end": end.isoformat() + "T23:59:59Z", **extra}
-        try:
-            return get_json(f"{GOAT}{path}?{urllib.parse.urlencode(params)}", h)
-        except urllib.error.HTTPError as err:
-            problems.append(f"{path}: {err.code} {err.read().decode('utf-8', 'replace')[:120]}")
-            return {}
+        for wait in (5, 15, None):   # GoatCounter sometimes refuses a request that works a moment later
+            try:
+                return get_json(f"{GOAT}{path}?{urllib.parse.urlencode(params)}", h)
+            except urllib.error.HTTPError as err:
+                if wait:
+                    time.sleep(wait)
+                    continue
+                problems.append(f"{path}: {err.code} {err.read().decode('utf-8', 'replace')[:120]}")
+                return {}
+
+    def views(t):
+        """Page views alone: GoatCounter's total also counts button taps. None if the request failed."""
+        return t["total"] - t.get("total_events", 0) if "total" in t else None
 
     tot = q("/stats/total", s, e)
     prev = q("/stats/total", ps, pe)
@@ -84,13 +93,13 @@ def goatcounter(key):
             clicks.append({"what": LABELS.get(kind, kind), "place": nm.get(pid, pid), "count": x.get("count", 0)})
         else:
             pages.append({"path": x.get("path"), "title": x.get("title") or "", "count": x.get("count", 0)})
-    daily = [{"day": d.get("day"), "views": d.get("daily", 0)} for d in tot.get("stats", [])]
+    daily = [{"day": d.get("day"), "views_and_taps": d.get("daily", 0)} for d in tot.get("stats", [])]
     return {
         "period": f"{s} to {e}",
-        "views": tot.get("total", 0),
-        "views_prev_week": prev.get("total", 0),
-        "change_pct": pct(tot.get("total", 0), prev.get("total", 0)),
-        "clicks_total": tot.get("total_events", 0),
+        "views": views(tot),
+        "views_prev_week": views(prev),
+        "change_pct": pct(views(tot), views(prev)),
+        "clicks_total": tot.get("total_events"),
         "daily": daily,
         "top_pages": sorted(pages, key=lambda x: -x["count"])[:8],
         "top_clicks": sorted(clicks, key=lambda x: -x["count"])[:8],
@@ -226,7 +235,10 @@ def summary(out):
     g = out.get("goatcounter")
     L.append("## Visits (GoatCounter)")
     if isinstance(g, dict) and "views" in g:
-        L.append(f"- {g['period']}: **{g['views']} page views**{change(g['views'], g['views_prev_week'])}; {g['clicks_total']} button taps.")
+        if g["views"] is None:
+            L.append(f"- {g['period']}: page views and button taps not available (GoatCounter didn't answer).")
+        else:
+            L.append(f"- {g['period']}: **{g['views']} page views**{change(g['views'], g['views_prev_week'])}; {g['clicks_total']} button taps.")
         if g["top_pages"]:
             L.append("- Top pages: " + "; ".join(f"{p['title'] or p['path']} ({p['count']})" for p in g["top_pages"][:5]))
         if g["top_referrers"]:
