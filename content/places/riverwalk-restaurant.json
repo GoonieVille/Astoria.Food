@@ -1,17 +1,17 @@
 {
-  "name": "Riverwalk Restaurant",
   "sections": [
     "food"
   ],
+  "name": "Riverwalk Restaurant",
   "kind": "Diner · Breakfast",
   "website": "https://www.yelp.com/biz/riverwalk-breakfast-astoria",
   "address": "77 11th St Ste c",
-  "skip_google": false,
-  "last_visited": "2026-10-04",
-  "last_updated": "2026-10-04",
-  "featured": false,
-  "visits": [],
-  "section_list": "Food",
   "summary": "Classic American breakfast. Eggs, toast, and.... fried rice? I like the classics like eggs, toast, pancakes, etc., but every once in a while, I come across something that makes me expand my mental list of \"classics.\" This is one of them. If you haven't tried breakfast fried rice, you don't know what you're missing.",
-  "visited": "2026-10-04"
+  "featured": false,
+  "last_updated": "2026-10-04",
+  "skip_google": false,
+  "visited": "2026-10-04",
+  "visits": [],
+  "last_visited": "2026-10-04",
+  "section_list": "Food"
 }

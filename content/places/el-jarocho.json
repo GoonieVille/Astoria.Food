@@ -1,16 +1,16 @@
 {
-  "name": "El Jarocho",
   "sections": [
     "food"
   ],
+  "name": "El Jarocho",
   "kind": "Mexican",
   "website": "https://m.facebook.com/eljarocho175/",
   "address": "175 14th St Ste 180",
+  "summary": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi.",
   "featured": false,
+  "last_updated": "2026-09-19",
+  "visited": "2026-09-19",
   "visits": [],
   "last_visited": "2026-09-19",
-  "last_updated": "2026-09-19",
-  "section_list": "Food",
-  "summary": "There are plenty of Mexican restaurants in Astoria, but only one for us. Since these folks opened, we've been very happy. The fajitas are terrific, the octopus is awesome, and the drinks will have you calling for a taxi.",
-  "visited": "2026-09-19"
+  "section_list": "Food"
 }

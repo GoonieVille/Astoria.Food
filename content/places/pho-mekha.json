@@ -1,16 +1,16 @@
 {
-  "name": "Pho Mekha",
   "sections": [
     "food"
   ],
+  "name": "Pho Mekha",
   "kind": "Vietnamese",
   "website": "https://www.mekharestaurants.com/",
   "address": "1313 Marine Dr",
+  "summary": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
   "featured": false,
+  "last_updated": "2026-12-21",
+  "visited": "Regularly",
   "visits": [],
   "last_visited": "Regularly",
-  "last_updated": "2026-12-21",
-  "section_list": "Food",
-  "summary": "On a cold winter's night, there's nothing like a hot bowl of pho to warm you up. Pho Mekha specializes in pho, but they have a few vermicelli dishes as well. Everything is hot, fresh and delicious!",
-  "visited": "Regularly"
+  "section_list": "Food"
 }

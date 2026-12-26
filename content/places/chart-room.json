@@ -1,16 +1,16 @@
 {
-  "name": "The Chart Room",
   "sections": [
     "cocktails"
   ],
+  "name": "The Chart Room",
   "kind": "Dive bar",
   "website": "https://www.facebook.com/profile.php/?id=100063738214692",
   "address": "1196 Marine Dr",
+  "summary": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars.",
   "featured": false,
+  "last_updated": "2026-07",
+  "visited": "2026-07",
   "visits": [],
   "last_visited": "2026-07",
-  "last_updated": "2026-07",
-  "section_list": "Cocktails",
-  "summary": "For a blue collar town with a lot of dive bars, you would think it would be hard to pick THE dive bar, wouldn't you? Well, you'd be wrong. Despite being in a great location with an easy-to-find front door, the Chart Room reigns supreme over all other Astoria dive bars.",
-  "visited": "2026-07"
+  "section_list": "Cocktails"
 }

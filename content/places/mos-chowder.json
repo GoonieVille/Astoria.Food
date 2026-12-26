@@ -1,13 +1,14 @@
 {
-  "name": "Mo's Chowder",
   "sections": [
     "skip"
   ],
-  "last_updated": "2026-12-21",
+  "name": "Mo's Chowder",
+  "summary": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot.",
   "featured": false,
-  "visits": [],
+  "last_updated": "2026-12-21",
   "skip_google": true,
-  "section_list": "Things to skip",
+  "visits": [],
   "last_visited": "",
-  "summary": "If you want chowder made at industrial scale and a broad selection of deep-fried things, this is the spot."
+  "section_list": "Things to skip",
+  "address": ""
 }

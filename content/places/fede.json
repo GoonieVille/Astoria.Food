@@ -1,18 +1,18 @@
 {
-  "name": "Fede Trattoria",
   "sections": [
     "food"
   ],
+  "name": "Fede Trattoria",
   "kind": "Italian",
   "website": "https://www.fedeastoria.com/",
   "address": "1 12th St #2",
-  "skip_google": false,
   "photo": "/images/places/img-0527.jpeg",
-  "last_visited": "2026-08-03",
-  "last_updated": "2026-08-03",
-  "featured": false,
-  "visits": [],
-  "section_list": "Food",
   "summary": "Traditional Italian cuisine. They focus on the essentials of classic Italian recipes and they do it very well. Prices are a little higher than average in town, but I can't complain at all about the value.",
-  "visited": "2026-08-03"
+  "featured": false,
+  "last_updated": "2026-08-03",
+  "skip_google": false,
+  "visited": "2026-08-03",
+  "visits": [],
+  "last_visited": "2026-08-03",
+  "section_list": "Food"
 }

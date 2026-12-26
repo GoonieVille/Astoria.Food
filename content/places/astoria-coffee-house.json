@@ -1,14 +1,14 @@
 {
-  "name": "Astoria Coffee House & Bistro",
   "sections": [
     "food"
   ],
+  "name": "Astoria Coffee House & Bistro",
   "kind": "Bistro · Coffee",
   "website": "",
   "address": "243 11th St",
   "featured": false,
+  "last_updated": "",
   "visits": [],
-  "section_list": "Food",
   "last_visited": "",
-  "last_updated": ""
+  "section_list": "Food"
 }

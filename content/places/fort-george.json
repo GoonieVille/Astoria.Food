@@ -1,16 +1,16 @@
 {
-  "name": "Fort George",
   "sections": [
     "beer"
   ],
+  "name": "Fort George",
   "kind": "Brewery · Pizza",
   "website": "http://www.fortgeorgebrewery.com/",
   "address": "1483 Duane St",
+  "summary": "Three different bars with multiple taps in each. The upstairs has a wood-fired pizza oven and the best view. The main pub is cozy, but always crowded: it'll definitely be packed on the weekend. The food and beer choices are different at each bar, so if you don't find what you like when you walk in, try wandering around! They're also family-friendly and they have music on Sunday nights.",
   "featured": false,
+  "last_updated": "2026-10-30",
+  "visited": "2026-10-30",
   "visits": [],
   "last_visited": "2026-10-30",
-  "last_updated": "2026-10-30",
-  "section_list": "Beer",
-  "summary": "Three different bars with multiple taps in each. The upstairs has a wood-fired pizza oven and the best view. The main pub is cozy, but always crowded: it'll definitely be packed on the weekend. The food and beer choices are different at each bar, so if you don't find what you like when you walk in, try wandering around! They're also family-friendly and they have music on Sunday nights.",
-  "visited": "2026-10-30"
+  "section_list": "Beer"
 }

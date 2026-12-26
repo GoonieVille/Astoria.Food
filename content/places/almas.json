@@ -1,18 +1,18 @@
 {
-  "name": "Alma's Mexican Cuisine",
   "sections": [
     "food"
   ],
-  "section_list": "Food",
+  "name": "Alma's Mexican Cuisine",
   "kind": "Food truck · Mexican",
   "website": "https://www.facebook.com/p/Almas-Mexican-Cuisine-100085887267112/",
   "address": "1343 Duane St",
-  "skip_google": false,
   "photo": "/images/places/img-0541.jpeg",
   "summary": "A tiny truck with a lot of heart, Alma's is a family operation that manages to bring us better Mexican food than any of the dozen other trucks or sit-down restaurants in town. In typical truck fashion, it's walk-up with no seating. Just wander over and pick something from the pictorial menu on the side of the truck. You won't be disappointed.",
-  "visited": "2026-12-21",
   "featured": false,
   "recommended": true,
+  "last_updated": "2026-12-21",
+  "skip_google": false,
+  "visited": "2026-12-21",
   "visits": [
     {
       "visited": "2026-12-21",
@@ -32,5 +32,5 @@
     }
   ],
   "last_visited": "2026-12-21",
-  "last_updated": "2026-12-21"
+  "section_list": "Food"
 }

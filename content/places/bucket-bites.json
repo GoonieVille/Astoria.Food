@@ -1,14 +1,14 @@
 {
-  "name": "Bucket Bites Pasties",
   "sections": [
     "food"
   ],
+  "name": "Bucket Bites Pasties",
   "kind": "Food truck · Pasties",
   "website": "",
   "address": "490 W Marine Dr",
   "featured": false,
+  "last_updated": "",
   "visits": [],
-  "section_list": "Food",
   "last_visited": "",
-  "last_updated": ""
+  "section_list": "Food"
 }

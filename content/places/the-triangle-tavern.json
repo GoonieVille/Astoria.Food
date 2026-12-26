@@ -1,16 +1,16 @@
 {
-  "name": "The Triangle Tavern",
   "sections": [
     "cocktails"
   ],
+  "name": "The Triangle Tavern",
   "kind": "",
   "website": "https://www.facebook.com/triangletavernastoria/",
   "address": "222 W Marine Dr",
+  "summary": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
   "featured": false,
+  "last_updated": "2026-09",
+  "visited": "2026-09",
   "visits": [],
   "last_visited": "2026-09",
-  "last_updated": "2026-09",
-  "section_list": "Cocktails",
-  "summary": "You'll usually find just locals in the Triangle. It's a tiny spot with weird parking on the main drag coming into Astoria from the south, so visitors might miss it. If you want dive bar energy, be sure to visit.",
-  "visited": "2026-09"
+  "section_list": "Cocktails"
 }

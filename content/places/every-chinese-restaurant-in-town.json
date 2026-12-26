@@ -1,16 +1,16 @@
 {
-  "name": "Every Chinese restaurant in town",
   "sections": [
     "skip"
   ],
+  "name": "Every Chinese restaurant in town",
   "kind": "",
   "website": "",
   "address": "",
+  "summary": "They all have bars with cheap drinks, but that's about all I can say.",
   "featured": false,
-  "visits": [],
-  "last_visited": "",
   "last_updated": "2026-12-21",
   "skip_google": true,
-  "section_list": "Things to skip",
-  "summary": "They all have bars with cheap drinks, but that's about all I can say."
+  "visits": [],
+  "last_visited": "",
+  "section_list": "Things to skip"
 }

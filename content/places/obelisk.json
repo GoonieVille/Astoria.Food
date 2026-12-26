@@ -1,18 +1,18 @@
 {
-  "name": "Obelisk",
   "sections": [
     "beer"
   ],
-  "section_list": "Beer",
+  "name": "Obelisk",
   "kind": "Brewery",
   "website": "https://obeliskbeer.com/landing/",
   "address": "598 Bond St",
-  "skip_google": false,
   "photo": "/images/places/img-0522.jpeg",
   "summary": "The new guys in town, these guys are more than living up to the hype. The founders were previously head brewers at Fort George and top-tier breweries in Portland, so it's no surprise.",
-  "visited": "2026-12-21",
   "featured": false,
   "recommended": true,
+  "last_updated": "2026-12-21",
+  "skip_google": false,
+  "visited": "2026-12-21",
   "visits": [
     {
       "visited": "2026-12-21",
@@ -38,5 +38,5 @@
     }
   ],
   "last_visited": "2026-12-21",
-  "last_updated": "2026-12-21"
+  "section_list": "Beer"
 }

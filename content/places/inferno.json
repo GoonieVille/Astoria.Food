@@ -1,16 +1,16 @@
 {
-  "name": "Inferno Lounge",
   "sections": [
     "cocktails"
   ],
+  "name": "Inferno Lounge",
   "kind": "Lounge · Waterfront",
   "website": "https://www.facebook.com/Inferno-Lounge-1565865660367480/",
   "address": "77 11th St Ste G",
+  "summary": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!",
   "featured": false,
+  "last_updated": "2026-10-03",
+  "visited": "2026-10-03",
   "visits": [],
   "last_visited": "2026-10-03",
-  "last_updated": "2026-10-03",
-  "section_list": "Cocktails",
-  "summary": "Right on the water, the view simply cannot be beat. The drinks are pretty good and the crowd is fun. I'm not a huge fan of their house infusions, but the bartenders make a mean cocktail. They also have a terrific breakfast!",
-  "visited": "2026-10-03"
+  "section_list": "Cocktails"
 }
