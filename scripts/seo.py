@@ -216,14 +216,20 @@ def festival_card(f, today):
             f'<h3>{name}</h3></div><p class="when">{when}</p>{body}{meta}</article>')
 
 
+def current_festivals(data):
+    """(festivals to show, today). One that's over stays only if it's yearly, which "usually held" says."""
+    today = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    items = (data.get("festivals") or {}).get("items") or []
+    ahead = [f for f in items if (f.get("end") or f["start"]) >= today]
+    return sorted(ahead, key=lambda f: f["start"]) + [f for f in items if f not in ahead and f.get("usually")], today
+
+
 def render_festivals(data):
     fest = data.get("festivals")
-    if not fest:
-        return ""
-    today = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    ahead = [f for f in fest["items"] if f.get("start") and (f.get("end") or f["start"]) >= today]
-    items = sorted(ahead, key=lambda f: f["start"]) + [f for f in fest["items"] if f not in ahead]
+    items, today = current_festivals(data)
     n = len(items)
+    if not n:
+        return ""
     return (f'<section class="cat" id="festivals"><h2>{esc(fest["heading"])} <small>{n} festival{"s" if n > 1 else ""}</small></h2>'
             f'{intro(fest.get("intro"))}<div class="grid">{"".join(festival_card(f, today) for f in items)}</div></section>')
 
@@ -291,7 +297,7 @@ def render_nav(data):
     has = lambda s: any(s["id"] in (l.get("sections") or []) for l in data["entries"])
     at = festivals_at(data)
     targets = [(s["id"], s["name"]) for s in data["sections"][:at] if has(s)]
-    if data.get("festivals"):
+    if current_festivals(data)[0]:
         targets.append(("festivals", data["festivals"]["heading"]))
     targets += [(s["id"], s["name"]) for s in data["sections"][at:] if has(s)]
     if (data.get("more") or {}).get("pages"):

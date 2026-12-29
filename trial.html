@@ -297,10 +297,11 @@ const PREVIEW = true;
     return `<article class="${cls}" data-id="${esc(l.id)}" data-name="${esc(l.name)}"><div><div class="kind">${esc(l.kind||'')}</div><h3>${name}${badges}</h3></div>${body}${chips.length?`<div class="meta">${chips.join('')}</div>`:''}</article>`;
   }
 
-  // Festivals (Pages CMS, Festivals). Keep in step with festival_card() and render_festivals() in scripts/seo.py.
-  const fest = data.festivals;
+  // Festivals, from Events in the shared database. Keep in step with festival_card() and render_festivals() in scripts/seo.py.
   const today = new Date().toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'});   // YYYY-MM-DD in Astoria
-  const ahead = f => !!f.start && (f.end||f.start) >= today;
+  const ahead = f => (f.end||f.start) >= today;
+  const fest = data.festivals;
+  const festItems = ((fest||{}).items||[]).filter(f=>ahead(f)||f.usually);   // one that's over stays only if it's yearly
   const longDay = (d, year=true) => { const [y,m,day]=d.split('-').map(Number); return new Date(y,m-1,day).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',...(year?{year:'numeric'}:{})}); };
   function festivalCard(f){
     const end = f.end||f.start;
@@ -315,8 +316,8 @@ const PREVIEW = true;
   }
   // They aren't reviewed, so the Reviewed / Not yet reviewed filters leave them out.
   function festivals(ql){
-    if(!fest || filter!=='all') return '';
-    const items = fest.items.filter(f=> !ql || [fest.heading,f.name,f.kind,f.description,f.venue,f.address].join(' ').toLowerCase().includes(ql));
+    if(filter!=='all') return '';
+    const items = festItems.filter(f=> !ql || [fest.heading,f.name,f.kind,f.description,f.venue,f.address].join(' ').toLowerCase().includes(ql));
     if(!items.length) return '';
     const sorted = items.filter(ahead).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0).concat(items.filter(f=>!ahead(f)));
     return `<section class="cat" id="festivals"><h2>${esc(fest.heading)} <small>${sorted.length} festival${sorted.length>1?'s':''}</small></h2>${intro(fest.intro)}<div class="grid">${sorted.map(festivalCard).join('')}</div></section>`;
@@ -384,7 +385,7 @@ const PREVIEW = true;
     const about = document.getElementById('about');
     document.body.insertBefore(about, document.querySelector('footer'));   // keep About at the bottom
     const link = list => list.filter(s=>data.entries.some(l=>inSec(l,s.id))).map(s=>[s.id,s.name]);
-    const targets = [...link(data.sections.slice(0,festAt)), ...(fest?[['festivals',fest.heading]]:[]), ...link(data.sections.slice(festAt))];
+    const targets = [...link(data.sections.slice(0,festAt)), ...(festItems.length?[['festivals',fest.heading]]:[]), ...link(data.sections.slice(festAt))];
     if((more.pages||[]).length) targets.push(['more', more.heading||'More']);
     if(document.getElementById('aboutBody').textContent.trim()) targets.push(['about','About']);
     document.getElementById('nav').innerHTML = targets.map(([id,name])=>`<a href="#${esc(id)}">${esc(name)}</a>`).join('');

@@ -11,7 +11,8 @@ Inputs (all edited in Pages CMS)
                          intro text, which details each section's cards show, card style
 - content/more.json      not here any more: the More section moved to goonieville.com. The code still
                          shows one if the file comes back
-- content/festivals.json the Festivals section: its heading, intro, on/off switch and list of festivals
+- content/festivals.json the Festivals section: its heading, intro and on/off switch
+- content/events/*.json  the festivals in it, sent by the shared database
 - content/header.json    tagline, intro above the listings, About text, Goonieville band, show_ratings,
                          and the warning for visitors with JavaScript off
 - data/google.json       Google ratings by listing id (kept up to date by the weekly job)
@@ -401,27 +402,34 @@ def block(b):
 
 
 def build_festivals():
-    """content/festivals.json -> the Festivals section, or None while it's switched off or empty."""
+    """The Festivals section, or None while it's switched off or empty.
+
+    Its heading and intro are in content/festivals.json. The festivals are the events switched on for Astoria.food in
+    the shared database, which sends them to content/events/ (don't edit them here).
+    """
     cfg = load(p("content/festivals.json"), {}) or {}
     items, used = [], set()
-    for f in cfg.get("festivals") or []:
-        name = str(f.get("name") or "").strip()
-        if not name or f.get("show") is False:
+    for path in sorted(glob.glob(p("content", "events", "*.json"))):
+        e = load(path)
+        name = str(e.get("name") or "").strip()
+        start, end = (stored_date(str(e.get(k) or "")) or "" for k in ("start", "end"))
+        if not name or not re.fullmatch(r"\d{4}-\d\d-\d\d", start):
             continue
         fid = base = slugify(name)
         n = 2
         while fid in used:
             fid, n = f"{base}-{n}", n + 1
         used.add(fid)
-        item = {"id": fid, "name": name}
-        for k in ("kind", "hours", "tickets", "usually", "venue", "address", "website", "description"):
-            if str(f.get(k) or "").strip():
-                item[k] = str(f[k]).strip()
-        start, end = (stored_date(str(f.get(k) or "")) or "" for k in ("start", "end"))
-        if re.fullmatch(r"\d{4}-\d\d-\d\d", start):   # anything else counts as not announced
-            item["start"] = start
-            if re.fullmatch(r"\d{4}-\d\d-\d\d", end) and end > start:
-                item["end"] = end
+        item = {"id": fid, "name": name, "start": start}
+        if re.fullmatch(r"\d{4}-\d\d-\d\d", end) and end > start:
+            item["end"] = end
+        for k, source in (("kind", "about"), ("hours", "time"), ("tickets", "tickets"), ("usually", "usually"), ("venue", "venue"),
+                          ("address", "address"), ("website", "link"), ("description", "description")):
+            if str(e.get(source) or "").strip():
+                item[k] = str(e[source]).strip()
+        town = str(e.get("town") or "").strip()
+        if town and town != "Astoria":
+            item["address"] = ", ".join(x for x in (item.get("address"), town) if x)
         items.append(item)
     if cfg.get("show") is False or not items:
         return None
