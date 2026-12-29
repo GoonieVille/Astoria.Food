@@ -133,6 +133,82 @@ content:
       label: Warning style
       type: boolean
       description: Red edge on the cards, as for places to skip.
+- name: festivals
+  label: Festivals
+  type: file
+  path: content/festivals.json
+  format: json
+  icon: Calendar03
+  description: Food and drink festivals. They show on the home page after the places, just above Things to skip.
+  fields:
+  - name: show
+    label: Show this section on the site
+    type: boolean
+  - name: heading
+    label: Heading
+    type: string
+    description: Also the name in the menu.
+  - name: intro
+    label: Intro text
+    type: text
+    list: true
+    description: 'Optional. Shown under the heading. One box per paragraph. Links: [link text](https://example.com). Italics:
+      *word*.'
+  - name: festivals
+    label: Festivals
+    type: object
+    description: The site puts them in date order. Once a festival is over it moves to the end and shows "Next date not announced
+      yet" until you enter the new dates.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.name}'
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: show
+      label: Show on the site
+      type: boolean
+      default: true
+    - name: kind
+      label: What it's about
+      type: string
+      description: The small line above the name, for example Beer, or Seafood and wine.
+    - name: start
+      label: Date
+      type: date
+      description: The first day, if it lasts more than one. Leave blank if it isn't announced.
+    - name: end
+      label: Last day
+      type: date
+      description: Only if it lasts more than one day.
+    - name: hours
+      label: Hours
+      type: string
+      description: As it should read on the site, for example Noon to 10 pm.
+    - name: tickets
+      label: Tickets
+      type: string
+      description: For example Sold out, or $25 at the door. Hidden once the festival is over.
+    - name: usually
+      label: Usually held
+      type: string
+      description: Shown while the next date isn't announced, for example Mid-February.
+    - name: venue
+      label: Venue
+      type: string
+    - name: address
+      label: Address
+      type: string
+    - name: website
+      label: Website
+      type: string
+    - name: description
+      label: Description
+      type: text
+      description: 'Links: [link text](https://example.com). Italics: *word*.'
 - name: suggestions
   label: Suggestions
   type: collection

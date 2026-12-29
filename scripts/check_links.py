@@ -31,6 +31,12 @@ def collect():
         walk(l.get("review"), l["name"])
     for s in DATA.get("sections", []):
         for t in s.get("intro", []): walk(t, f"{s['name']} intro")
+    fest = DATA.get("festivals") or {}
+    for t in fest.get("intro", []): walk(t, "Festivals intro")
+    for f in fest.get("items", []):
+        if f.get("website"):
+            add(f["website"], f"{f['name']} (website)")
+        walk(f.get("description"), f["name"])
     more = DATA.get("more") or {}
     for t in more.get("intro", []): walk(t, more.get("heading", "More"))
     for pg in more.get("pages", []):
