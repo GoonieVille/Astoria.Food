@@ -1752,8 +1752,21 @@
     "intro": [],
     "items": [
       {
+        "id": "beer-tree-festival",
+        "name": "Beer Tree Festival",
+        "start": "2026-12-05",
+        "kind": "Beer",
+        "hours": "Noon to 6 pm",
+        "usually": "Early December",
+        "venue": "Fort George Brewery",
+        "address": "1483 Duane Street",
+        "website": "https://fortgeorgebrewery.com/blog/event/beer-tree-festival/",
+        "description": "Fort George's winter festival, with tree beers, food and drink specials, seasonal music and a big tree made of kegs. All ages."
+      },
+      {
         "id": "festival-of-dark-arts",
         "name": "Festival of Dark Arts",
+        "start": "2027-02-13",
         "kind": "Beer",
         "hours": "Noon to 10 pm",
         "tickets": "Sold out",
@@ -1761,46 +1774,33 @@
         "venue": "Fort George Brewery",
         "address": "1483 Duane Street",
         "website": "https://fortgeorgebrewery.com/festival-of-dark-arts/",
-        "description": "Fort George's stout festival, with more than 80 rare stouts, live music, and ice, iron, glass and tattoo artists. 21 and over.",
-        "start": "2027-02-13"
+        "description": "Fort George's stout festival, with more than 80 rare stouts, live music, and ice, iron, glass and tattoo artists. 21 and over."
       },
       {
-        "id": "astoria-warrenton-crab-wine-fest",
-        "name": "Astoria Warrenton Crab & Wine Fest",
+        "id": "astoria-warrenton-crab-seafood-and-wine-festival",
+        "name": "Astoria Warrenton Crab, Seafood and Wine Festival",
+        "start": "2027-04-23",
+        "end": "2027-04-25",
         "kind": "Seafood, wine and beer",
         "hours": "Friday 4 to 8 pm, Saturday 11 am to 8 pm, Sunday 11 am to 3 pm",
         "tickets": "On sale in early spring",
         "usually": "The last full weekend of April",
-        "venue": "Clatsop County Fair & Expo",
+        "venue": "Clatsop County Fair and Expo",
         "address": "92937 Walluski Loop",
         "website": "https://astoriacrabfest.com/",
-        "description": "Seafood, more than 50 Oregon wineries, local beer and spirits, live music, and booths of local arts and products. Held since 1982.",
-        "start": "2027-04-23",
-        "end": "2027-04-25"
+        "description": "Seafood, more than 50 Oregon wineries, local beer and spirits, live music, and booths of local arts and products. Held since 1982."
       },
       {
         "id": "lupulin-ecstasy",
         "name": "Lupulin Ecstasy",
+        "start": "2027-06-12",
         "kind": "Beer",
         "tickets": "To be announced",
         "usually": "Mid-June",
         "venue": "Flavel House grounds",
         "address": "714 Exchange Street",
         "website": "https://fortgeorgebrewery.com/visit/events/lupulinecstasy/",
-        "description": "Fort George's IPA festival, with brewers from across the country, live music and food.",
-        "start": "2027-06-12"
-      },
-      {
-        "id": "beer-tree-festival",
-        "name": "Beer Tree Festival",
-        "kind": "Beer",
-        "hours": "Noon to 6 pm",
-        "usually": "Early December",
-        "venue": "Fort George Brewery",
-        "address": "1483 Duane Street",
-        "website": "https://fortgeorgebrewery.com/blog/event/beer-tree-festival/",
-        "description": "Fort George's winter festival, with tree beers, food and drink specials, seasonal music and a big tree made of kegs. All ages.",
-        "start": "2026-12-05"
+        "description": "Fort George's IPA festival, with brewers from across the country, live music and food."
       }
     ]
   }
