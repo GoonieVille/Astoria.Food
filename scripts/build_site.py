@@ -11,6 +11,7 @@ Inputs (all edited in Pages CMS)
                          intro text, which details each section's cards show, card style
 - content/more.json      not here any more: the More section moved to goonieville.com. The code still
                          shows one if the file comes back
+- content/festivals.json the Festivals section: its heading, intro, on/off switch and list of festivals
 - content/header.json    tagline, intro above the listings, About text, Goonieville band, show_ratings,
                          and the warning for visitors with JavaScript off
 - data/google.json       Google ratings by listing id (kept up to date by the weekly job)
@@ -253,7 +254,7 @@ def load_sections():
     path = p("content/sections.json")
     cfg = load(path, {}) or {}
     secs = cfg.get("sections") or []
-    used, changed = set(), False
+    used, changed = {"festivals"}, False   # that id belongs to the Festivals section
     for sec in secs:
         sid = (sec.get("id") or "").strip()
         if not sid or sid in used:
@@ -399,6 +400,34 @@ def block(b):
     return out
 
 
+def build_festivals():
+    """content/festivals.json -> the Festivals section, or None while it's switched off or empty."""
+    cfg = load(p("content/festivals.json"), {}) or {}
+    items, used = [], set()
+    for f in cfg.get("festivals") or []:
+        name = str(f.get("name") or "").strip()
+        if not name or f.get("show") is False:
+            continue
+        fid = base = slugify(name)
+        n = 2
+        while fid in used:
+            fid, n = f"{base}-{n}", n + 1
+        used.add(fid)
+        item = {"id": fid, "name": name}
+        for k in ("kind", "hours", "tickets", "usually", "venue", "address", "website", "description"):
+            if str(f.get(k) or "").strip():
+                item[k] = str(f[k]).strip()
+        start, end = (stored_date(str(f.get(k) or "")) or "" for k in ("start", "end"))
+        if re.fullmatch(r"\d{4}-\d\d-\d\d", start):   # anything else counts as not announced
+            item["start"] = start
+            if re.fullmatch(r"\d{4}-\d\d-\d\d", end) and end > start:
+                item["end"] = end
+        items.append(item)
+    if cfg.get("show") is False or not items:
+        return None
+    return {"heading": str(cfg.get("heading") or "").strip() or "Festivals", "intro": clean(cfg.get("intro")), "items": items}
+
+
 def main():
     header = load(p("content/header.json"), {}) or {}
     google = (load(p("data/google.json"), {}) or {}).get("places", {})
@@ -442,6 +471,9 @@ def main():
     band = {k: str(v or "").strip() for k, v in (header.get("goonieville") or {}).items()}
     if band.get("heading"):
         preview["goonieville"] = band
+    festivals = build_festivals()
+    if festivals:
+        preview["festivals"] = festivals
 
     live = copy.deepcopy(preview)
     live["sections"] = [s for s in live["sections"] if s["publish"]]

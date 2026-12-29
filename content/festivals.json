@@ -1,0 +1,63 @@
+{
+  "show": true,
+  "heading": "Festivals",
+  "intro": [],
+  "festivals": [
+    {
+      "name": "Festival of Dark Arts",
+      "show": true,
+      "kind": "Beer",
+      "start": "2027-02-13",
+      "end": "",
+      "hours": "Noon to 10 pm",
+      "usually": "Mid-February",
+      "venue": "Fort George Brewery",
+      "address": "1483 Duane Street",
+      "website": "https://fortgeorgebrewery.com/festival-of-dark-arts/",
+      "tickets": "Sold out",
+      "description": "Fort George's stout festival, with more than 80 rare stouts, live music, and ice, iron, glass and tattoo artists. 21 and over."
+    },
+    {
+      "name": "Astoria Warrenton Crab & Wine Fest",
+      "show": true,
+      "kind": "Seafood, wine and beer",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "hours": "Friday 4 to 8 pm, Saturday 11 am to 8 pm, Sunday 11 am to 3 pm",
+      "usually": "The last full weekend of April",
+      "venue": "Clatsop County Fair & Expo",
+      "address": "92937 Walluski Loop",
+      "website": "https://astoriacrabfest.com/",
+      "tickets": "On sale in early spring",
+      "description": "Seafood, more than 50 Oregon wineries, local beer and spirits, live music, and booths of local arts and products. Held since 1982."
+    },
+    {
+      "name": "Lupulin Ecstasy",
+      "show": true,
+      "kind": "Beer",
+      "start": "2027-06-12",
+      "end": "",
+      "hours": "",
+      "usually": "Mid-June",
+      "venue": "Flavel House grounds",
+      "address": "714 Exchange Street",
+      "website": "https://fortgeorgebrewery.com/visit/events/lupulinecstasy/",
+      "tickets": "To be announced",
+      "description": "Fort George's IPA festival, with brewers from across the country, live music and food."
+    },
+    {
+      "name": "Beer Tree Festival",
+      "show": true,
+      "kind": "Beer",
+      "start": "2026-12-05",
+      "end": "",
+      "hours": "Noon to 6 pm",
+      "usually": "Early December",
+      "venue": "Fort George Brewery",
+      "address": "1483 Duane Street",
+      "website": "https://fortgeorgebrewery.com/blog/event/beer-tree-festival/",
+      "tickets": "",
+      "description": "Fort George's winter festival, with tree beers, food and drink specials, seasonal music and a big tree made of kegs. All ages."
+    }
+  ]
+}

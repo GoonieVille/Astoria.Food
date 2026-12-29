@@ -2,7 +2,7 @@
   "site": {
     "title": "Astoria.food",
     "tagline": "One local's opinions about eating, drinking and existing (in that order) in Astoria, Oregon",
-    "updated": "2026-12-24"
+    "updated": "2026-12-29"
   },
   "sections": [
     {
@@ -1643,5 +1643,62 @@
     "heading": "Looking for something to do?",
     "text": "Events, shops, things to do and places to stay in Astoria live on our sister site, Goonieville.",
     "button": "Go to Goonieville"
+  },
+  "festivals": {
+    "heading": "Festivals",
+    "intro": [],
+    "items": [
+      {
+        "id": "festival-of-dark-arts",
+        "name": "Festival of Dark Arts",
+        "kind": "Beer",
+        "hours": "Noon to 10 pm",
+        "tickets": "Sold out",
+        "usually": "Mid-February",
+        "venue": "Fort George Brewery",
+        "address": "1483 Duane Street",
+        "website": "https://fortgeorgebrewery.com/festival-of-dark-arts/",
+        "description": "Fort George's stout festival, with more than 80 rare stouts, live music, and ice, iron, glass and tattoo artists. 21 and over.",
+        "start": "2027-02-13"
+      },
+      {
+        "id": "astoria-warrenton-crab-wine-fest",
+        "name": "Astoria Warrenton Crab & Wine Fest",
+        "kind": "Seafood, wine and beer",
+        "hours": "Friday 4 to 8 pm, Saturday 11 am to 8 pm, Sunday 11 am to 3 pm",
+        "tickets": "On sale in early spring",
+        "usually": "The last full weekend of April",
+        "venue": "Clatsop County Fair & Expo",
+        "address": "92937 Walluski Loop",
+        "website": "https://astoriacrabfest.com/",
+        "description": "Seafood, more than 50 Oregon wineries, local beer and spirits, live music, and booths of local arts and products. Held since 1982.",
+        "start": "2027-04-23",
+        "end": "2027-04-25"
+      },
+      {
+        "id": "lupulin-ecstasy",
+        "name": "Lupulin Ecstasy",
+        "kind": "Beer",
+        "tickets": "To be announced",
+        "usually": "Mid-June",
+        "venue": "Flavel House grounds",
+        "address": "714 Exchange Street",
+        "website": "https://fortgeorgebrewery.com/visit/events/lupulinecstasy/",
+        "description": "Fort George's IPA festival, with brewers from across the country, live music and food.",
+        "start": "2027-06-12"
+      },
+      {
+        "id": "beer-tree-festival",
+        "name": "Beer Tree Festival",
+        "kind": "Beer",
+        "hours": "Noon to 6 pm",
+        "usually": "Early December",
+        "venue": "Fort George Brewery",
+        "address": "1483 Duane Street",
+        "website": "https://fortgeorgebrewery.com/blog/event/beer-tree-festival/",
+        "description": "Fort George's winter festival, with tree beers, food and drink specials, seasonal music and a big tree made of kegs. All ages.",
+        "start": "2026-12-05"
+      }
+    ]
   }
 }

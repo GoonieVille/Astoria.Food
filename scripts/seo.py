@@ -18,6 +18,7 @@ import os
 import re
 import shutil
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 import suggest_page
 
@@ -189,9 +190,55 @@ def slug_more(s):
     return "more-" + re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", str(s).lower()))
 
 
+def long_day(d, year=True):
+    x = datetime.date.fromisoformat(d)
+    return f"{x:%A}, {LONG_MONTHS[x.month - 1]} {x.day}" + (f", {x.year}" if year else "")
+
+
+def festival_card(f, today):
+    """Keep in step with festivalCard() in index.html, which redraws this with the visitor's date."""
+    start, end = f.get("start"), f.get("end") or f.get("start")
+    if start and end >= today:
+        when = (f"<b>{long_day(start)}</b>" if end == start else
+                f"<b>{long_day(start, start[:4] != end[:4])} to {long_day(end)}</b>")
+        if f.get("hours"):
+            when += f'<br>{esc(f["hours"])}'
+        if f.get("tickets"):
+            when += f'<br>Tickets: {esc(f["tickets"])}'
+    else:
+        when = "<b>Next date not announced yet</b>" + (f'<br>Usually held: {esc(f["usually"])}' if f.get("usually") else "")
+    name = (f'<a href="{esc(f["website"])}" target="_blank" rel="noopener">{esc(f["name"])}</a>' if f.get("website") else esc(f["name"]))
+    place = ", ".join(x for x in (f.get("venue"), f.get("address")) if x)
+    body = f'<p class="review clamp">{md(f["description"])}</p><button class="toggle" hidden>Read more</button>' if f.get("description") else ""
+    meta = (f'<div class="meta"><span class="visited">{esc(place)}</span>{directions({"name": f.get("venue") or f["name"], "address": f.get("address")})}</div>'
+            if place else "")
+    return (f'<article class="card" data-id="{esc(f["id"])}" data-name="{esc(f["name"])}"><div><div class="kind">{esc(f.get("kind") or "")}</div>'
+            f'<h3>{name}</h3></div><p class="when">{when}</p>{body}{meta}</article>')
+
+
+def render_festivals(data):
+    fest = data.get("festivals")
+    if not fest:
+        return ""
+    today = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    ahead = [f for f in fest["items"] if f.get("start") and (f.get("end") or f["start"]) >= today]
+    items = sorted(ahead, key=lambda f: f["start"]) + [f for f in fest["items"] if f not in ahead]
+    n = len(items)
+    return (f'<section class="cat" id="festivals"><h2>{esc(fest["heading"])} <small>{n} festival{"s" if n > 1 else ""}</small></h2>'
+            f'{intro(fest.get("intro"))}<div class="grid">{"".join(festival_card(f, today) for f in items)}</div></section>')
+
+
+def festivals_at(data):
+    """Where Festivals goes among the sections: above the first "things to skip" one, or last."""
+    return next((i for i, s in enumerate(data["sections"]) if s.get("style") == "warning"), len(data["sections"]))
+
+
 def render_main(data):
     out = []
-    for s in data["sections"]:
+    at = festivals_at(data)
+    for i, s in enumerate(data["sections"]):
+        if i == at:
+            out.append(render_festivals(data))
         items = [l for l in data["entries"] if s["id"] in (l.get("sections") or [])]
         items.sort(key=lambda a: (a.get("status") == "unreviewed", not a.get("featured"), a["name"].lower()))
         if not items:
@@ -199,6 +246,8 @@ def render_main(data):
         count = (f" <small>{len(items)} place{'s' if len(items) > 1 else ''}</small>" if (s.get("show") or {}).get("count") else "")
         out.append(f'<section class="cat" id="{esc(s["id"])}"><h2>{esc(s["name"])}{count}</h2>{intro(s.get("intro"))}'
                    f'<div class="grid">{"".join(card(l, s, data["site"]["updated"]) for l in items)}</div></section>')
+    if at == len(data["sections"]):
+        out.append(render_festivals(data))
     return "".join(out)
 
 
@@ -239,7 +288,12 @@ def render_faq(data):
 
 
 def render_nav(data):
-    targets = [(s["id"], s["name"]) for s in data["sections"] if any(s["id"] in (l.get("sections") or []) for l in data["entries"])]
+    has = lambda s: any(s["id"] in (l.get("sections") or []) for l in data["entries"])
+    at = festivals_at(data)
+    targets = [(s["id"], s["name"]) for s in data["sections"][:at] if has(s)]
+    if data.get("festivals"):
+        targets.append(("festivals", data["festivals"]["heading"]))
+    targets += [(s["id"], s["name"]) for s in data["sections"][at:] if has(s)]
     if (data.get("more") or {}).get("pages"):
         targets.append(("more", data["more"].get("heading") or "More"))
     if data.get("faq"):
