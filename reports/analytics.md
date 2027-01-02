@@ -1,22 +1,21 @@
-# astoria.food — weekly analytics (2026-12-26)
+# astoria.food — weekly analytics (2027-01-02)
 
 ## Visits (GoatCounter)
-- 2026-12-19 to 2026-12-25: **23 page views**; 7 button taps.
-- Top pages: Astoria.food — Eat & drink in Astoria, Oregon (21); Suggest a place | Astoria.food (1); Astoria.food — Eat & drink in Astoria, Oregon (1)
-- Came from: (direct / unknown) (17); facebook.com (3)
-- Most-tapped buttons: Website for Fulio's (1); Google rating for gimres-shoes (1); Directions for Silver Salmon Grille (1); Directions for Astoria Coffee House & Bistro (1); Directions for Stranded (1)
+- 2026-12-26 to 2027-01-01: **11 page views** (-52% vs. the week before); 0 button taps.
+- Top pages: Astoria.food — Eat & drink in Astoria, Oregon (10); Taqueria Los Compas — Food truck · Mexican in Astoria, Oregon | Astoria.food (1)
+- Came from: (direct / unknown) (4); Google (3)
 
 ## Google Search
-- 2026-12-17 to 2026-12-23: **0 clicks** from search, shown in results 15 times, average position 20.3.
-- Top searches: "astoria city gourmet deli" (0 clicks / 1 views); "astoria food" (0 clicks / 2 views); "astoria or restaurants" (0 clicks / 1 views); "astoria oregon restaurants" (0 clicks / 2 views); "bistro astoria" (0 clicks / 1 views); "bistro astoria oregon" (0 clicks / 1 views)
-- Top pages in search: / (0/15)
+- 2026-12-24 to 2026-12-30: **5 clicks** from search, shown in results 717 times (+4680% vs. the week before), average position 21.4.
+- Top searches: "resturants astoria" (1 clicks / 2 views); "riverdog" (1 clicks / 1 views); "taco trucks near me" (1 clicks / 1 views); "akres astoria" (0 clicks / 1 views); "alma's mexican" (0 clicks / 1 views); "almas food truck" (0 clicks / 1 views)
+- Top pages in search: / (2/364); /places/riverdog/ (1/28); /places/surf2soul/ (1/2); /places/taqueria-los-compas/ (1/21); /places/almas-mexican-cuisine/ (0/7)
 
 ## Bing
-- 2026-12-19 to 2026-12-25: **0 clicks** from search, shown in results 0 times.
+- 2026-12-26 to 2027-01-01: **0 clicks** from search, shown in results 0 times.
 - No search data yet (normal for the first few weeks).
 
 ## Suggest a place form (Cloudflare)
-- 2026-12-19 to 2026-12-26: the form's service got **27 requests**, with 1 errors.
-- Spam check: loaded 68 times, passed 61.
+- 2026-12-26 to 2027-01-02: the form's service got **0 requests** (-100% vs. the week before), with 0 errors.
+- Spam check: loaded 0 times, passed 0.
 
 Google's numbers run about 3 days behind; Bing updates in weekly batches.

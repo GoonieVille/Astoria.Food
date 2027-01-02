@@ -1,192 +1,193 @@
 {
- "generated": "2026-12-26",
+ "generated": "2027-01-02",
  "goatcounter": {
-  "period": "2026-12-19 to 2026-12-25",
-  "views": 23,
-  "views_prev_week": 0,
-  "change_pct": null,
-  "clicks_total": 7,
+  "period": "2026-12-26 to 2027-01-01",
+  "views": 11,
+  "views_prev_week": 23,
+  "change_pct": -52,
+  "clicks_total": 0,
   "daily": [
    {
-    "day": "2026-12-18",
-    "views_and_taps": 0
+    "day": "2026-12-25",
+    "views_and_taps": 1
    },
    {
-    "day": "2026-12-19",
-    "views_and_taps": 0
+    "day": "2026-12-26",
+    "views_and_taps": 4
    },
    {
-    "day": "2026-12-20",
-    "views_and_taps": 0
+    "day": "2026-12-27",
+    "views_and_taps": 1
    },
    {
-    "day": "2026-12-21",
-    "views_and_taps": 0
-   },
-   {
-    "day": "2026-12-22",
-    "views_and_taps": 20
-   },
-   {
-    "day": "2026-12-23",
+    "day": "2026-12-28",
     "views_and_taps": 3
    },
    {
-    "day": "2026-12-24",
+    "day": "2026-12-29",
+    "views_and_taps": 0
+   },
+   {
+    "day": "2026-12-30",
     "views_and_taps": 2
    },
    {
-    "day": "2026-12-25",
-    "views_and_taps": 5
+    "day": "2026-12-31",
+    "views_and_taps": 0
+   },
+   {
+    "day": "2027-01-01",
+    "views_and_taps": 0
    }
   ],
   "top_pages": [
    {
     "path": "/",
     "title": "Astoria.food \u2014 Eat & drink in Astoria, Oregon",
-    "count": 21
+    "count": 10
    },
    {
-    "path": "/suggest-a-place.html",
-    "title": "Suggest a place | Astoria.food",
-    "count": 1
-   },
-   {
-    "path": "/?holiday=new-years-day",
-    "title": "Astoria.food \u2014 Eat & drink in Astoria, Oregon",
+    "path": "/places/taqueria-los-compas",
+    "title": "Taqueria Los Compas \u2014 Food truck \u00b7 Mexican in Astoria, Oregon | Astoria.food",
     "count": 1
    }
   ],
-  "top_clicks": [
-   {
-    "what": "Website",
-    "place": "Fulio's",
-    "count": 1
-   },
-   {
-    "what": "Google rating",
-    "place": "gimres-shoes",
-    "count": 1
-   },
-   {
-    "what": "Directions",
-    "place": "Silver Salmon Grille",
-    "count": 1
-   },
-   {
-    "what": "Directions",
-    "place": "Astoria Coffee House & Bistro",
-    "count": 1
-   },
-   {
-    "what": "Directions",
-    "place": "Stranded",
-    "count": 1
-   },
-   {
-    "what": "Directions",
-    "place": "Pho Mekha",
-    "count": 1
-   },
-   {
-    "what": "Directions",
-    "place": "Busu",
-    "count": 1
-   }
-  ],
+  "top_clicks": [],
   "problems": [],
   "top_referrers": [
    {
     "name": "(direct / unknown)",
-    "count": 17
+    "count": 4
    },
    {
-    "name": "facebook.com",
+    "name": "Google",
     "count": 3
    }
   ]
  },
  "google": {
-  "period": "2026-12-17 to 2026-12-23",
-  "clicks": 0,
-  "impressions": 15,
-  "ctr_pct": 0,
-  "avg_position": 20.3,
+  "period": "2026-12-24 to 2026-12-30",
+  "clicks": 5,
+  "impressions": 717,
+  "ctr_pct": 0.7,
+  "avg_position": 21.4,
   "clicks_prev_week": 0,
-  "impressions_prev_week": 0,
+  "impressions_prev_week": 15,
   "top_queries": [
    {
-    "key": "astoria city gourmet deli",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 61
-   },
-   {
-    "key": "astoria food",
-    "clicks": 0,
+    "key": "resturants astoria",
+    "clicks": 1,
     "impressions": 2,
-    "position": 8.5
+    "position": 7
    },
    {
-    "key": "astoria or restaurants",
+    "key": "riverdog",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 4
+   },
+   {
+    "key": "taco trucks near me",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 10
+   },
+   {
+    "key": "akres astoria",
     "clicks": 0,
     "impressions": 1,
-    "position": 17
+    "position": 46
    },
    {
-    "key": "astoria oregon restaurants",
-    "clicks": 0,
-    "impressions": 2,
-    "position": 13.5
-   },
-   {
-    "key": "bistro astoria",
+    "key": "alma's mexican",
     "clicks": 0,
     "impressions": 1,
-    "position": 11
+    "position": 63
    },
    {
-    "key": "bistro astoria oregon",
+    "key": "almas food truck",
     "clicks": 0,
     "impressions": 1,
-    "position": 37
+    "position": 12
    },
    {
-    "key": "restaurants astoria",
+    "key": "almas mexican cuisine",
     "clicks": 0,
-    "impressions": 1,
-    "position": 11
+    "impressions": 5,
+    "position": 10.6
    },
    {
-    "key": "restaurants astoria or",
+    "key": "astoria bakery oregon",
     "clicks": 0,
     "impressions": 1,
-    "position": 18
+    "position": 62
    },
    {
-    "key": "restaurants astoria oregon",
+    "key": "astoria bistro",
     "clicks": 0,
-    "impressions": 1,
-    "position": 32
+    "impressions": 7,
+    "position": 17.4
    },
    {
-    "key": "restaurants in astoria oregon",
+    "key": "astoria bistro botanique",
     "clicks": 0,
-    "impressions": 1,
-    "position": 17
+    "impressions": 5,
+    "position": 58
    }
   ],
   "top_pages": [
    {
     "key": "https://astoria.food/",
+    "clicks": 2,
+    "impressions": 364,
+    "position": 23.7
+   },
+   {
+    "key": "https://astoria.food/places/riverdog/",
+    "clicks": 1,
+    "impressions": 28,
+    "position": 12
+   },
+   {
+    "key": "https://astoria.food/places/surf2soul/",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 5.5
+   },
+   {
+    "key": "https://astoria.food/places/taqueria-los-compas/",
+    "clicks": 1,
+    "impressions": 21,
+    "position": 11.3
+   },
+   {
+    "key": "https://astoria.food/places/almas-mexican-cuisine/",
     "clicks": 0,
-    "impressions": 15,
-    "position": 20.3
+    "impressions": 7,
+    "position": 18.3
+   },
+   {
+    "key": "https://astoria.food/places/astoria-brewing-company/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 11
+   },
+   {
+    "key": "https://astoria.food/places/astoria-coffee-company/",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 61.5
+   },
+   {
+    "key": "https://astoria.food/places/athena-mediterranean-kitchen/",
+    "clicks": 0,
+    "impressions": 3,
+    "position": 23.7
    }
   ]
  },
  "bing": {
-  "period": "2026-12-19 to 2026-12-25",
+  "period": "2026-12-26 to 2027-01-01",
   "clicks": 0,
   "impressions": 0,
   "clicks_prev_week": 0,
@@ -195,23 +196,19 @@
   "queries_week_of": null
  },
  "cloudflare": {
-  "period": "2026-12-19 to 2026-12-26",
+  "period": "2026-12-26 to 2027-01-02",
   "service": {
-   "requests": 27,
-   "errors": 1
-  },
-  "service_prev_week": {
    "requests": 0,
    "errors": 0
   },
+  "service_prev_week": {
+   "requests": 27,
+   "errors": 1
+  },
   "spam_check": {
-   "shown": 68,
-   "passed": 61,
-   "events": {
-    "challenge_non_interactive_solved": 61,
-    "challenge_issued": 68,
-    "challenge_non_interactive_siteverify_solved": 4
-   }
+   "shown": 0,
+   "passed": 0,
+   "events": {}
   },
   "problems": []
  }
